@@ -25,6 +25,9 @@ const accents = {
   yellow: { fill: "yellow", text: both("#7D6200", "#FFD60A") },
 };
 
+// The order in which `accentSeries` hands out accents after the widget's own.
+const SERIES_ORDER = ["blue", "orange", "green", "purple", "pink", "teal", "yellow", "red"];
+
 const fontSize = { caption: 13, body: 15, title: 17, number: 28, hero: 34 };
 
 const stretch = { maxWidth: "infinity", maxHeight: "infinity" };
@@ -37,6 +40,11 @@ function designSystem(accentName) {
   // Empty parts of rings, bars and columns: the accent at 20%, as in Apple's Fitness rings.
   const track = { color: accent.fill, opacity: 0.2 };
   const outline = { color: { color: palette.label, opacity: 0.25 }, width: 1 };
+  // Colours for parts that sit side by side (coins, stages, rings): the accent first, then the
+  // other accents in a fixed order, so neighbours never share a colour.
+  const accentSeries = [accentName, ...SERIES_ORDER.filter(name => name !== accentName)];
+  const tone = name => accents[name] ?? accent;
+  const trackOf = name => ({ color: tone(name).fill, opacity: 0.2 });
 
   const text = (value, size = fontSize.body, weight = "regular", props = {}) =>
     Text(String(value), { font: size, weight, color: palette.label, lineLimit: 1, ...props });
@@ -68,14 +76,18 @@ function designSystem(accentName) {
     );
 
   // A thick ring with round ends. The line is 13% of the diameter.
-  const ring = (diameter, share, center) => {
-    const lineWidth = Math.round(diameter * 0.13);
+  const ring = (
+    diameter,
+    share,
+    center,
+    { lineWidth = Math.round(diameter * 0.13), color } = {},
+  ) => {
     const size = diameter - lineWidth;
     return ZStack(
       { width: diameter, height: diameter },
-      Circle({ stroke: track, lineWidth, width: size, height: size }),
+      Circle({ stroke: trackOf(color), lineWidth, width: size, height: size }),
       Circle({
-        stroke: accent.fill,
+        stroke: tone(color).fill,
         lineWidth,
         lineCap: "round",
         trim: [0, toShare(share)],
@@ -220,13 +232,13 @@ function designSystem(accentName) {
     });
 
   // A horizontal bar filled to `share` (0 to 1), with the rest as the track.
-  const bar = (share, { height = 8 } = {}) =>
+  const bar = (share, { height = 8, color } = {}) =>
     ZStack(
       { align: "leading", height, maxWidth: "infinity", clip: "capsule" },
-      Rectangle({ fill: track }),
+      Rectangle({ fill: trackOf(color) }),
       Path({
         d: [["M", 0, 0], ["L", toShare(share), 0], ["L", toShare(share), 1], ["L", 0, 1], ["Z"]],
-        fill: accent.fill,
+        fill: tone(color).fill,
         accentable: true,
         maxWidth: "infinity",
         maxHeight: "infinity",
@@ -234,24 +246,30 @@ function designSystem(accentName) {
     );
 
   // A labelled bar: name and value on one line, the bar under them.
-  const barRow = (name, value, share) =>
+  const barRow = (name, value, share, { color } = {}) =>
     VStack(
       { align: "leading", spacing: 4, ...fullWidth },
       HStack(
         { spacing: 8, ...fullWidth },
-        text(name, fontSize.body, "semibold"),
+        text(name, fontSize.body, "semibold", { minScale: 0.8 }),
         Spacer({ minLength: 4 }),
         secondary(value, fontSize.body, plain),
       ),
-      bar(share),
+      bar(share, { color }),
     );
 
   // Rings inside each other, one per share, from the outside in.
-  const rings = (diameter, shares, center) => {
+  // Every ring has the same width and its own colour from `accentSeries`, unless `colors` names them.
+  const rings = (diameter, shares, center, colors = accentSeries) => {
     const lineWidth = Math.round(diameter * 0.11);
     return ZStack(
       { width: diameter, height: diameter },
-      shares.map((share, index) => ring(diameter - index * 2 * (lineWidth + 2), share)),
+      shares.map((share, index) =>
+        ring(diameter - index * 2 * (lineWidth + 2), share, null, {
+          lineWidth,
+          color: colors[index % colors.length],
+        }),
+      ),
       center ?? null,
     );
   };
@@ -265,6 +283,9 @@ function designSystem(accentName) {
       smooth: true,
       lineWidth: 3,
       fill: { from: 0.3, to: 0 },
+      // No axis labels: a widget is too small for them, and the words beside say the values.
+      xAxis: false,
+      yAxis: false,
       ...(height ? { height } : {}),
       maxWidth: "infinity",
     });
@@ -348,6 +369,8 @@ function designSystem(accentName) {
   return {
     accent,
     track,
+    accentSeries,
+    tone,
     root,
     text,
     secondary,
@@ -388,6 +411,10 @@ const HOLDINGS = [
   { id: "ethereum", symbol: "ETH", name: "Ether", amount: 1.2 },
   { id: "solana", symbol: "SOL", name: "Solana", amount: 10 },
 ];
+// One colour per coin, in the order of HOLDINGS: rings, bars and dots use it.
+const COIN_COLORS = ["orange", "purple", "teal", "pink", "yellow", "green"];
+const colorOf = coin =>
+  COIN_COLORS[HOLDINGS.findIndex(held => held.id === coin.id) % COIN_COLORS.length];
 const CURRENCIES = ["usd", "eur"]; // the currency button steps through these
 
 const API = "https://api.coingecko.com/api/v3";
@@ -504,7 +531,7 @@ const shareRow = (ctx, coin, sum) =>
         textAlign: "trailing",
       }),
     ),
-    ui.bar(coin.value / sum.total),
+    ui.bar(coin.value / sum.total, { color: colorOf(coin) }),
   );
 
 const coinRow = (ctx, coin, height) =>
@@ -579,15 +606,19 @@ function side(ctx, sum) {
   const share = coin => (sum && coin.value !== null ? coin.value / sum.total : 0);
   return HStack(
     { spacing: 10 },
-    ui.rings(82, list.map(share)),
+    ui.rings(82, list.map(share), null, list.map(colorOf)),
     VStack(
       { align: "leading", spacing: 4 },
       list.map(coin =>
-        ui.text(
-          `${coin.symbol} ${sum ? Math.round(share(coin) * 100) : "-"}%`,
-          fontSize.caption,
-          "semibold",
-          plain,
+        HStack(
+          { spacing: 5 },
+          Circle({ fill: ui.tone(colorOf(coin)).fill, width: 7, height: 7 }),
+          ui.text(
+            `${coin.symbol} ${sum ? Math.round(share(coin) * 100) : "-"}%`,
+            fontSize.caption,
+            "semibold",
+            plain,
+          ),
         ),
       ),
     ),

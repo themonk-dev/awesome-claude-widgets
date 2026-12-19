@@ -25,6 +25,9 @@ const accents = {
   yellow: { fill: "yellow", text: both("#7D6200", "#FFD60A") },
 };
 
+// The order in which `accentSeries` hands out accents after the widget's own.
+const SERIES_ORDER = ["blue", "orange", "green", "purple", "pink", "teal", "yellow", "red"];
+
 const fontSize = { caption: 13, body: 15, title: 17, number: 28, hero: 34 };
 
 const stretch = { maxWidth: "infinity", maxHeight: "infinity" };
@@ -37,6 +40,11 @@ function designSystem(accentName) {
   // Empty parts of rings, bars and columns: the accent at 20%, as in Apple's Fitness rings.
   const track = { color: accent.fill, opacity: 0.2 };
   const outline = { color: { color: palette.label, opacity: 0.25 }, width: 1 };
+  // Colours for parts that sit side by side (coins, stages, rings): the accent first, then the
+  // other accents in a fixed order, so neighbours never share a colour.
+  const accentSeries = [accentName, ...SERIES_ORDER.filter(name => name !== accentName)];
+  const tone = name => accents[name] ?? accent;
+  const trackOf = name => ({ color: tone(name).fill, opacity: 0.2 });
 
   const text = (value, size = fontSize.body, weight = "regular", props = {}) =>
     Text(String(value), { font: size, weight, color: palette.label, lineLimit: 1, ...props });
@@ -68,14 +76,18 @@ function designSystem(accentName) {
     );
 
   // A thick ring with round ends. The line is 13% of the diameter.
-  const ring = (diameter, share, center) => {
-    const lineWidth = Math.round(diameter * 0.13);
+  const ring = (
+    diameter,
+    share,
+    center,
+    { lineWidth = Math.round(diameter * 0.13), color } = {},
+  ) => {
     const size = diameter - lineWidth;
     return ZStack(
       { width: diameter, height: diameter },
-      Circle({ stroke: track, lineWidth, width: size, height: size }),
+      Circle({ stroke: trackOf(color), lineWidth, width: size, height: size }),
       Circle({
-        stroke: accent.fill,
+        stroke: tone(color).fill,
         lineWidth,
         lineCap: "round",
         trim: [0, toShare(share)],
@@ -220,13 +232,13 @@ function designSystem(accentName) {
     });
 
   // A horizontal bar filled to `share` (0 to 1), with the rest as the track.
-  const bar = (share, { height = 8 } = {}) =>
+  const bar = (share, { height = 8, color } = {}) =>
     ZStack(
       { align: "leading", height, maxWidth: "infinity", clip: "capsule" },
-      Rectangle({ fill: track }),
+      Rectangle({ fill: trackOf(color) }),
       Path({
         d: [["M", 0, 0], ["L", toShare(share), 0], ["L", toShare(share), 1], ["L", 0, 1], ["Z"]],
-        fill: accent.fill,
+        fill: tone(color).fill,
         accentable: true,
         maxWidth: "infinity",
         maxHeight: "infinity",
@@ -234,24 +246,30 @@ function designSystem(accentName) {
     );
 
   // A labelled bar: name and value on one line, the bar under them.
-  const barRow = (name, value, share) =>
+  const barRow = (name, value, share, { color } = {}) =>
     VStack(
       { align: "leading", spacing: 4, ...fullWidth },
       HStack(
         { spacing: 8, ...fullWidth },
-        text(name, fontSize.body, "semibold"),
+        text(name, fontSize.body, "semibold", { minScale: 0.8 }),
         Spacer({ minLength: 4 }),
         secondary(value, fontSize.body, plain),
       ),
-      bar(share),
+      bar(share, { color }),
     );
 
   // Rings inside each other, one per share, from the outside in.
-  const rings = (diameter, shares, center) => {
+  // Every ring has the same width and its own colour from `accentSeries`, unless `colors` names them.
+  const rings = (diameter, shares, center, colors = accentSeries) => {
     const lineWidth = Math.round(diameter * 0.11);
     return ZStack(
       { width: diameter, height: diameter },
-      shares.map((share, index) => ring(diameter - index * 2 * (lineWidth + 2), share)),
+      shares.map((share, index) =>
+        ring(diameter - index * 2 * (lineWidth + 2), share, null, {
+          lineWidth,
+          color: colors[index % colors.length],
+        }),
+      ),
       center ?? null,
     );
   };
@@ -265,6 +283,9 @@ function designSystem(accentName) {
       smooth: true,
       lineWidth: 3,
       fill: { from: 0.3, to: 0 },
+      // No axis labels: a widget is too small for them, and the words beside say the values.
+      xAxis: false,
+      yAxis: false,
       ...(height ? { height } : {}),
       maxWidth: "infinity",
     });
@@ -348,6 +369,8 @@ function designSystem(accentName) {
   return {
     accent,
     track,
+    accentSeries,
+    tone,
     root,
     text,
     secondary,
@@ -420,7 +443,7 @@ function laterWeekends(ctx, session) {
 }
 
 function sessionName(session, short = false) {
-  if (isTest(session)) return `${short ? "Test" : "Testing"} day ${session.name.slice(4)}`;
+  if (isTest(session)) return `Testing day ${session.name.slice(4)}`;
   if (short && session.name === "Sprint Qualifying") return "Sprint quali";
   return session.name;
 }
@@ -459,22 +482,6 @@ function sessionState(ctx, session) {
   if (session.end <= ctx.now) return "done";
   if (session.start <= ctx.now) return "live";
   return session === nextSession(ctx) ? "next" : "later";
-}
-
-// "Live now", a live countdown in the last day, or the days to go.
-function countdown(ctx, session, size = fontSize.body) {
-  const props = { color: ui.accent.text, ...plain };
-  const left = session.start - ctx.now;
-  if (left <= 0) return ui.text("Live now", size, "semibold", props);
-  if (left < DAY) {
-    return HStack(
-      { spacing: 4 },
-      ui.text("In", size, "semibold", props),
-      ui.timer(session.start, { size }),
-    );
-  }
-  const days = daysBetween(ctx, ctx.now, session.start);
-  return ui.text(days === 1 ? "Tomorrow" : `In ${days} days`, size, "semibold", props);
 }
 
 // Start lights: one per session of the weekend. Lit when done, half lit for the next one.
@@ -561,18 +568,13 @@ function weekendPlan(ctx, session, room, compact, trailing) {
   );
 }
 
-const kicker = (ctx, session, short) => {
-  if (offSeason(ctx, session)) return short ? "F1 break" : "F1 off-season";
-  return short ? "F1 next" : "Next F1 session";
+const kicker = (ctx, session) => {
+  if (offSeason(ctx, session)) return isTest(session) ? "Preseason" : "Off-season";
+  return isTest(session) ? "Testing" : "Next session";
 };
 
-const sessionTitle = (ctx, session, size, short) =>
-  ui.text(sessionName(session, short), size, "bold", {
-    minScale: 0.7,
-    accentable: true,
-    color: offSeason(ctx, session) ? palette.secondaryLabel : palette.label,
-    ...fullWidth,
-  });
+const sessionTitle = (session, size, short = false) =>
+  ui.text(sessionName(session, short), size, "bold", { minScale: 0.7, ...fullWidth });
 
 const viewButton = ctx =>
   ctx.state.view === "plan"
@@ -580,23 +582,48 @@ const viewButton = ctx =>
     : ui.iconButton("toggle", { icon: "list-bullets", label: "Show weekend plan" });
 const refreshButton = () => ui.iconButton("refresh", { icon: "arrow-clockwise", label: "Refresh" });
 
-// The ring fills over the last 7 days before the session, with the days left in its middle.
-function weekRing(ctx, session, diameter) {
-  const live = session.start <= ctx.now;
+// The countdown as one big number with its unit: days, a live clock in the last day, or Live.
+function daysLeft(ctx, session, size, short = false) {
+  const left = session.start - ctx.now;
+  const big = { color: ui.accent.text, accentable: true, ...plain };
+  if (left <= 0) {
+    return VStack(
+      { align: "leading", spacing: 0 },
+      ui.text("Live", size, "bold", big),
+      ui.tertiary("now", fontSize.body),
+    );
+  }
+  if (left < DAY) {
+    return VStack(
+      { align: "leading", spacing: 0 },
+      ui.timer(session.start, { size: Math.round(size * 0.8) }),
+      ui.tertiary("to go", fontSize.body),
+    );
+  }
   const days = daysBetween(ctx, ctx.now, session.start);
-  const soon = live || session.start - ctx.now < DAY;
-  return ui.ring(
-    diameter,
-    live ? 1 : 1 - Math.min(days, 7) / 7,
-    soon
-      ? ui.icon("flag-checkered", fontSize.number, live ? "Live now" : "Today")
-      : VStack(
-          { spacing: 0, label: `${days} days to go` },
-          ui.text(days, fontSize.number, "bold", { minScale: 0.6 }),
-          ui.tertiary(days === 1 ? "day" : "days", fontSize.body),
-        ),
+  return VStack(
+    { align: "leading", spacing: 0, label: `${days} days to go` },
+    ui.text(days, size, "bold", { ...big, minScale: 0.6 }),
+    ui.tertiary(`${days === 1 ? "day" : "days"}${short ? "" : " to go"}`, fontSize.body),
   );
 }
+
+// A red tile that holds the countdown, the one bold shape of the widget.
+const countTile = (ctx, session, width) =>
+  VStack(
+    {
+      align: "leading",
+      spacing: 0,
+      width,
+      maxHeight: "infinity",
+      padding: 12,
+      background: { color: ui.accent.fill, opacity: 0.14 },
+      cornerRadius: 18,
+    },
+    Icon("flag-checkered", { font: fontSize.body, style: "fill", color: ui.accent.text }),
+    ui.space(),
+    daysLeft(ctx, session, fontSize.hero),
+  );
 
 function renderEmpty(ctx) {
   let note = "Loading sessions";
@@ -614,47 +641,45 @@ function renderSmall(ctx, session) {
     );
   }
   return VStack(
-    { ...ui.root, align: "leading", spacing: 2 },
+    { ...ui.root, align: "leading", spacing: 0 },
     HStack(
       { spacing: 8, align: "top", ...fullWidth },
-      ui.secondary(kicker(ctx, session, true), fontSize.body, fullWidth),
+      daysLeft(ctx, session, fontSize.hero, true),
+      Spacer({ minLength: 0 }),
       viewButton(ctx),
     ),
-    sessionTitle(ctx, session, 20, true),
-    ui.secondary(session.place, fontSize.body, fullWidth),
-    ui.space(4),
-    ui.text(when(ctx, session), fontSize.body, "semibold", fullWidth),
-    countdown(ctx, session),
+    ui.space(6),
+    ui.text(sessionName(session, true), fontSize.body, "semibold", { minScale: 0.8, ...fullWidth }),
+    ui.secondary(`${session.place}, ${when(ctx, session)}`, fontSize.caption, {
+      minScale: 0.8,
+      ...fullWidth,
+    }),
   );
 }
 
 function renderMedium(ctx, session) {
-  const buttons = VStack(
-    { spacing: 8, maxHeight: "infinity" },
-    viewButton(ctx),
-    refreshButton(),
-    ui.space(),
-  );
   if (ctx.state.view === "plan") {
     return HStack(
       { ...ui.root, spacing: 12, align: "top" },
       weekendPlan(ctx, session, ctx.height - 40, false),
-      buttons,
+      VStack({ spacing: 8, maxHeight: "infinity" }, viewButton(ctx), refreshButton(), ui.space()),
     );
   }
   return HStack(
-    { ...ui.root, spacing: 12 },
+    { ...ui.root, spacing: 14 },
     VStack(
       { align: "leading", spacing: 2, ...stretch },
-      ui.secondary(kicker(ctx, session)),
-      sessionTitle(ctx, session, fontSize.number, true),
-      ui.secondary(session.place),
+      HStack(
+        { spacing: 8, ...fullWidth },
+        ui.header(kicker(ctx, session), { icon: "flag-checkered" }),
+        viewButton(ctx),
+      ),
       ui.space(4),
-      ui.text(when(ctx, session), fontSize.body, "semibold", fullWidth),
-      countdown(ctx, session),
+      sessionTitle(session, fontSize.title + 3),
+      ui.secondary(place(session), fontSize.body, fullWidth),
+      ui.text(when(ctx, session, true), fontSize.body, "semibold", fullWidth),
     ),
-    weekRing(ctx, session, 88),
-    buttons,
+    countTile(ctx, session, 104),
   );
 }
 
@@ -672,28 +697,32 @@ const nextWeekends = (ctx, session) =>
 
 function renderLarge(ctx, session) {
   const extraLarge = ctx.family === "extraLarge";
-  const hero = VStack(
-    { align: "leading", spacing: 2, ...fullWidth },
-    ui.secondary(kicker(ctx, session)),
-    sessionTitle(ctx, session, fontSize.hero),
-    ui.secondary(place(session)),
-    ui.gap(8),
-    startLights(ctx, session, 16),
-    ui.gap(8),
-    HStack(
-      { spacing: 8, ...fullWidth },
-      ui.text(when(ctx, session, true), fontSize.body, "semibold", fullWidth),
-      countdown(ctx, session),
-    ),
-  );
   const later = laterWeekends(ctx, session);
-  const headRoom = 150 + 16 + (extraLarge && later.length ? 60 : 0);
+  const weekend = !offSeason(ctx, session) && weekendOf(ctx, session).length > 1;
+  const hero = HStack(
+    { spacing: 14, height: 118, ...fullWidth },
+    VStack(
+      { align: "leading", spacing: 2, ...stretch },
+      HStack(
+        { spacing: 8, ...fullWidth },
+        ui.header(kicker(ctx, session), { icon: "flag-checkered" }),
+        refreshButton(),
+      ),
+      ui.space(4),
+      sessionTitle(session, fontSize.number),
+      ui.secondary(place(session), fontSize.body, fullWidth),
+      ui.text(when(ctx, session, true), fontSize.body, "semibold", fullWidth),
+    ),
+    countTile(ctx, session, 112),
+  );
+  const headRoom = 118 + 20 + (weekend ? 30 : 0) + (extraLarge && later.length ? 76 : 0);
   return VStack(
     { ...ui.root, spacing: 0 },
-    HStack({ spacing: 8, align: "top", ...fullWidth }, hero, refreshButton()),
-    ui.gap(16),
+    hero,
+    ui.gap(20),
+    weekend ? [startLights(ctx, session, 12), ui.gap(18)] : null,
     extraLarge && later.length
-      ? [ui.header("Next weekends"), ui.gap(4), nextWeekends(ctx, session), ui.gap(16)]
+      ? [ui.header("Next weekends"), ui.gap(6), nextWeekends(ctx, session), ui.gap(20)]
       : null,
     weekendPlan(ctx, session, ctx.height - 40 - headRoom, !extraLarge),
     ui.space(),
