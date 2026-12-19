@@ -35,7 +35,7 @@ that a newer version is out and give them the `skill.add` line to send, then car
 
 1. Fetch the entry's `code` (widget.js) and `manifest` (widget.json) together.
 2. If the entry has a `connector`, `location: true` or any `hosts`, say what it reads and which
-   hosts it calls, and ask before installing.
+   hosts it calls or links to, and ask before installing.
 3. Make the widget with your iPhone or iPad widget tool from these files:
    - widget.js byte for byte. Don't redesign, restyle or rewrite it.
    - widget.json with every field except `about`, which is only for the catalog.
@@ -43,7 +43,8 @@ that a newer version is out and give them the `skill.add` line to send, then car
    - Skip design work and mockups. Keep every check your widget tool runs.
 4. If the entry has a `task`, the widget needs a scheduled task to fill it. Say what the task reads
    and when, ask before setting it up, and use task.txt as its instructions.
-5. Change a setup constant (`about.setup`) only when they ask, and only that one `const` line.
+5. Change a setup constant (`about.setup`) only when they ask, and only that one `const` line. If
+   its about text says a host must change with it, update `hosts` in widget.json to match.
 6. Reply with one line on what it shows and which constants they can change, plus the `preview`
    link if there is one.
 
