@@ -38,3 +38,15 @@ export async function listRenders(slug) {
     .map(file => file.slice(0, -".svg".length))
     .sort((a, b) => renderRank(a) - renderRank(b) || a.localeCompare(b));
 }
+
+// Real iPhone screenshots, when a widget has them: screenshots/<render name>.png or .jpg.
+export const SCREENSHOT = /^([A-Za-z]+(?:-[a-z]+)?)\.(png|jpe?g)$/;
+
+export async function listScreenshots(slug) {
+  const files = await readdir(widgetPath(slug, "screenshots")).catch(() => []);
+  return files
+    .filter(file => SCREENSHOT.test(file))
+    .sort(
+      (a, b) => renderRank(a.split(".")[0]) - renderRank(b.split(".")[0]) || a.localeCompare(b),
+    );
+}

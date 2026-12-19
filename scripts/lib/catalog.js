@@ -3,7 +3,14 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import prettier from "prettier";
-import { ROOT, listRenders, listWidgets, readJson, widgetPath } from "./widgets.js";
+import {
+  ROOT,
+  listRenders,
+  listScreenshots,
+  listWidgets,
+  readJson,
+  widgetPath,
+} from "./widgets.js";
 
 export const INDEX = path.join(ROOT, "index.json");
 export const README = path.join(ROOT, "README.md");
@@ -15,14 +22,24 @@ const WEB = `https://github.com/${REPO}/blob/main`;
 const TABLE_START = "<!-- widgets:start -->";
 const TABLE_END = "<!-- widgets:end -->";
 
-// The render to show first: medium fits a chat best, small is there for every widget.
+// The image to show first: medium fits a chat best, small is there for every widget. A real
+// screenshot wins over a render of the same size.
 const PREVIEW_ORDER = ["medium", "small"];
 
 export const previewOf = renders => PREVIEW_ORDER.find(name => renders.includes(name));
 
+function previewPath(renders, screenshots) {
+  for (const name of PREVIEW_ORDER) {
+    const shot = screenshots.find(file => file.split(".")[0] === name);
+    if (shot) return `screenshots/${shot}`;
+    if (renders.includes(name)) return `renders/${name}.svg`;
+  }
+}
+
 async function widgetEntry(slug) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const renders = await listRenders(slug);
+  const screenshots = await listScreenshots(slug);
   const folder = `widgets/${slug}`;
   return {
     slug,
@@ -35,8 +52,9 @@ async function widgetEntry(slug) {
     hosts: manifest.hosts,
     code: `${RAW}/${folder}/widget.js`,
     manifest: `${RAW}/${folder}/widget.json`,
-    preview: `${WEB}/${folder}/renders/${previewOf(renders)}.svg`,
+    preview: `${WEB}/${folder}/${previewPath(renders, screenshots)}`,
     renders,
+    screenshots,
   };
 }
 
@@ -52,8 +70,9 @@ export async function buildIndex() {
   return format(JSON.stringify(index), INDEX);
 }
 
-const tableRow = ({ slug, name, summary, code }) =>
-  `| [${name}](widgets/${slug}/) | ${summary} | \`Make me the ${name} widget from ${code}\` |`;
+// The prompt asks for a straight copy, so the Claude app installs it in seconds.
+const tableRow = ({ slug, name, summary, code, manifest }) =>
+  `| [${name}](widgets/${slug}/) | ${summary} | \`Add the ${name} widget. Copy its code and widget.json exactly, no redesign: ${code} ${manifest}\` |`;
 
 // README.md with the table between the widgets markers rebuilt from index.json.
 export async function buildReadme(indexText) {

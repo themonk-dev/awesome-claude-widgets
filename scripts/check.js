@@ -10,6 +10,7 @@ import {
   DESIGN_SYSTEM,
   ROOT,
   WIDGETS_DIR,
+  SCREENSHOT,
   listRenders,
   listWidgets,
   readJson,
@@ -28,6 +29,13 @@ const UNSAFE_SVG = [
   [/url\(\s*["']?(?!#)/i, "a url() that isn't to the same file"],
   [/@import\b/i, "a CSS import"],
   [/javascript:/i, "a javascript: URL"],
+];
+
+// Screenshots are PNG or JPEG only, checked by their first bytes, and kept small for the gallery.
+const SCREENSHOT_MAX = 1024 * 1024;
+const IMAGE_START = [
+  Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
+  Buffer.from([0xff, 0xd8, 0xff]),
 ];
 
 const RENDER_CHECK = path.join(import.meta.dirname, "lib/render-check.js");
@@ -184,6 +192,25 @@ async function checkSvgs(slug) {
   return problems;
 }
 
+async function checkScreenshots(slug, renders) {
+  const files = await readdir(widgetPath(slug, "screenshots")).catch(() => []);
+  const problems = [];
+  for (const file of files) {
+    if (file === ".gitkeep") continue;
+    const name = file.match(SCREENSHOT)?.[1];
+    if (!name || !renders.includes(name)) {
+      problems.push(`screenshots/${file} should be <size>.png or .jpg, named like a render`);
+      continue;
+    }
+    const image = await readFile(widgetPath(slug, `screenshots/${file}`));
+    if (image.length > SCREENSHOT_MAX) problems.push(`screenshots/${file} is over 1 MB`);
+    if (!IMAGE_START.some(start => image.subarray(0, start.length).equals(start))) {
+      problems.push(`screenshots/${file} isn't a PNG or JPEG`);
+    }
+  }
+  return problems;
+}
+
 async function checkWidget(slug, designSystem) {
   const missing = [];
   for (const file of REQUIRED_FILES) {
@@ -196,7 +223,9 @@ async function checkWidget(slug, designSystem) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
   const problems = [...checkManifest(manifest), ...checkAbout(manifest.about, source)];
-  if (!previewOf(await listRenders(slug))) problems.push("renders should have medium or small");
+  const renders = await listRenders(slug);
+  if (!previewOf(renders)) problems.push("renders should have medium or small");
+  problems.push(...(await checkScreenshots(slug, renders)));
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
   }
