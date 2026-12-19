@@ -1,0 +1,22 @@
+{
+  "name": "London Line Status",
+  "prompt": "London Tube lines with good service or delays, from TfL's open API, with lines that have problems first. A tap on a line opens its status page on tfl.gov.uk.",
+  "hosts": ["api.tfl.gov.uk", "tfl.gov.uk"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "Whether the London Tube is running well, with disrupted lines first and each line's colour.",
+    "tags": ["travel", "london"],
+    "sizes": {
+      "small": "The worst line and its status, with how many lines have issues.",
+      "medium": "How many lines are disrupted and the first two lines, with Refresh.",
+      "large": "Every line that fits, problems first, each opening its TfL page.",
+      "extraLarge": "Adds TfL's reason for the first problem.",
+      "lockScreen": "Lines with issues, the first problem, or one line."
+    },
+    "setup": [],
+    "data": "Reads the public Tube status from TfL every 15 minutes, with no key. Nothing about you is sent. A tap on a line opens tfl.gov.uk."
+  }
+}

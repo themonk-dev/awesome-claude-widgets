@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-18T18:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "All ready", "taps": [] },
+    { "name": "Pasta running", "taps": [["toggle", { "index": 0 }]] },
+    {
+      "name": "Pasta and eggs running",
+      "taps": [
+        ["toggle", { "index": 0 }],
+        ["toggle", { "index": 1 }]
+      ]
+    },
+    {
+      "name": "Stopped",
+      "taps": [
+        ["toggle", { "index": 2 }],
+        ["toggle", { "index": 2 }]
+      ]
+    },
+    { "name": "Small on rice", "taps": ["next", "next", ["toggle", { "index": 2 }]] }
+  ]
+}

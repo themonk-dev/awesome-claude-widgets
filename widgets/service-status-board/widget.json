@@ -1,0 +1,34 @@
+{
+  "name": "Service Status Board",
+  "prompt": "The status of the services I rely on, from their Statuspage status pages, with issues first. A tap on a service opens its status page. The list of status pages is a constant at the top.",
+  "hosts": [
+    "www.githubstatus.com",
+    "www.cloudflarestatus.com",
+    "status.npmjs.org",
+    "www.vercel-status.com",
+    "discordstatus.com"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "Is anything you rely on down right now: each service's status from its public status page.",
+    "tags": ["work", "developer", "status"],
+    "sizes": {
+      "small": "One service a page with its status.",
+      "medium": "How many have issues and two services a page, with Refresh.",
+      "large": "The count big, then each service with its status.",
+      "extraLarge": "Adds the last 24 checks, marked where one found an issue.",
+      "lockScreen": "The issue count, the first issue, or one line."
+    },
+    "setup": [
+      {
+        "name": "PAGES",
+        "default": "GitHub, Cloudflare, npm, Vercel, Discord",
+        "about": "A name and the host of each Statuspage page. Add each host to the widget's hosts too."
+      }
+    ],
+    "data": "Reads each page's public status every 15 minutes, with no account. Only the status level and a count of the last 24 checks are kept."
+  }
+}

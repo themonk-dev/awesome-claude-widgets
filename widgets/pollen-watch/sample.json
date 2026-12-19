@@ -1,0 +1,236 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "location": {
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "place": {
+      "name": "Soho",
+      "city": "London"
+    }
+  },
+  "replies": {
+    "https://air-quality-api.open-meteo.com/v1/air-quality*": {
+      "latitude": 51.5,
+      "longitude": -0.12,
+      "generationtime_ms": 0.5,
+      "utc_offset_seconds": 0,
+      "timezone": "Europe/London",
+      "timezone_abbreviation": "GMT",
+      "elevation": 23,
+      "hourly_units": {
+        "time": "unixtime",
+        "grass_pollen": "grains/m³",
+        "birch_pollen": "grains/m³",
+        "ragweed_pollen": "grains/m³"
+      },
+      "hourly": {
+        "time": [
+          1797552000, 1797555600, 1797559200, 1797562800, 1797566400, 1797570000, 1797573600,
+          1797577200, 1797580800, 1797584400, 1797588000, 1797591600, 1797595200, 1797598800,
+          1797602400, 1797606000, 1797609600, 1797613200, 1797616800, 1797620400, 1797624000,
+          1797627600, 1797631200, 1797634800, 1797638400, 1797642000, 1797645600, 1797649200,
+          1797652800, 1797656400, 1797660000, 1797663600, 1797667200, 1797670800, 1797674400,
+          1797678000
+        ],
+        "grass_pollen": [
+          6.1, 5.2, 4.6, 4.0, 3.8, 4.4, 6.0, 9.8, 16.2, 24.6, 31.2, 38.9, 46.0, 52.3, 55.1, 49.8,
+          41.0, 33.5, 26.2, 18.4, 12.0, 8.3, 6.6, 5.4, 4.8, 4.1, 3.7, 3.5, 3.9, 5.6, 8.9, 14.8,
+          22.7, 30.1, 37.4, 44.2
+        ],
+        "birch_pollen": [
+          1.8, 1.5, 1.2, 1.1, 1.0, 1.3, 2.0, 3.4, 4.9, 6.2, 7.0, 8.1, 9.4, 10.6, 11.2, 10.1, 8.8,
+          7.2, 5.9, 4.4, 3.1, 2.2, 1.9, 1.6, 1.4, 1.2, 1.0, 0.9, 1.1, 1.7, 2.8, 4.1, 5.6, 6.8, 7.9,
+          9.0
+        ],
+        "ragweed_pollen": [
+          0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.2, 0.1, 0.0,
+          0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.1, 0.1
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Grass",
+      "taps": []
+    },
+    {
+      "name": "Birch",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": "birch"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Ragweed",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": "ragweed"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Afternoon",
+      "now": "2026-12-18T14:10:00",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Outside Europe",
+      "replies": {
+        "https://air-quality-api.open-meteo.com/v1/air-quality*": {
+          "latitude": 40.71,
+          "longitude": -74.01,
+          "generationtime_ms": 0.5,
+          "utc_offset_seconds": 0,
+          "timezone": "America/New_York",
+          "timezone_abbreviation": "GMT",
+          "elevation": 23,
+          "hourly_units": {
+            "time": "unixtime",
+            "grass_pollen": "grains/m³",
+            "birch_pollen": "grains/m³",
+            "ragweed_pollen": "grains/m³"
+          },
+          "hourly": {
+            "time": [
+              1797552000, 1797555600, 1797559200, 1797562800, 1797566400, 1797570000, 1797573600,
+              1797577200, 1797580800, 1797584400, 1797588000, 1797591600, 1797595200, 1797598800,
+              1797602400, 1797606000, 1797609600, 1797613200, 1797616800, 1797620400, 1797624000,
+              1797627600, 1797631200, 1797634800, 1797638400, 1797642000, 1797645600, 1797649200,
+              1797652800, 1797656400, 1797660000, 1797663600, 1797667200, 1797670800, 1797674400,
+              1797678000
+            ],
+            "grass_pollen": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "birch_pollen": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            "ragweed_pollen": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

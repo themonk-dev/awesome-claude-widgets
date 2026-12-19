@@ -1,0 +1,33 @@
+{
+  "name": "Subscriptions Total",
+  "prompt": "What my subscriptions cost a month or a year, with Month and Year to switch, and which renews next. Larger sizes list every renewal with its date and the cost by the day and week. The subscriptions and currency are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "What your subscriptions cost a month or a year, and which one renews next.",
+    "tags": ["money", "budget"],
+    "sizes": {
+      "small": "The total a month and the next renewal.",
+      "medium": "Adds Month and Year tabs and the next two renewals.",
+      "large": "Every subscription with its cost and when it renews, soonest first.",
+      "extraLarge": "Adds the total by the day, the week and the other span.",
+      "lockScreen": "The total a month, the next renewal, or one line."
+    },
+    "setup": [
+      {
+        "name": "SUBS",
+        "default": "Six sample subscriptions",
+        "about": "Each subscription's name, price, and whether it renews monthly on a day or yearly on a date."
+      },
+      {
+        "name": "CURRENCY",
+        "default": "GBP",
+        "about": "The currency of the prices, as a 3-letter code."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Your subscriptions live in the widget's code, and amounts are hidden on a locked screen."
+  }
+}

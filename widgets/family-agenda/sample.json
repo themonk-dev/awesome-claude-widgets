@@ -1,0 +1,424 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_events": {
+      "accessRole": "writer",
+      "summary": "Family",
+      "timeZone": "Europe/London",
+      "updated": "2026-12-18T07:50:00Z",
+      "events": [
+        {
+          "id": "fa01",
+          "summary": "Inset day, no school",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwMQ",
+          "start": {
+            "date": "2026-12-18"
+          },
+          "end": {
+            "date": "2026-12-19"
+          }
+        },
+        {
+          "id": "fa02",
+          "summary": "Dentist, Leo",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwMg",
+          "location": "Smile Dental, Camden",
+          "start": {
+            "dateTime": "2026-12-18T08:15:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T08:45:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "attendees": [
+            {
+              "email": "family@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "alex@example.com",
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "fa03",
+          "summary": "Swim class",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwMw",
+          "start": {
+            "dateTime": "2026-12-18T16:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T17:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa04",
+          "summary": "Piano lesson for Mia, bring the new music book",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNA",
+          "start": {
+            "dateTime": "2026-12-18T17:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T18:15:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa05",
+          "summary": "Family dinner at Gran's",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNQ",
+          "start": {
+            "dateTime": "2026-12-18T19:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T21:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa06",
+          "summary": "Work: focus block",
+          "status": "confirmed",
+          "eventType": "FOCUS_TIME",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNg",
+          "start": {
+            "dateTime": "2026-12-18T10:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T12:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa07",
+          "summary": "Cousins visiting",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNw",
+          "start": {
+            "date": "2026-12-19"
+          },
+          "end": {
+            "date": "2026-12-21"
+          }
+        },
+        {
+          "id": "fa08",
+          "summary": "Football practice",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwOA",
+          "start": {
+            "dateTime": "2026-12-19T09:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-19T10:30:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa09",
+          "summary": "Birthday party at the climbing centre",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwOQ",
+          "start": {
+            "dateTime": "2026-12-19T13:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-19T15:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa10",
+          "summary": "Vet check for Biscuit",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmExMA",
+          "start": {
+            "dateTime": "2026-12-19T18:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-19T18:30:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "fa11",
+          "summary": "Christmas market",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZmExMQ",
+          "start": {
+            "dateTime": "2026-12-20T11:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-20T13:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Tomorrow",
+      "taps": ["show"]
+    },
+    {
+      "name": "Tabs",
+      "taps": [
+        [
+          "show",
+          {
+            "value": 1
+          }
+        ],
+        [
+          "show",
+          {
+            "value": 0
+          }
+        ],
+        "refresh"
+      ]
+    },
+    {
+      "name": "Evening",
+      "now": "2026-12-18T20:10:00",
+      "taps": []
+    },
+    {
+      "name": "Wrapped reply",
+      "connector": {
+        "list_events": {
+          "data": {
+            "accessRole": "writer",
+            "summary": "Family",
+            "timeZone": "Europe/London",
+            "updated": "2026-12-18T07:50:00Z",
+            "events": [
+              {
+                "id": "fa01",
+                "summary": "Inset day, no school",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwMQ",
+                "start": {
+                  "date": "2026-12-18"
+                },
+                "end": {
+                  "date": "2026-12-19"
+                }
+              },
+              {
+                "id": "fa02",
+                "summary": "Dentist, Leo",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwMg",
+                "location": "Smile Dental, Camden",
+                "start": {
+                  "dateTime": "2026-12-18T08:15:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-18T08:45:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "attendees": [
+                  {
+                    "email": "family@example.com",
+                    "self": true,
+                    "responseStatus": "accepted"
+                  },
+                  {
+                    "email": "alex@example.com",
+                    "responseStatus": "accepted"
+                  }
+                ]
+              },
+              {
+                "id": "fa03",
+                "summary": "Swim class",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwMw",
+                "start": {
+                  "dateTime": "2026-12-18T16:00:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-18T17:00:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa04",
+                "summary": "Piano lesson for Mia, bring the new music book",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNA",
+                "start": {
+                  "dateTime": "2026-12-18T17:30:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-18T18:15:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa05",
+                "summary": "Family dinner at Gran's",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNQ",
+                "start": {
+                  "dateTime": "2026-12-18T19:00:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-18T21:00:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa06",
+                "summary": "Work: focus block",
+                "status": "confirmed",
+                "eventType": "FOCUS_TIME",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNg",
+                "start": {
+                  "dateTime": "2026-12-18T10:00:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-18T12:00:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa07",
+                "summary": "Cousins visiting",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwNw",
+                "start": {
+                  "date": "2026-12-19"
+                },
+                "end": {
+                  "date": "2026-12-21"
+                }
+              },
+              {
+                "id": "fa08",
+                "summary": "Football practice",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwOA",
+                "start": {
+                  "dateTime": "2026-12-19T09:30:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-19T10:30:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa09",
+                "summary": "Birthday party at the climbing centre",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmEwOQ",
+                "start": {
+                  "dateTime": "2026-12-19T13:00:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-19T15:00:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa10",
+                "summary": "Vet check for Biscuit",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmExMA",
+                "start": {
+                  "dateTime": "2026-12-19T18:00:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-19T18:30:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              },
+              {
+                "id": "fa11",
+                "summary": "Christmas market",
+                "status": "confirmed",
+                "eventType": "DEFAULT",
+                "htmlLink": "https://www.google.com/calendar/event?eid=ZmExMQ",
+                "start": {
+                  "dateTime": "2026-12-20T11:00:00+00:00",
+                  "timeZone": "Europe/London"
+                },
+                "end": {
+                  "dateTime": "2026-12-20T13:00:00+00:00",
+                  "timeZone": "Europe/London"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Nothing planned",
+      "connector": {
+        "list_events": {
+          "summary": "Family",
+          "timeZone": "Europe/London"
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

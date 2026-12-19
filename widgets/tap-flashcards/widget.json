@@ -1,0 +1,38 @@
+{
+  "name": "Tap Flashcards",
+  "prompt": "A deck of flash cards kept in the widget. Tap Flip to see the back, then Got it or Again; a card you miss comes back 3 cards later, and a ring fills as you learn the deck. Start again shuffles a new round. The deck is a constant at the top, 10 Spanish words by default.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Learn a small deck of flash cards: flip each card, then mark it known or see it again soon.",
+    "tags": ["learning", "language"],
+    "sizes": {
+      "small": "The card, its back once flipped, and Again with Flip or Got it.",
+      "medium": "Adds how many are left and a ring of cards known.",
+      "large": "The card on a panel, with the deck's progress above.",
+      "extraLarge": "Adds the next cards in line.",
+      "lockScreen": "A gauge of cards known, the current card, or one line."
+    },
+    "setup": [
+      {
+        "name": "DECK",
+        "default": "10 Spanish words",
+        "about": "Your cards, each a front and a back."
+      },
+      {
+        "name": "NAME",
+        "default": "Spanish",
+        "about": "The deck's name."
+      },
+      {
+        "name": "AGAIN_AFTER",
+        "default": "3",
+        "about": "Other cards that come before a missed card returns."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The deck lives in the widget, and your progress stays in its own state."
+  }
+}

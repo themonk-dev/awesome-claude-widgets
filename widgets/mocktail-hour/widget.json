@@ -1,0 +1,21 @@
+{
+  "name": "Mocktail Hour",
+  "prompt": "An alcohol-free drink to make, with its photo, name and ingredients. A new drink comes each day or on Another, and a tap on the photo or name opens the recipe. Uses TheCocktailDB's free public list.",
+  "hosts": ["www.thecocktaildb.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "An alcohol-free drink to make today, with its photo and ingredients. Tap Another for a different one.",
+    "tags": ["food", "drinks"],
+    "sizes": {
+      "small": "The photo, the name, how many ingredients and Another.",
+      "medium": "A bigger photo with Another on it, the name and the first ingredients.",
+      "large": "Every ingredient with its measure.",
+      "extraLarge": "Adds how to make it, with Another and Recipe buttons."
+    },
+    "setup": [],
+    "data": "Drinks come from TheCocktailDB with its free test key, once a day and on Another. Nothing about you is sent."
+  }
+}

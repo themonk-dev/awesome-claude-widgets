@@ -1,0 +1,27 @@
+{
+  "name": "High or Low",
+  "prompt": "Guess if the next playing card is higher or lower than the one showing, with Higher and Lower buttons and a streak. A wrong guess ends the run; New game deals again. Aces are high and the same rank is a free pass.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Guess if the next card is higher or lower and build a streak. One wrong guess ends the run.",
+    "tags": ["game", "cards"],
+    "sizes": {
+      "small": "The card and your streak, with Lower and Higher.",
+      "medium": "A bigger card, the streak and how the last guess went.",
+      "large": "Adds your best streak, cards left and this run's cards.",
+      "extraLarge": "Adds the chances that the next card is higher, lower or the same."
+    },
+    "setup": [
+      {
+        "name": "FIRST_SEED",
+        "default": "2026",
+        "about": "Sets the first deal. Later deals are random."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The deck, streak and best stay in the widget's own state."
+  }
+}

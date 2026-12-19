@@ -1,0 +1,126 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_currently_playing": {
+      "timestamp": 1797586500000,
+      "progress_ms": 84000,
+      "is_playing": true,
+      "currently_playing_type": "track",
+      "item": {
+        "id": "0Xmpl0Track0000000001",
+        "type": "track",
+        "name": "Northern Lights Over the Harbour",
+        "duration_ms": 245000,
+        "explicit": false,
+        "artists": [
+          {
+            "id": "1a2b3c4d5e6f7g8h9i0j",
+            "name": "The Example Quartet"
+          },
+          {
+            "id": "0j9i8h7g6f5e4d3c2b1a",
+            "name": "Mira Sample"
+          }
+        ],
+        "album": {
+          "id": "0Xmpl0Album0000000001",
+          "name": "Harbour Lights",
+          "release_date": "2025-04-11"
+        },
+        "external_urls": {
+          "spotify": "https://open.spotify.com/track/0Xmpl0Track0000000001"
+        }
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Playing",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Song over",
+      "now": "2026-12-18T09:45:00",
+      "taps": []
+    },
+    {
+      "name": "Paused",
+      "connector": {
+        "get_currently_playing": {
+          "timestamp": 1797586500000,
+          "progress_ms": 150000,
+          "is_playing": false,
+          "currently_playing_type": "track",
+          "item": {
+            "id": "0Xmpl0Track0000000001",
+            "type": "track",
+            "name": "Northern Lights Over the Harbour",
+            "duration_ms": 245000,
+            "explicit": false,
+            "artists": [
+              {
+                "id": "1a2b3c4d5e6f7g8h9i0j",
+                "name": "The Example Quartet"
+              },
+              {
+                "id": "0j9i8h7g6f5e4d3c2b1a",
+                "name": "Mira Sample"
+              }
+            ],
+            "album": {
+              "id": "0Xmpl0Album0000000001",
+              "name": "Harbour Lights",
+              "release_date": "2025-04-11"
+            },
+            "external_urls": {
+              "spotify": "https://open.spotify.com/track/0Xmpl0Track0000000001"
+            }
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Podcast episode",
+      "connector": {
+        "get_currently_playing": {
+          "progress_ms": 600000,
+          "is_playing": true,
+          "currently_playing_type": "episode",
+          "item": {
+            "id": "5Xmpl0Episode0000000",
+            "type": "episode",
+            "name": "A Short Walk Through Tide Pools",
+            "duration_ms": 2400000,
+            "show": {
+              "name": "The Sample Nature Hour"
+            },
+            "external_urls": {
+              "spotify": "https://open.spotify.com/episode/5Xmpl0Episode0000000"
+            }
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Nothing playing",
+      "connector": {
+        "get_currently_playing": {
+          "text": ""
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Next Meeting Countdown",
+  "prompt": "My next meeting from Google Calendar with a live countdown, its start time, how long it runs and how many people, a Join button that opens its video link, and the meetings after it. Skip meetings I declined and focus or out-of-office blocks. Tap the meeting to open it in Calendar.",
+  "hosts": ["meet.google.com", "zoom.us", "teams.microsoft.com", "www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "Google Calendar",
+    "tools": ["list_events"]
+  },
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 30
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": "second"
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 10
+    }
+  ],
+  "about": {
+    "summary": "Your next meeting with a live countdown in the last hour, and Join to open its video call.",
+    "tags": ["calendar", "productivity"],
+    "sizes": {
+      "small": "One meeting a page, the next first, with its countdown and Join.",
+      "medium": "Your meetings two a page beside the next one's countdown and Join.",
+      "large": "A big countdown with the title, length and people, then the meetings after it.",
+      "extraLarge": "Adds how many meetings each of the next 7 days holds.",
+      "lockScreen": "The countdown or start time, the meeting with its countdown, or one line."
+    },
+    "setup": [
+      {
+        "name": "DAYS_AHEAD",
+        "default": "7",
+        "about": "Days of calendar to read."
+      },
+      {
+        "name": "HAND_OVER",
+        "default": "10",
+        "about": "Minutes before a meeting when it replaces the one under way."
+      },
+      {
+        "name": "CALL_LINKS",
+        "default": "Google Meet, Zoom and Teams links",
+        "about": "Video links Join may open. Add a host here and in the widget's hosts."
+      }
+    ],
+    "data": "Reads the next 7 days through the Google Calendar connector. Meeting titles stay on your iPhone and are hidden when it is locked. Join opens only Google Meet, Teams and Zoom links on zoom.us itself, not company Zoom subdomains."
+  }
+}

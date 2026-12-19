@@ -1,0 +1,27 @@
+{
+  "name": "Slide Nine",
+  "prompt": "An eight-tile sliding puzzle: tap a tile next to the gap to slide it, with tiles in their place tinted. Shuffle deals a new board, and the widget keeps my moves, best and puzzles solved.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "An eight-tile sliding puzzle. Tap a tile next to the gap to slide it, and Shuffle for a new board.",
+    "tags": ["game", "puzzle"],
+    "sizes": {
+      "small": "The board, with Shuffle in the gap. Mid-game it asks for a second tap.",
+      "medium": "Adds your moves, tiles in place and Shuffle.",
+      "large": "A bigger board with moves, tiles in place and your best.",
+      "extraLarge": "The biggest board, with puzzles solved."
+    },
+    "setup": [
+      {
+        "name": "SHUFFLE_MOVES",
+        "default": "90",
+        "about": "Random slides in a new deal. Fewer makes it easier."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The board, moves and best stay in the widget's own state."
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://rss.marketingtools.apple.com/api/v2/gb/podcasts/top/10/podcasts.json": {
+      "feed": {
+        "title": "Top Shows",
+        "id": "https://rss.marketingtools.apple.com/api/v2/gb/podcasts/top/10/podcasts.json",
+        "author": {
+          "name": "Apple",
+          "url": "https://www.apple.com/"
+        },
+        "copyright": "Copyright \u00a9 2026 Apple Inc. All rights reserved.",
+        "country": "gb",
+        "icon": "https://www.apple.com/favicon.ico",
+        "updated": "Fri, 18 Dec 2026 09:00:00 +0000",
+        "results": [
+          {
+            "artistName": "Sample Media",
+            "id": "1000000001",
+            "name": "The Morning Long Read",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/01/sample/mza_0001.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1489",
+                "name": "News",
+                "url": "https://itunes.apple.com/gb/genre/id1489"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/the-morning-long-read/id1000000001"
+          },
+          {
+            "artistName": "Example Audio",
+            "id": "1000000002",
+            "name": "History Hour",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is2-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/02/sample/mza_0002.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1487",
+                "name": "History",
+                "url": "https://itunes.apple.com/gb/genre/id1487"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/history-hour/id1000000002"
+          },
+          {
+            "artistName": "Studio Sample",
+            "id": "1000000003",
+            "name": "Football Weekly Talk",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is3-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/03/sample/mza_0003.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1546",
+                "name": "Soccer",
+                "url": "https://itunes.apple.com/gb/genre/id1546"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/football-weekly-talk/id1000000003"
+          },
+          {
+            "artistName": "Sample Media",
+            "id": "1000000004",
+            "name": "Science Explained",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is4-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/04/sample/mza_0004.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1533",
+                "name": "Science",
+                "url": "https://itunes.apple.com/gb/genre/id1533"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/science-explained/id1000000004"
+          },
+          {
+            "artistName": "Example Audio",
+            "id": "1000000005",
+            "name": "Comedy Panel Hour",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is5-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/05/sample/mza_0005.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1303",
+                "name": "Comedy",
+                "url": "https://itunes.apple.com/gb/genre/id1303"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/comedy-panel-hour/id1000000005"
+          },
+          {
+            "artistName": "Night Owl Studios",
+            "id": "1000000006",
+            "name": "True Crime Files",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/06/sample/mza_0006.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1488",
+                "name": "True Crime",
+                "url": "https://itunes.apple.com/gb/genre/id1488"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/true-crime-files/id1000000006"
+          },
+          {
+            "artistName": "Studio Sample",
+            "id": "1000000007",
+            "name": "Money Matters Daily",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is2-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/07/sample/mza_0007.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1321",
+                "name": "Business",
+                "url": "https://itunes.apple.com/gb/genre/id1321"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/money-matters-daily/id1000000007"
+          },
+          {
+            "artistName": "Sample Media",
+            "id": "1000000008",
+            "name": "Calm Sleep Stories",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is3-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/08/sample/mza_0008.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1512",
+                "name": "Health & Fitness",
+                "url": "https://itunes.apple.com/gb/genre/id1512"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/calm-sleep-stories/id1000000008"
+          },
+          {
+            "artistName": "Example Audio",
+            "id": "1000000009",
+            "name": "Film Club",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is4-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/09/sample/mza_0009.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1309",
+                "name": "TV & Film",
+                "url": "https://itunes.apple.com/gb/genre/id1309"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/film-club/id1000000009"
+          },
+          {
+            "artistName": "Night Owl Studios",
+            "id": "1000000010",
+            "name": "Tech This Week",
+            "kind": "podcasts",
+            "artworkUrl100": "https://is5-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/10/sample/mza_0010.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "1318",
+                "name": "Technology",
+                "url": "https://itunes.apple.com/gb/genre/id1318"
+              }
+            ],
+            "url": "https://podcasts.apple.com/gb/podcast/tech-this-week/id1000000010"
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Chart",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Odd entries",
+      "replies": {
+        "https://rss.marketingtools.apple.com/api/v2/gb/podcasts/top/10/podcasts.json": {
+          "feed": {
+            "results": [
+              {
+                "artistName": "Sample Media",
+                "id": "1000000001",
+                "name": "The Morning Long Read",
+                "kind": "podcasts",
+                "artworkUrl100": "http://example.com/x.jpg",
+                "genres": [
+                  {
+                    "genreId": "1489",
+                    "name": "News",
+                    "url": "https://itunes.apple.com/gb/genre/id1489"
+                  }
+                ],
+                "url": "javascript:alert(1)"
+              },
+              {
+                "id": "1000000002",
+                "name": "History Hour",
+                "kind": "podcasts",
+                "artworkUrl100": "https://is2-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/02/sample/mza_0002.jpg/100x100bb.jpg",
+                "genres": [
+                  {
+                    "genreId": "1487",
+                    "name": "History",
+                    "url": "https://itunes.apple.com/gb/genre/id1487"
+                  }
+                ],
+                "url": "https://podcasts.apple.com/gb/podcast/history-hour/id1000000002"
+              },
+              {
+                "artistName": "Studio Sample",
+                "id": "1000000003",
+                "name": "Football Weekly Talk",
+                "kind": "podcasts",
+                "artworkUrl100": "https://is3-ssl.mzstatic.com/image/thumb/Podcasts100/v4/00/00/03/sample/mza_0003.jpg/100x100bb.jpg",
+                "genres": [
+                  {
+                    "genreId": "1546",
+                    "name": "Soccer",
+                    "url": "https://itunes.apple.com/gb/genre/id1546"
+                  }
+                ],
+                "url": "https://podcasts.apple.com/gb/podcast/football-weekly-talk/id1000000003"
+              }
+            ]
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Empty chart",
+      "replies": {
+        "https://rss.marketingtools.apple.com/api/v2/gb/podcasts/top/10/podcasts.json": {
+          "feed": {
+            "results": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Light Switch Grid",
+  "prompt": "A puzzle of lights on a 4 by 4 grid. A tap flips a light and its neighbors; turn every light off. Counts the lights on and your moves, keeps puzzles solved and your best. New puzzle button.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Turn every light off. A tap flips a light and the ones next to it.",
+    "tags": ["game", "puzzle"],
+    "sizes": {
+      "small": "Its own 3 by 3 board, the lights still on and a new puzzle button.",
+      "medium": "The 4 by 4 board, the lights on, your moves and New puzzle.",
+      "large": "A bigger board with puzzles solved, your best and the puzzle number.",
+      "extraLarge": "The biggest board, with the same counts under it."
+    },
+    "setup": [
+      {
+        "name": "SIZE",
+        "default": "4",
+        "about": "The board is this many lights a side. 5 is hard mode."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Every puzzle is made in the widget and can always be solved."
+  }
+}

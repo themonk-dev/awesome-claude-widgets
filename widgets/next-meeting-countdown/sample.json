@@ -1,0 +1,146 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_events": {
+      "accessRole": "owner",
+      "defaultReminders": [{ "method": "popup", "minutes": 10 }],
+      "summary": "sam@example.com",
+      "timeZone": "Europe/London",
+      "updated": "2026-12-18T08:10:00Z",
+      "events": [
+        {
+          "id": "a1b2c3_20261218T100000Z",
+          "summary": "Team standup",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YTFiMmMzXzIwMjYxMjE4VDEwMDAwMFo",
+          "start": { "dateTime": "2026-12-18T10:00:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-18T10:15:00+00:00", "timeZone": "Europe/London" },
+          "conferenceUrl": "https://meet.google.com/abc-defg-hij",
+          "recurringEventId": "a1b2c3",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            { "email": "alex@example.com", "responseStatus": "accepted" },
+            { "email": "rio@example.com", "responseStatus": "needsAction" },
+            { "email": "jo@example.com", "responseStatus": "tentative" }
+          ]
+        },
+        {
+          "id": "f0cus1",
+          "summary": "Focus time",
+          "status": "confirmed",
+          "eventType": "FOCUS_TIME",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZjBjdXMx",
+          "start": { "dateTime": "2026-12-18T10:30:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-18T12:00:00+00:00", "timeZone": "Europe/London" }
+        },
+        {
+          "id": "d3s1gn",
+          "summary": "Design review: onboarding flow",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZDNzMWdu",
+          "start": { "dateTime": "2026-12-18T13:00:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-18T14:00:00+00:00", "timeZone": "Europe/London" },
+          "conferenceUrl": "https://teams.microsoft.com/meet/29384756102?p=SampleOnly1",
+          "attendees": [
+            { "email": "sam@example.com", "self": true, "responseStatus": "accepted" },
+            { "email": "maya@example.com", "organizer": true, "responseStatus": "accepted" },
+            { "email": "lee@example.com", "responseStatus": "accepted" }
+          ]
+        },
+        {
+          "id": "d3cl1n",
+          "summary": "Vendor pitch",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZDNjbDFu",
+          "start": { "dateTime": "2026-12-18T15:00:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-18T15:30:00+00:00", "timeZone": "Europe/London" },
+          "attendees": [
+            { "email": "sam@example.com", "self": true, "responseStatus": "declined" },
+            { "email": "sales@example.org", "organizer": true, "responseStatus": "accepted" }
+          ]
+        },
+        {
+          "id": "c0ff33",
+          "summary": "Coffee with Robin",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YzBmZjMz",
+          "start": { "dateTime": "2026-12-18T16:30:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-18T17:00:00+00:00", "timeZone": "Europe/London" },
+          "attendees": [
+            { "email": "sam@example.com", "self": true, "responseStatus": "accepted" },
+            { "email": "robin@example.com", "organizer": true, "responseStatus": "accepted" }
+          ]
+        },
+        {
+          "id": "a1b2c3_20261221T100000Z",
+          "summary": "Team standup",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YTFiMmMzXzIwMjYxMjIxVDEwMDAwMFo",
+          "start": { "dateTime": "2026-12-21T10:00:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-21T10:15:00+00:00", "timeZone": "Europe/London" },
+          "conferenceUrl": "https://meet.google.com/abc-defg-hij",
+          "recurringEventId": "a1b2c3",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            { "email": "alex@example.com", "responseStatus": "accepted" }
+          ]
+        },
+        {
+          "id": "w33kly_20261222T150000Z",
+          "summary": "Weekly demo",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dzMza2x5",
+          "start": { "dateTime": "2026-12-22T15:00:00+00:00", "timeZone": "Europe/London" },
+          "end": { "dateTime": "2026-12-22T16:00:00+00:00", "timeZone": "Europe/London" },
+          "conferenceUrl": "https://meet.google.com/dem-oweek-lyy",
+          "recurringEventId": "w33kly",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            { "email": "team@example.com", "responseStatus": "needsAction" }
+          ]
+        }
+      ]
+    }
+  },
+  "states": [
+    { "name": "Before standup", "taps": [] },
+    { "name": "Standup now", "now": "2026-12-18T10:05:00", "taps": [] },
+    { "name": "Design review later today", "now": "2026-12-18T11:00:00", "taps": [] },
+    {
+      "name": "Design review soon, after refresh",
+      "now": "2026-12-18T12:20:00",
+      "taps": ["refresh"]
+    },
+    { "name": "Nothing more today", "now": "2026-12-18T17:30:00", "taps": [] },
+    {
+      "name": "Clear week",
+      "connector": {
+        "list_events": { "accessRole": "owner", "timeZone": "Europe/London", "events": [] }
+      },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

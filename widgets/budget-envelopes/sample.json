@@ -1,0 +1,32 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_values": {
+      "range": "Budget!A1:E21",
+      "majorDimension": "ROWS",
+      "values": [
+        ["Category", "Month budget", "Month spent", "Week budget", "Week spent"],
+        ["Groceries", "£400", "£312.40", "£95", "£61.20"],
+        ["Eating out", "£150", "£171.80", "£35", "£42.50"],
+        ["Transport", "£120", "£64.00", "£30", "£16.00"],
+        ["Home", "£200", "£88.15", "£45", "£0"],
+        ["Fun", "£100", "£83.00", "£25", "£24.00"],
+        ["Gifts", "£250", "£196.00", "£60", "£55.00"],
+        ["Clothes", "£80", "£12.99", "£20", "£12.99"],
+        ["Coffee", "£40", "£31.60", "£10", "£7.80"]
+      ]
+    }
+  },
+  "states": [
+    { "name": "Month", "taps": [] },
+    { "name": "Week", "taps": [["show", { "value": "week" }]] },
+    { "name": "Refreshed", "taps": ["refresh"] },
+    {
+      "name": "Empty sheet",
+      "connector": { "get_values": { "range": "Budget!A1:E21", "majorDimension": "ROWS" } },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

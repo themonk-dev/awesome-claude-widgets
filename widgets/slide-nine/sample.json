@@ -1,0 +1,38 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First board", "taps": [] },
+    {
+      "name": "In play",
+      "taps": [
+        ["slide", { "place": 5 }],
+        ["slide", { "place": 4 }],
+        ["slide", { "place": 1 }]
+      ]
+    },
+    {
+      "name": "Solved",
+      "taps": [
+        ["slide", { "place": 5 }],
+        ["slide", { "place": 4 }],
+        ["slide", { "place": 1 }],
+        ["slide", { "place": 2 }],
+        ["slide", { "place": 5 }],
+        ["slide", { "place": 8 }],
+        ["slide", { "place": 7 }],
+        ["slide", { "place": 4 }],
+        ["slide", { "place": 5 }],
+        ["slide", { "place": 8 }]
+      ]
+    },
+    { "name": "Shuffle asks first", "taps": [["shuffle", { "sure": false }]] },
+    {
+      "name": "New deal",
+      "taps": [
+        ["shuffle", { "sure": false }],
+        ["shuffle", { "sure": true }]
+      ]
+    }
+  ]
+}

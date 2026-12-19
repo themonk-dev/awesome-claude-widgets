@@ -1,0 +1,34 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Morning not logged yet", "taps": [] },
+    { "name": "Due now", "now": "2026-12-18T08:20:00", "taps": [] },
+    { "name": "Morning taken", "taps": [["tick", { "id": "am", "on": true }]] },
+    {
+      "name": "Morning undone",
+      "taps": [
+        ["tick", { "id": "am", "on": true }],
+        ["tick", { "id": "am", "on": false }]
+      ]
+    },
+    { "name": "From the control", "taps": ["logNext"] },
+    {
+      "name": "Both taken",
+      "taps": [
+        ["tick", { "id": "am", "on": true }],
+        ["tick", { "id": "pm", "on": true }]
+      ]
+    },
+    {
+      "name": "Evening, morning missed",
+      "now": "2026-12-18T21:30:00",
+      "taps": []
+    },
+    {
+      "name": "After midnight counts for the evening",
+      "now": "2026-12-19T00:30:00",
+      "taps": ["logNext"]
+    }
+  ]
+}

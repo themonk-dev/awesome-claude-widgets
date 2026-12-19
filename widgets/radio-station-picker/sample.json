@@ -1,0 +1,133 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://de1.api.radio-browser.info/json/stations/bytag/*": [
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000001",
+        "name": "Late Night Jazz",
+        "tags": "jazz,smooth jazz,late night",
+        "country": "United Kingdom",
+        "countrycode": "GB",
+        "codec": "MP3",
+        "bitrate": 128,
+        "lastcheckok": 1,
+        "clickcount": 4210
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000002",
+        "name": "Swing Street Radio",
+        "tags": "jazz,swing,big band",
+        "country": "United States Of America",
+        "countrycode": "US",
+        "codec": "MP3",
+        "bitrate": 192,
+        "lastcheckok": 1,
+        "clickcount": 3880
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000003",
+        "name": "Café Bebop",
+        "tags": "jazz,bebop,cafe",
+        "country": "France",
+        "countrycode": "FR",
+        "codec": "AAC",
+        "bitrate": 96,
+        "lastcheckok": 1,
+        "clickcount": 2975
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000004",
+        "name": "Jazz Garden FM",
+        "tags": "jazz,vocal jazz",
+        "country": "Germany",
+        "countrycode": "DE",
+        "codec": "MP3",
+        "bitrate": 128,
+        "lastcheckok": 1,
+        "clickcount": 2410
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000005",
+        "name": "Blue Hour Radio",
+        "tags": "jazz,lounge,chill",
+        "country": "Netherlands",
+        "countrycode": "NL",
+        "codec": "AAC",
+        "bitrate": 64,
+        "lastcheckok": 1,
+        "clickcount": 1990
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000006",
+        "name": "Harbour Jazz",
+        "tags": "jazz,modern jazz",
+        "country": "Canada",
+        "countrycode": "CA",
+        "codec": "MP3",
+        "bitrate": 128,
+        "lastcheckok": 1,
+        "clickcount": 1720
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000007",
+        "name": "Sunday Standards",
+        "tags": "jazz,standards",
+        "country": "United Kingdom",
+        "countrycode": "GB",
+        "codec": "MP3",
+        "bitrate": 160,
+        "lastcheckok": 1,
+        "clickcount": 1540
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000008",
+        "name": "Piano Trio Radio",
+        "tags": "jazz,piano",
+        "country": "Italy",
+        "countrycode": "IT",
+        "codec": "MP3",
+        "bitrate": 128,
+        "lastcheckok": 1,
+        "clickcount": 1310
+      },
+      {
+        "stationuuid": "9a1c0000-0000-4000-8000-000000000009",
+        "name": "Cool Jazz 24",
+        "tags": "jazz,cool jazz",
+        "country": "Spain",
+        "countrycode": "ES",
+        "codec": "AAC",
+        "bitrate": 128,
+        "lastcheckok": 1,
+        "clickcount": 1105
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "First 3",
+      "taps": []
+    },
+    {
+      "name": "Another 3",
+      "taps": ["another"]
+    },
+    {
+      "name": "Round again",
+      "taps": ["another", "another", "another"]
+    },
+    {
+      "name": "No stations",
+      "replies": {
+        "https://de1.api.radio-browser.info/json/stations/bytag/*": []
+      },
+      "taps": ["another"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

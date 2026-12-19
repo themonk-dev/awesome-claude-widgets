@@ -1,0 +1,28 @@
+{
+  "name": "Plant Watering",
+  "prompt": "Each of my plants with the days since it was last watered; thirsty ones turn orange. A tap on a plant logs it as watered today, with Undo. The plants and how often each needs water are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Days since each plant was watered, the thirsty ones in orange. Tap a plant to water it.",
+    "tags": ["home", "plants"],
+    "sizes": {
+      "small": "How many are thirsty, the plant most in need and a Water button.",
+      "medium": "The two plants most in need, each with a ring of days since watering.",
+      "large": "Every plant with its ring, how often it needs water and when it's due.",
+      "extraLarge": "Adds how many plants are due on each of the next 7 days.",
+      "lockScreen": "A gauge of thirsty plants, the first of them, or one line."
+    },
+    "setup": [
+      {
+        "name": "PLANTS",
+        "default": "Monstera, Fern, Snake plant, Basil, Pothos",
+        "about": "Each plant's name, how many days between waterings, and when you last watered it."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. When you water each plant stays in the widget's own state."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Cycle Progress Gauge",
+  "prompt": "Done against total issues in my Linear team's current cycle, with the days left and the issues by status. A tap on the ring opens the cycle in Linear, and a refresh button.",
+  "hosts": ["linear.app"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Linear", "tools": ["list_cycles", "list_issues"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "How much of your Linear team's current cycle is done, as a ring, with the days left.",
+    "tags": ["work", "linear", "projects"],
+    "sizes": {
+      "small": "A ring, the cycle name, days left and done of total.",
+      "medium": "A bigger ring with the percent, done of total and days left.",
+      "large": "Adds the issues by status as bars.",
+      "extraLarge": "Adds the cycle dates with today marked, and more statuses.",
+      "lockScreen": "A percent gauge, done of total with days left, or one line."
+    },
+    "setup": [
+      {
+        "name": "TEAM",
+        "default": "WEB",
+        "about": "Your Linear team key, the letters before an issue number."
+      },
+      {
+        "name": "DONE_NAMES",
+        "default": "Done, Completed",
+        "about": "Status names that count as done, used when Linear sends no status type."
+      },
+      {
+        "name": "DROP_NAMES",
+        "default": "Canceled, Cancelled, Duplicate",
+        "about": "Status names left out of the total."
+      }
+    ],
+    "data": "Reads the current cycle and its issues through the Linear connector every 30 minutes. Only counts by status are kept. A tap opens the cycle in Linear."
+  }
+}

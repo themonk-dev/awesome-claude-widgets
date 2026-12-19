@@ -1,0 +1,15 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"ideas\": [{\"dish\": \"Shakshuka with crusty bread\", \"how\": \"Simmer tomatoes with onion and garlic, crack in eggs and cover until just set.\", \"uses\": [\"tomatoes\", \"eggs\", \"onions\", \"garlic\"], \"minutes\": 25}, {\"dish\": \"Pea and cheddar risotto\", \"how\": \"Toast rice with onion, add stock a ladle at a time, then fold in peas and cheese.\", \"uses\": [\"rice\", \"onions\", \"frozen peas\", \"cheddar\"], \"minutes\": 35}, {\"dish\": \"Garlic pasta with peas\", \"how\": \"Cook pasta with the peas, toss with garlic fried in oil and plenty of cheese.\", \"uses\": [\"pasta\", \"frozen peas\", \"garlic\", \"cheddar\"], \"minutes\": 15}]}",
+    "{\"ideas\":[{\"dish\":\"Cheesy baked rice\",\"how\":\"Stir cooked rice with fried onion, peas and cheddar, then bake until the top is golden.\",\"uses\":[\"rice\",\"onions\",\"frozen peas\",\"cheddar\"],\"minutes\":30},{\"dish\":\"Tomato and egg noodles\",\"how\":\"Fry garlic and tomatoes until soft, scramble in the eggs and toss with pasta.\",\"uses\":[\"pasta\",\"tomatoes\",\"eggs\",\"garlic\"],\"minutes\":20},{\"dish\":\"Onion and pea frittata\",\"how\":\"Soften onions in a pan, add peas and beaten eggs, then finish under the grill.\",\"uses\":[\"eggs\",\"onions\",\"frozen peas\"],\"minutes\":25}]}"
+  ],
+  "states": [
+    { "name": "First idea", "taps": [] },
+    { "name": "Another idea", "taps": ["another"] },
+    { "name": "New ideas from Claude", "taps": ["another", "another", "another"] },
+    { "name": "Claude gives nothing", "ask": ["No ideas, sorry."], "taps": [] },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

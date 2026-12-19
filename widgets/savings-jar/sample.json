@@ -1,0 +1,72 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Empty jar", "taps": [] },
+    {
+      "name": "Saving",
+      "taps": [
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 20 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 10 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 20 }],
+        ["add", { "by": 50 }]
+      ]
+    },
+    { "name": "After Undo", "taps": [["add", { "by": 50 }], ["add", { "by": 20 }], "undo"] },
+    {
+      "name": "Jar full",
+      "taps": [
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }]
+      ]
+    },
+    {
+      "name": "New jar",
+      "taps": [
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        ["add", { "by": 50 }],
+        "restart"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Pollen Watch",
+  "prompt": "Grass, birch and ragweed pollen where I am now, in Europe, with buttons to switch plant and the next 12 hours. Open-Meteo air quality API, no key.",
+  "hosts": ["air-quality-api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "How much grass, birch or ragweed pollen is in the air where you are, in Europe.",
+    "tags": ["health", "weather", "allergy"],
+    "sizes": {
+      "small": "The band word, the count and a bar, with a button for the next plant.",
+      "medium": "Tabs for each plant, the band, the count and the peak in the next 12 hours.",
+      "large": "Adds your place and the next 12 hours as columns.",
+      "extraLarge": "Adds all three plants as bars.",
+      "lockScreen": "A gauge, the plant's band with the other two, or one line."
+    },
+    "setup": [
+      {
+        "name": "PLANTS",
+        "default": "Grass, birch and ragweed with a rough scale",
+        "about": "Grains per cubic metre where each band starts. Change them to your local scale."
+      }
+    ],
+    "data": "Sends your location, rounded to about 1 km, to Open-Meteo's free air quality API once an hour. The forecast covers Europe only."
+  }
+}

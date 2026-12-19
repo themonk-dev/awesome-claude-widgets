@@ -1,0 +1,246 @@
+{
+  "now": "2026-12-18T15:50:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_events": {
+      "accessRole": "owner",
+      "summary": "sam@example.com",
+      "timeZone": "Europe/London",
+      "updated": "2026-12-18T08:10:00Z",
+      "events": [
+        {
+          "id": "a1b2c3_20261218T100000Z",
+          "summary": "Team standup",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YTFiMmMzXzIwMjYxMjE4VDEwMDAwMFo",
+          "start": {
+            "dateTime": "2026-12-18T10:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T10:15:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "conferenceUrl": "https://meet.google.com/abc-defg-hij",
+          "location": "https://meet.google.com/abc-defg-hij",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "alex@example.com",
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "c0ff33",
+          "summary": "Coffee with Priya",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YzBmZjMz",
+          "location": "Riverside Coffee, 2 Park Street, London",
+          "start": {
+            "dateTime": "2026-12-18T16:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T17:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "priya@example.com",
+              "organizer": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "f0cus1",
+          "summary": "Focus time",
+          "status": "confirmed",
+          "eventType": "FOCUS_TIME",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZjBjdXMx",
+          "start": {
+            "dateTime": "2026-12-19T10:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-19T12:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "cl13nt",
+          "summary": "Quarterly review with Northwind Design",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=Y2wxM250",
+          "location": "Northwind Design, 45 Example Road, London",
+          "start": {
+            "dateTime": "2026-12-21T11:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-21T12:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "dana@example.org",
+              "organizer": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "d3cl1n",
+          "summary": "Vendor lunch",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZDNjbDFu",
+          "location": "Corner Kitchen, King's Cross",
+          "start": {
+            "dateTime": "2026-12-22T12:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-22T13:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "declined"
+            },
+            {
+              "email": "sales@example.org",
+              "organizer": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "w0rksh",
+          "summary": "Design workshop",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dzBya3No",
+          "location": "Room 4B, Example House, 10 Southwark Street, London",
+          "start": {
+            "dateTime": "2026-12-22T14:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-22T16:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "conferenceUrl": "https://meet.google.com/xyz-uvwq-rst",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "lee@example.com",
+              "organizer": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "d3nt1s",
+          "summary": "Dentist",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZDNudDFz",
+          "location": "Bridge Dental, 12 Tooley Street, London",
+          "start": {
+            "dateTime": "2026-12-23T09:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-23T09:45:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "w33kly",
+          "summary": "Weekly demo",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dzMza2x5",
+          "start": {
+            "dateTime": "2026-12-23T15:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-23T16:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "conferenceUrl": "https://meet.google.com/dem-oweek-lyy",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "organizer": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Coffee in 40 minutes",
+      "taps": []
+    },
+    {
+      "name": "Morning",
+      "now": "2026-12-18T09:40:00",
+      "taps": []
+    },
+    {
+      "name": "During coffee",
+      "now": "2026-12-18T16:40:00",
+      "taps": []
+    },
+    {
+      "name": "Next one Monday",
+      "now": "2026-12-19T10:00:00",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No meetings",
+      "connector": {
+        "list_events": {
+          "timeZone": "Europe/London"
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

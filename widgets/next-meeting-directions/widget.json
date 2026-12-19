@@ -1,0 +1,32 @@
+{
+  "name": "Next Meeting Directions",
+  "prompt": "Where my next in-person meeting is and when it starts, from Google Calendar, with a live countdown in the last hour. Go opens directions in Apple Maps, walking by default, and a tap on the meeting opens it in Calendar.",
+  "hosts": ["maps.apple.com", "www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Calendar", "tools": ["list_events"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 10 }
+  ],
+  "about": {
+    "summary": "Where your next in-person meeting is and when it starts, with Go for directions in Maps.",
+    "tags": ["calendar", "travel", "work"],
+    "sizes": {
+      "small": "One meeting a page: the start, the place and Go.",
+      "medium": "Two meetings a page, each with its place, when and Go.",
+      "large": "The next start big with Go, the place and title, then later meetings.",
+      "extraLarge": "Adds how many in-person meetings fall on each of the next 7 days.",
+      "lockScreen": "The start or a countdown, with the place and title."
+    },
+    "setup": [
+      {
+        "name": "MODE",
+        "default": "w",
+        "about": "How Maps plans the way: w to walk, d to drive, r for public transport."
+      }
+    ],
+    "data": "Reads the next 7 days through the Google Calendar connector every 30 minutes and keeps only meetings with a place. Go sends the place to Apple Maps. Places and titles are hidden when the iPhone is locked."
+  }
+}

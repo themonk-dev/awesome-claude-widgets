@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-18T07:44:00Z",
+  "games": [
+    {
+      "team": "Riverside FC",
+      "opponent": "Northgate Utd",
+      "home": true,
+      "start": "2026-12-19T12:30:00Z",
+      "comp": "League",
+      "link": "https://www.bbc.co.uk/sport/football/sample-riverside-v-northgate"
+    },
+    {
+      "team": "Harbour Hawks",
+      "opponent": "Westbrook",
+      "home": false,
+      "start": "2026-12-19T15:00:00Z",
+      "comp": "Rugby cup",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/sample-westbrook-v-harbour-hawks"
+    },
+    {
+      "team": "Riverside Women",
+      "opponent": "Ashford Town",
+      "home": true,
+      "start": "2026-12-20T14:00:00Z",
+      "comp": "Women's league",
+      "link": "https://www.espn.com/soccer/sample-riverside-women-v-ashford-town"
+    }
+  ]
+}

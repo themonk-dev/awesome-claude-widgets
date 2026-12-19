@@ -1,0 +1,27 @@
+{
+  "name": "Dinner Decider",
+  "prompt": "A random meal with its photo, cuisine and ingredients, a new one each day. An Another button loads a new meal, and a tap on the photo or name opens the recipe on TheMealDB. Public data from TheMealDB.",
+  "hosts": ["www.themealdb.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    }
+  ],
+  "about": {
+    "summary": "A random meal to cook tonight, with its photo and ingredients. Another picks a new one.",
+    "tags": ["food", "cooking"],
+    "sizes": {
+      "small": "A small photo, the meal's name and Another.",
+      "medium": "The photo beside the cuisine, the name and Another.",
+      "large": "The photo as a banner, the name, the first ingredients, Another and Recipe.",
+      "extraLarge": "Adds every ingredient with its measure."
+    },
+    "setup": [],
+    "data": "Reads a random meal and its photo from TheMealDB's free public API, with no account. It uses TheMealDB's free test key, which may stop working. Only the meal shown is kept. A tap opens the meal on TheMealDB."
+  }
+}

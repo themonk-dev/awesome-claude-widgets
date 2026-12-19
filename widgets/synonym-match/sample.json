@@ -1,0 +1,376 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.datamuse.com/words?max=6&rel_syn=brave": [
+      {
+        "word": "courageous",
+        "score": 2841
+      },
+      {
+        "word": "fearless",
+        "score": 2104
+      },
+      {
+        "word": "bold",
+        "score": 1530
+      },
+      {
+        "word": "valiant",
+        "score": 1202
+      },
+      {
+        "word": "plucky",
+        "score": 640
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=quick": [
+      {
+        "word": "fast",
+        "score": 3010
+      },
+      {
+        "word": "speedy",
+        "score": 2207
+      },
+      {
+        "word": "rapid",
+        "score": 1871
+      },
+      {
+        "word": "nimble",
+        "score": 802
+      },
+      {
+        "word": "agile",
+        "score": 655
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=happy": [
+      {
+        "word": "glad",
+        "score": 2930
+      },
+      {
+        "word": "cheerful",
+        "score": 2402
+      },
+      {
+        "word": "joyful",
+        "score": 1730
+      },
+      {
+        "word": "content",
+        "score": 1209
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=angry": [
+      {
+        "word": "furious",
+        "score": 2711
+      },
+      {
+        "word": "irate",
+        "score": 1640
+      },
+      {
+        "word": "cross",
+        "score": 1555
+      },
+      {
+        "word": "mad",
+        "score": 1302
+      },
+      {
+        "word": "livid",
+        "score": 901
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=tiny": [
+      {
+        "word": "minute",
+        "score": 2501
+      },
+      {
+        "word": "small",
+        "score": 2390
+      },
+      {
+        "word": "wee",
+        "score": 1120
+      },
+      {
+        "word": "little",
+        "score": 1001
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=huge": [
+      {
+        "word": "enormous",
+        "score": 2802
+      },
+      {
+        "word": "vast",
+        "score": 2240
+      },
+      {
+        "word": "giant",
+        "score": 1960
+      },
+      {
+        "word": "massive",
+        "score": 1700
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=calm": [
+      {
+        "word": "serene",
+        "score": 2420
+      },
+      {
+        "word": "tranquil",
+        "score": 2100
+      },
+      {
+        "word": "still",
+        "score": 1500
+      },
+      {
+        "word": "placid",
+        "score": 980
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=smart": [
+      {
+        "word": "clever",
+        "score": 2950
+      },
+      {
+        "word": "bright",
+        "score": 2203
+      },
+      {
+        "word": "sharp",
+        "score": 1720
+      },
+      {
+        "word": "witty",
+        "score": 640
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=bright": [
+      {
+        "word": "vivid",
+        "score": 2640
+      },
+      {
+        "word": "radiant",
+        "score": 2110
+      },
+      {
+        "word": "shiny",
+        "score": 1480
+      },
+      {
+        "word": "clever",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=quiet": [
+      {
+        "word": "silent",
+        "score": 2640
+      },
+      {
+        "word": "hushed",
+        "score": 2110
+      },
+      {
+        "word": "still",
+        "score": 1480
+      },
+      {
+        "word": "mute",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=odd": [
+      {
+        "word": "strange",
+        "score": 2640
+      },
+      {
+        "word": "weird",
+        "score": 2110
+      },
+      {
+        "word": "peculiar",
+        "score": 1480
+      },
+      {
+        "word": "curious",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=brief": [
+      {
+        "word": "short",
+        "score": 2640
+      },
+      {
+        "word": "concise",
+        "score": 2110
+      },
+      {
+        "word": "fleeting",
+        "score": 1480
+      },
+      {
+        "word": "terse",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=eager": [
+      {
+        "word": "keen",
+        "score": 2640
+      },
+      {
+        "word": "avid",
+        "score": 2110
+      },
+      {
+        "word": "zealous",
+        "score": 1480
+      },
+      {
+        "word": "ardent",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=weary": [
+      {
+        "word": "tired",
+        "score": 2640
+      },
+      {
+        "word": "worn",
+        "score": 2110
+      },
+      {
+        "word": "drained",
+        "score": 1480
+      },
+      {
+        "word": "jaded",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=bold": [
+      {
+        "word": "daring",
+        "score": 2640
+      },
+      {
+        "word": "brave",
+        "score": 2110
+      },
+      {
+        "word": "fearless",
+        "score": 1480
+      },
+      {
+        "word": "brash",
+        "score": 905
+      }
+    ],
+    "https://api.datamuse.com/words?max=6&rel_syn=vast": [
+      {
+        "word": "immense",
+        "score": 2640
+      },
+      {
+        "word": "huge",
+        "score": 2110
+      },
+      {
+        "word": "wide",
+        "score": 1480
+      },
+      {
+        "word": "boundless",
+        "score": 905
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "First word",
+      "taps": []
+    },
+    {
+      "name": "Answered",
+      "taps": [
+        [
+          "pick",
+          {
+            "index": 1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "In play",
+      "taps": [
+        [
+          "pick",
+          {
+            "index": 0
+          }
+        ],
+        "next",
+        [
+          "pick",
+          {
+            "index": 2
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Answers in small",
+      "taps": ["answers"]
+    },
+    {
+      "name": "Many words",
+      "taps": [
+        "next",
+        "next",
+        "next",
+        "next",
+        "next",
+        "next",
+        [
+          "pick",
+          {
+            "index": 3
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": [
+        [
+          "pick",
+          {
+            "index": 1
+          }
+        ],
+        "next",
+        "next"
+      ]
+    }
+  ]
+}

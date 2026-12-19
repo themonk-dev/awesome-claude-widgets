@@ -1,0 +1,33 @@
+{
+  "name": "Bedtime Routine",
+  "prompt": "A child's bedtime steps to tick (bath, teeth, book, lights), how many are left and which is next. The ticks start again each afternoon. The steps are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "A child's bedtime steps to tick off, with a ring that fills and the next step to do.",
+    "tags": ["family", "kids"],
+    "sizes": {
+      "small": "Steps left, the next step and a Done button that ticks it.",
+      "medium": "The ring with a moon, steps left and every step to tick.",
+      "large": "Each step as a row with the time it was ticked.",
+      "extraLarge": "Adds the last 7 nights as columns.",
+      "lockScreen": "A gauge of steps done, the next step over a bar, or one line."
+    },
+    "setup": [
+      {
+        "name": "STEPS",
+        "default": "Bath, Teeth, Book, Lights",
+        "about": "Your steps in order, each with an icon."
+      },
+      {
+        "name": "RESET",
+        "default": "15",
+        "about": "Hour on a 24 hour clock when the ticks start again for the next night."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state for 35 nights."
+  }
+}

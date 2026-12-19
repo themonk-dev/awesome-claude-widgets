@@ -1,0 +1,31 @@
+{
+  "name": "Next Episode Countdown",
+  "prompt": "Days to the next episode of one TV show, with the episode's number, name and air time in my time zone, and a live countdown on the last day. A tap opens the show page. The show is a constant at the top. Public data from TVmaze.",
+  "hosts": ["api.tvmaze.com", "www.tvmaze.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 360 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Days to the next episode of one TV show, with its name and air time in your time zone.",
+    "tags": ["tv", "countdown"],
+    "sizes": {
+      "small": "The show, days to go and the episode's day and time.",
+      "medium": "Adds the episode number and a ring that fills over the week before.",
+      "large": "Adds the last episode that aired and a button for the show page.",
+      "extraLarge": "Adds the next 7 days with the air day marked.",
+      "lockScreen": "Days to go, the episode and its time, or one line."
+    },
+    "setup": [
+      {
+        "name": "SHOW",
+        "default": "The Simpsons",
+        "about": "The show's name as written on TVmaze."
+      }
+    ],
+    "data": "Reads public show data from the TVmaze API every 6 hours. Only the show's name is sent. TVmaze data is shared under CC BY-SA, credited on the widget."
+  }
+}

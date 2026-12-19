@@ -1,0 +1,42 @@
+{
+  "name": "Spotify Now Playing",
+  "prompt": "What is playing on your Spotify now: the song or episode, who it is by and a bar of how far in it is, which moves live while it plays. A tap on the title opens it in Spotify; Refresh reads again. No cover art. Uses the Spotify connector.",
+  "hosts": ["open.spotify.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "Spotify",
+    "tools": ["get_currently_playing"]
+  },
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 30
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": "second"
+    }
+  ],
+  "about": {
+    "summary": "The song or episode playing on your Spotify, who it is by and how far in.",
+    "tags": ["music", "spotify"],
+    "sizes": {
+      "small": "Playing or paused, the title and a bar.",
+      "medium": "Adds the artist, the times at the bar's ends and Refresh.",
+      "large": "Adds a music note, the album and Open in Spotify.",
+      "extraLarge": "Adds a panel with album, length and type.",
+      "lockScreen": "Playing or paused, the title and artist, or the title."
+    },
+    "setup": [
+      {
+        "name": "REFRESH_MINUTES",
+        "default": "30",
+        "about": "Minutes between reads of Spotify."
+      }
+    ],
+    "data": "Reads what is playing from your Spotify through the connector, on your iPhone. A tap opens the song in Spotify. Nothing is kept but the last song."
+  }
+}

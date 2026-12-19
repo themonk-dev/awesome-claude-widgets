@@ -1,0 +1,228 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/Berlin",
+  "replies": {
+    "https://openholidaysapi.org/SchoolHolidays?countryIsoCode=DE&subdivisionCode=DE-BE*": [
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1101",
+        "startDate": "2026-07-09",
+        "endDate": "2026-08-22",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Summer holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1102",
+        "startDate": "2026-10-19",
+        "endDate": "2026-10-31",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Autumn holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1103",
+        "startDate": "2026-12-23",
+        "endDate": "2027-01-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Christmas holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1104",
+        "startDate": "2027-02-01",
+        "endDate": "2027-02-06",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Winter holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1105",
+        "startDate": "2027-03-22",
+        "endDate": "2027-04-02",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Easter holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1106",
+        "startDate": "2027-05-07",
+        "endDate": "2027-05-07",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Day off"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1107",
+        "startDate": "2027-05-18",
+        "endDate": "2027-05-19",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Pentecost holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1108",
+        "startDate": "2027-07-01",
+        "endDate": "2027-08-14",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Summer holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      },
+      {
+        "id": "0b6c3a51-7f2e-4d1a-9c41-2f8e6a0d1109",
+        "startDate": "2027-10-11",
+        "endDate": "2027-10-23",
+        "type": "School",
+        "name": [
+          {
+            "language": "EN",
+            "text": "Autumn holidays"
+          }
+        ],
+        "regionalScope": "Regional",
+        "temporalScope": "FullDay",
+        "nationwide": false,
+        "subdivisions": [
+          {
+            "code": "DE-BE",
+            "shortName": "BE"
+          }
+        ]
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Days to go",
+      "taps": []
+    },
+    {
+      "name": "Next break",
+      "taps": ["flip"]
+    },
+    {
+      "name": "Back again",
+      "taps": ["flip", "flip"]
+    },
+    {
+      "name": "On break",
+      "taps": [],
+      "now": "2026-12-28T10:00:00"
+    },
+    {
+      "name": "None listed",
+      "taps": [],
+      "replies": {
+        "https://openholidaysapi.org/SchoolHolidays?countryIsoCode=DE&subdivisionCode=DE-BE*": []
+      }
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

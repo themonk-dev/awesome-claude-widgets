@@ -1,0 +1,28 @@
+{
+  "name": "Home Upkeep Clock",
+  "prompt": "Home jobs like the air filter, smoke alarm battery and fridge filter, each with the days until it is due, due ones first. Done on a job resets its clock, and Undo takes back the last Done. The jobs are a list at the top of the code.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Which home job is due next, like the air filter or smoke alarm, with a ring of time left on each.",
+    "tags": ["home", "chores"],
+    "sizes": {
+      "small": "One job a page with its days left, Done and Undo.",
+      "medium": "Two jobs a page, each with its ring and Done.",
+      "large": "Five jobs a page.",
+      "extraLarge": "The next job big with its ring, then all the jobs.",
+      "lockScreen": "Days to the next job, the job and when, or one line."
+    },
+    "setup": [
+      {
+        "name": "JOBS",
+        "default": "Six jobs, from the air filter every 90 days to the gutters every 180",
+        "about": "Each job's short id, name, days between two times and icon."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The day each job was last done stays in the widget's own state."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Hourly Stretch Card",
+  "prompt": "A new desk stretch each hour of the work day, with how long to hold it and 2 plain steps, Done and Another buttons, a row of hour dots and a ring of the stretches done today. Outside work hours it shows the first stretch of the next work day. Built in, no web data.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }],
+  "about": {
+    "summary": "A new desk stretch each work hour, with how to do it and a ring of the ones done today.",
+    "tags": ["health", "work"],
+    "sizes": {
+      "small": "This hour's stretch and how long to hold it, with Done and Another.",
+      "medium": "Adds the hour and a ring of today's stretches.",
+      "large": "Adds 2 short steps and a dot for each work hour.",
+      "extraLarge": "Adds the next 2 stretches.",
+      "lockScreen": "A gauge of today's stretches, this hour's stretch, or one line."
+    },
+    "setup": [
+      {
+        "name": "START",
+        "default": "9",
+        "about": "First work hour with a stretch, on a 24-hour clock."
+      },
+      { "name": "LAST", "default": "16", "about": "Last work hour with a stretch." },
+      {
+        "name": "WORK_DAYS",
+        "default": "Monday to Friday",
+        "about": "Days with stretches, 1 for Monday to 7 for Sunday."
+      }
+    ],
+    "data": "Built in: 12 stretches. Nothing leaves your iPhone, and your ticks stay in the widget for the day."
+  }
+}

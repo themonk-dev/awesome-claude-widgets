@@ -1,0 +1,44 @@
+{
+  "name": "Latest Podcast Episode",
+  "prompt": "The newest episode of one show, The Daily by default, with when it came out and how long it runs, and the lengths of the last 5 episodes. A tap opens the episode in Apple Podcasts. The show is a constant at the top.",
+  "hosts": ["itunes.apple.com", "podcasts.apple.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 120
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "The newest episode of a show you follow, how fresh it is and how long it runs.",
+    "tags": ["podcasts", "audio"],
+    "sizes": {
+      "small": "The show, the episode title, its age and length, and a play button.",
+      "medium": "Adds the lengths of the last 5 episodes and Refresh.",
+      "large": "A bigger title and Play episode.",
+      "extraLarge": "Adds the start of the episode's description.",
+      "lockScreen": "The episode's age, the show and title, or one line."
+    },
+    "setup": [
+      {
+        "name": "SHOW_ID",
+        "default": "1200361736",
+        "about": "The show's Apple Podcasts id, the number after id in its link."
+      },
+      {
+        "name": "SHOW_NAME",
+        "default": "The Daily",
+        "about": "Name shown before the first load."
+      }
+    ],
+    "data": "Reads the show's episodes from Apple's public lookup on itunes.apple.com, with no account. Taps open Apple Podcasts. Nothing else leaves your iPhone."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-18T06:49:00Z",
+  "city": "Lisbon",
+  "start": "2026-12-23",
+  "end": "2026-12-27",
+  "days": [
+    { "date": "2026-12-23", "highC": 15, "lowC": 9, "kind": "partly" },
+    { "date": "2026-12-24", "highC": 14, "lowC": 10, "kind": "rain" },
+    { "date": "2026-12-25", "highC": 13, "lowC": 8, "kind": "cloud" },
+    { "date": "2026-12-26", "highC": 16, "lowC": 9, "kind": "clear" },
+    { "date": "2026-12-27", "highC": 15, "lowC": 10, "kind": "partly" }
+  ],
+  "holidays": [{ "date": "2026-12-25", "name": "Christmas Day" }],
+  "tip": { "text": "Ride tram 28 before 9 to skip queues", "source": "City Guide" }
+}

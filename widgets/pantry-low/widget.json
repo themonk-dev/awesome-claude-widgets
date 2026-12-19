@@ -1,0 +1,28 @@
+{
+  "name": "Pantry Low",
+  "prompt": "Pantry staples as keys. Tap a staple when it runs low and it turns orange with a check; the low ones are your shopping list. Bought clears them after a shop, with Undo. Shows how many are low and when you last shopped. The staples are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Tap the pantry staples that run low; they make your shopping list until you tap Bought.",
+    "tags": ["home", "shopping"],
+    "sizes": {
+      "small": "One staple at a time, with a button to mark it low and one for the next staple.",
+      "medium": "How many are low and Bought, beside a key for each staple.",
+      "large": "Adds the day of the last shop, bigger keys and Undo.",
+      "extraLarge": "Taller keys that say since when each staple is low.",
+      "lockScreen": "How many are low, their names, or one line."
+    },
+    "setup": [
+      {
+        "name": "STAPLES",
+        "default": "Milk, Eggs, Bread, Butter, Rice, Pasta, Coffee, Oil",
+        "about": "4 to 8 short names, in the order the keys show them."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Your low staples and last shop stay in the widget's own state."
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://www.themealdb.com/api/json/v1/1/random.php?n=0": {
+      "meals": [
+        {
+          "idMeal": "53274",
+          "strMeal": "Griddled aubergines with sesame dressing",
+          "strCategory": "Vegetarian",
+          "strArea": "Turkish",
+          "strMealThumb": "https://www.themealdb.com/images/media/meals/yoj48r1763817100.jpg",
+          "strIngredient1": "Aubergine",
+          "strMeasure1": "2 large",
+          "strIngredient2": "Olive Oil",
+          "strMeasure2": "2 tablespoons",
+          "strIngredient3": "Greek Yogurt",
+          "strMeasure3": "250g",
+          "strIngredient4": "Tahini Paste",
+          "strMeasure4": "3  tablespoons",
+          "strIngredient5": "Garlic",
+          "strMeasure5": "1 clove peeled crushed",
+          "strIngredient6": "Lemon",
+          "strMeasure6": "Juice of 1",
+          "strIngredient7": "Coriander",
+          "strMeasure7": "Handful",
+          "strIngredient8": "Parsley",
+          "strMeasure8": "Handful",
+          "strIngredient9": "Mint",
+          "strMeasure9": "Handful"
+        }
+      ]
+    },
+    "https://www.themealdb.com/api/json/v1/1/random.php?n=1": {
+      "meals": [
+        {
+          "idMeal": "52771",
+          "strMeal": "Spicy Arrabiata Penne",
+          "strCategory": "Vegetarian",
+          "strArea": "Italian",
+          "strMealThumb": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg",
+          "strIngredient1": "penne rigate",
+          "strMeasure1": "1 pound",
+          "strIngredient2": "olive oil",
+          "strMeasure2": "1/4 cup",
+          "strIngredient3": "garlic",
+          "strMeasure3": "3 cloves",
+          "strIngredient4": "chopped tomatoes",
+          "strMeasure4": "1 tin ",
+          "strIngredient5": "red chilli flakes",
+          "strMeasure5": "1/2 teaspoon",
+          "strIngredient6": "italian seasoning",
+          "strMeasure6": "1/2 teaspoon",
+          "strIngredient7": "basil",
+          "strMeasure7": "6 leaves",
+          "strIngredient8": "Parmigiano-Reggiano",
+          "strMeasure8": "spinkling"
+        }
+      ]
+    },
+    "https://www.themealdb.com/api/json/v1/1/random.php*": {
+      "meals": [
+        {
+          "idMeal": "52772",
+          "strMeal": "Teriyaki Chicken Casserole",
+          "strCategory": "Chicken",
+          "strArea": "Japanese",
+          "strMealThumb": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+          "strIngredient1": "soy sauce",
+          "strMeasure1": "3/4 cup",
+          "strIngredient2": "water",
+          "strMeasure2": "1/2 cup",
+          "strIngredient3": "brown sugar",
+          "strMeasure3": "1/4 cup",
+          "strIngredient4": "ground ginger",
+          "strMeasure4": "1/2 teaspoon",
+          "strIngredient5": "minced garlic",
+          "strMeasure5": "1/2 teaspoon",
+          "strIngredient6": "cornstarch",
+          "strMeasure6": "4 Tablespoons",
+          "strIngredient7": "chicken breasts",
+          "strMeasure7": "2",
+          "strIngredient8": "stir-fry vegetables",
+          "strMeasure8": "1 (12 oz.)",
+          "strIngredient9": "brown rice",
+          "strMeasure9": "3 cups"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Tonight's meal",
+      "taps": []
+    },
+    {
+      "name": "Another",
+      "taps": ["another"]
+    },
+    {
+      "name": "Two more",
+      "taps": ["another", "another"]
+    },
+    {
+      "name": "No meal",
+      "replies": {
+        "https://www.themealdb.com/api/json/v1/1/random.php*": {
+          "meals": null
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

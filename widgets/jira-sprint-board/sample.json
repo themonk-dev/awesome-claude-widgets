@@ -1,0 +1,634 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "getAccessibleAtlassianResources": {
+      "data": [
+        {
+          "id": "1a2b3c4d-0000-4000-8000-00000000c10d",
+          "url": "https://example.atlassian.net",
+          "name": "example",
+          "scopes": ["read:jira-work"]
+        }
+      ]
+    },
+    "atlassianUserInfo": {
+      "data": {
+        "account_id": "acc-me-0001",
+        "name": "Sam Example",
+        "email": "sam@example.com",
+        "account_type": "atlassian",
+        "account_status": "active"
+      }
+    },
+    "searchJiraIssuesUsingJql": {
+      "data": {
+        "issues": [
+          {
+            "id": "10101",
+            "key": "WEB-201",
+            "fields": {
+              "status": { "name": "To Do", "statusCategory": { "key": "new", "name": "To Do" } },
+              "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+            }
+          },
+          {
+            "id": "10102",
+            "key": "WEB-202",
+            "fields": {
+              "status": { "name": "To Do", "statusCategory": { "key": "new", "name": "To Do" } },
+              "assignee": null
+            }
+          },
+          {
+            "id": "10103",
+            "key": "WEB-203",
+            "fields": {
+              "status": { "name": "To Do", "statusCategory": { "key": "new", "name": "To Do" } },
+              "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+            }
+          },
+          {
+            "id": "10104",
+            "key": "WEB-204",
+            "fields": {
+              "status": { "name": "To Do", "statusCategory": { "key": "new", "name": "To Do" } },
+              "assignee": null
+            }
+          },
+          {
+            "id": "10105",
+            "key": "WEB-205",
+            "fields": {
+              "status": { "name": "Selected", "statusCategory": { "key": "new", "name": "To Do" } },
+              "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+            }
+          },
+          {
+            "id": "10106",
+            "key": "WEB-206",
+            "fields": {
+              "status": {
+                "name": "In Progress",
+                "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+              },
+              "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+            }
+          },
+          {
+            "id": "10107",
+            "key": "WEB-207",
+            "fields": {
+              "status": {
+                "name": "In Progress",
+                "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+              },
+              "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+            }
+          },
+          {
+            "id": "10108",
+            "key": "WEB-208",
+            "fields": {
+              "status": {
+                "name": "In Progress",
+                "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+              },
+              "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+            }
+          },
+          {
+            "id": "10109",
+            "key": "WEB-209",
+            "fields": {
+              "status": {
+                "name": "In Review",
+                "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+              },
+              "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+            }
+          },
+          {
+            "id": "10110",
+            "key": "WEB-210",
+            "fields": {
+              "status": {
+                "name": "In Review",
+                "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+              },
+              "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+            }
+          },
+          {
+            "id": "10111",
+            "key": "WEB-211",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+            }
+          },
+          {
+            "id": "10112",
+            "key": "WEB-212",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+            }
+          },
+          {
+            "id": "10113",
+            "key": "WEB-213",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+            }
+          },
+          {
+            "id": "10114",
+            "key": "WEB-214",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+            }
+          },
+          {
+            "id": "10115",
+            "key": "WEB-215",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+            }
+          },
+          {
+            "id": "10116",
+            "key": "WEB-216",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": null
+            }
+          },
+          {
+            "id": "10117",
+            "key": "WEB-217",
+            "fields": {
+              "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+              "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+            }
+          },
+          {
+            "id": "10118",
+            "key": "WEB-218",
+            "fields": {
+              "status": {
+                "name": "Blocked",
+                "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+              },
+              "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+            }
+          }
+        ],
+        "isLast": true
+      }
+    }
+  },
+  "states": [
+    { "name": "Sprint", "taps": [] },
+    { "name": "After refresh", "taps": ["refresh"] },
+    {
+      "name": "More than one page",
+      "connector": {
+        "getAccessibleAtlassianResources": {
+          "data": [
+            {
+              "id": "1a2b3c4d-0000-4000-8000-00000000c10d",
+              "url": "https://example.atlassian.net",
+              "name": "example",
+              "scopes": ["read:jira-work"]
+            }
+          ]
+        },
+        "atlassianUserInfo": {
+          "data": {
+            "account_id": "acc-me-0001",
+            "name": "Sam Example",
+            "email": "sam@example.com",
+            "account_type": "atlassian",
+            "account_status": "active"
+          }
+        },
+        "searchJiraIssuesUsingJql": {
+          "data": {
+            "issues": [
+              {
+                "id": "10101",
+                "key": "WEB-201",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10102",
+                "key": "WEB-202",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": null
+                }
+              },
+              {
+                "id": "10103",
+                "key": "WEB-203",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10104",
+                "key": "WEB-204",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": null
+                }
+              },
+              {
+                "id": "10105",
+                "key": "WEB-205",
+                "fields": {
+                  "status": {
+                    "name": "Selected",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10106",
+                "key": "WEB-206",
+                "fields": {
+                  "status": {
+                    "name": "In Progress",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10107",
+                "key": "WEB-207",
+                "fields": {
+                  "status": {
+                    "name": "In Progress",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10108",
+                "key": "WEB-208",
+                "fields": {
+                  "status": {
+                    "name": "In Progress",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10109",
+                "key": "WEB-209",
+                "fields": {
+                  "status": {
+                    "name": "In Review",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10110",
+                "key": "WEB-210",
+                "fields": {
+                  "status": {
+                    "name": "In Review",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10111",
+                "key": "WEB-211",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10112",
+                "key": "WEB-212",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10113",
+                "key": "WEB-213",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10114",
+                "key": "WEB-214",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10115",
+                "key": "WEB-215",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10116",
+                "key": "WEB-216",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": null
+                }
+              },
+              {
+                "id": "10117",
+                "key": "WEB-217",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10118",
+                "key": "WEB-218",
+                "fields": {
+                  "status": {
+                    "name": "Blocked",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              }
+            ],
+            "isLast": false
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "No open sprint",
+      "connector": {
+        "getAccessibleAtlassianResources": {
+          "data": [
+            {
+              "id": "1a2b3c4d-0000-4000-8000-00000000c10d",
+              "url": "https://example.atlassian.net",
+              "name": "example",
+              "scopes": ["read:jira-work"]
+            }
+          ]
+        },
+        "atlassianUserInfo": {
+          "data": {
+            "account_id": "acc-me-0001",
+            "name": "Sam Example",
+            "email": "sam@example.com",
+            "account_type": "atlassian",
+            "account_status": "active"
+          }
+        },
+        "searchJiraIssuesUsingJql": { "data": { "issues": [], "isLast": true } }
+      },
+      "taps": []
+    },
+    {
+      "name": "No access to the site",
+      "connector": {
+        "getAccessibleAtlassianResources": { "data": [] },
+        "atlassianUserInfo": {
+          "data": {
+            "account_id": "acc-me-0001",
+            "name": "Sam Example",
+            "email": "sam@example.com",
+            "account_type": "atlassian",
+            "account_status": "active"
+          }
+        },
+        "searchJiraIssuesUsingJql": {
+          "data": {
+            "issues": [
+              {
+                "id": "10101",
+                "key": "WEB-201",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10102",
+                "key": "WEB-202",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": null
+                }
+              },
+              {
+                "id": "10103",
+                "key": "WEB-203",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10104",
+                "key": "WEB-204",
+                "fields": {
+                  "status": {
+                    "name": "To Do",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": null
+                }
+              },
+              {
+                "id": "10105",
+                "key": "WEB-205",
+                "fields": {
+                  "status": {
+                    "name": "Selected",
+                    "statusCategory": { "key": "new", "name": "To Do" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10106",
+                "key": "WEB-206",
+                "fields": {
+                  "status": {
+                    "name": "In Progress",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10107",
+                "key": "WEB-207",
+                "fields": {
+                  "status": {
+                    "name": "In Progress",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10108",
+                "key": "WEB-208",
+                "fields": {
+                  "status": {
+                    "name": "In Progress",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10109",
+                "key": "WEB-209",
+                "fields": {
+                  "status": {
+                    "name": "In Review",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10110",
+                "key": "WEB-210",
+                "fields": {
+                  "status": {
+                    "name": "In Review",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10111",
+                "key": "WEB-211",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10112",
+                "key": "WEB-212",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10113",
+                "key": "WEB-213",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10114",
+                "key": "WEB-214",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0002", "displayName": "Ana Example" }
+                }
+              },
+              {
+                "id": "10115",
+                "key": "WEB-215",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-me-0001", "displayName": "Sam Example" }
+                }
+              },
+              {
+                "id": "10116",
+                "key": "WEB-216",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": null
+                }
+              },
+              {
+                "id": "10117",
+                "key": "WEB-217",
+                "fields": {
+                  "status": { "name": "Done", "statusCategory": { "key": "done", "name": "Done" } },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              },
+              {
+                "id": "10118",
+                "key": "WEB-218",
+                "fields": {
+                  "status": {
+                    "name": "Blocked",
+                    "statusCategory": { "key": "indeterminate", "name": "In Progress" }
+                  },
+                  "assignee": { "accountId": "acc-0003", "displayName": "Lee Example" }
+                }
+              }
+            ],
+            "isLast": true
+          }
+        }
+      },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

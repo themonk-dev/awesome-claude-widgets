@@ -1,0 +1,40 @@
+{
+  "name": "Series Watch Tracker",
+  "prompt": "How many episodes of one series I have watched, out of all of them. A Watched button ticks the next episode and Undo takes it back. Episodes from TVmaze. The show is a constant at the top.",
+  "hosts": ["api.tvmaze.com", "www.tvmaze.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 720
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "How far you are through a series and what is next, with a Watched button.",
+    "tags": ["tv", "tracker"],
+    "sizes": {
+      "small": "Episodes watched, the next one's name, Watched and Undo.",
+      "medium": "A ring of episodes watched, the next episode, Watched, Undo and refresh.",
+      "large": "Adds episodes to go and the next episode on a card that opens it on TVmaze.",
+      "extraLarge": "Adds a bar for each season near yours and the last two weeks, one column a day.",
+      "lockScreen": "A gauge, the next episode over a bar, or one line.",
+      "controlCenter": "Marks the next episode watched."
+    },
+    "setup": [
+      {
+        "name": "SHOW",
+        "default": "Fawlty Towers",
+        "about": "The series as tvmaze.com names it. The count starts over when you change it."
+      }
+    ],
+    "data": "Episodes come from the public TVmaze API twice a day. TVmaze data is shared under CC BY-SA, credited on the widget. Your ticks stay in the widget's own state."
+  }
+}

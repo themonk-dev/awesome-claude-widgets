@@ -1,0 +1,36 @@
+{
+  "name": "Long Weekend Finder",
+  "prompt": "The long weekends still to come, made by public holidays next to a Saturday or Sunday: which days, how many days off, the holiday behind it and days to go. Tap a weekend to open Google Calendar on that date. Holidays from date.nager.at for one country and region.",
+  "hosts": ["date.nager.at", "calendar.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 1440 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "When the next long weekend is, how many days off it gives and every one still to come this year and next.",
+    "tags": ["calendar", "holidays"],
+    "sizes": {
+      "small": "Days to go to the next long weekend and how many days off.",
+      "medium": "Every long weekend to come with its holiday, dates and days off.",
+      "large": "Days to go beside the days of the next weekend as tiles, then the list.",
+      "extraLarge": "Adds the holiday behind it and days off by month for the next 12 months.",
+      "lockScreen": "Days to go, the next weekend's holiday and dates, or one line."
+    },
+    "setup": [
+      {
+        "name": "COUNTRY",
+        "default": "GB",
+        "about": "Your two-letter country code, like US, DE or IE."
+      },
+      {
+        "name": "REGION",
+        "default": "GB-ENG",
+        "about": "Adds one region's holidays, as Nager.Date names it, like US-CA. Leave empty for national ones only."
+      }
+    ],
+    "data": "Public holidays for this year and next come from Nager.Date once a day. Nothing about you is sent. A tap opens Google Calendar on that day."
+  }
+}

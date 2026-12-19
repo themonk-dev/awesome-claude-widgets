@@ -1,0 +1,29 @@
+{
+  "name": "Solstice Countdown",
+  "prompt": "Days to the next solstice or equinox, its date and today's daylight change, with buttons that switch between the next solstice and the next equinox. The latitude is a constant at the top (London).",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Days to the next solstice or equinox in a ring, with how much daylight you gained or lost today.",
+    "tags": ["nature", "countdown"],
+    "sizes": {
+      "small": "Days to the next solstice and its date, with a button to show the equinox.",
+      "medium": "Its name, date and time, the daylight change, and the days left in a ring.",
+      "large": "Adds the next four turning points of the year.",
+      "extraLarge": "Adds daylight through the year as a line.",
+      "lockScreen": "Days to go, the date and daylight change, or one line."
+    },
+    "setup": [
+      {
+        "name": "LATITUDE",
+        "default": "51.51",
+        "about": "Latitude for daylight and the season names. Below 0 is the southern hemisphere."
+      },
+      { "name": "PLACE", "default": "London", "about": "The name shown with the daylight line." }
+    ],
+    "data": "Nothing leaves your iPhone. Season times and daylight are worked out in the widget."
+  }
+}

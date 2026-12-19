@@ -1,0 +1,35 @@
+{
+  "name": "BTC Fee Gauge",
+  "prompt": "The Bitcoin fee rate in sat/vB for the next block, with buttons that switch between fast, normal and slow, and whether fees are cheap now. Fee rates from mempool.space. A tap on the number opens mempool.space.",
+  "hosts": ["mempool.space"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "What it costs to send bitcoin now, in sat/vB, and whether that is cheap, moderate or high.",
+    "tags": ["money", "crypto"],
+    "sizes": {
+      "small": "The fee in a big number with a ring and a button to switch the speed.",
+      "medium": "The fee beside the ring, with Fast, Normal and Slow tabs and Refresh.",
+      "large": "All three speeds as rows and what a simple payment costs in sats.",
+      "extraLarge": "Adds the median fee of the next 6 blocks as columns.",
+      "lockScreen": "A gauge of the fee, the fee and its level, or one line."
+    },
+    "setup": [
+      { "name": "FULL_RING", "default": "50", "about": "Fee in sat/vB that fills the ring." },
+      {
+        "name": "CHEAP",
+        "default": "5",
+        "about": "At or under this fee the widget says Cheap now."
+      },
+      { "name": "HIGH", "default": "20", "about": "Over this fee the widget says High." },
+      {
+        "name": "PAYMENT_VBYTES",
+        "default": "141",
+        "about": "Size of a simple payment, used for the cost in sats."
+      }
+    ],
+    "data": "Reads public fee rates from mempool.space every 15 minutes. Nothing about you is sent."
+  }
+}

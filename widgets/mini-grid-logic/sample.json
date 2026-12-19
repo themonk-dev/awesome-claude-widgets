@@ -1,0 +1,106 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New day", "taps": [] },
+    {
+      "name": "Checked, 1 cell off",
+      "taps": [
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 1 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        "check"
+      ]
+    },
+    {
+      "name": "Cleared",
+      "taps": [
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 1 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        "check",
+        "clear"
+      ]
+    },
+    {
+      "name": "Solved",
+      "taps": [
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 1 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 7 }],
+        ["tap", { "index": 7 }],
+        ["tap", { "index": 9 }],
+        ["tap", { "index": 9 }],
+        ["tap", { "index": 9 }],
+        ["tap", { "index": 10 }],
+        ["tap", { "index": 10 }],
+        ["tap", { "index": 11 }],
+        ["tap", { "index": 13 }],
+        ["tap", { "index": 13 }]
+      ]
+    },
+    {
+      "name": "Bonus puzzle",
+      "taps": [
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 1 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 2 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 4 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 5 }],
+        ["tap", { "index": 7 }],
+        ["tap", { "index": 7 }],
+        ["tap", { "index": 9 }],
+        ["tap", { "index": 9 }],
+        ["tap", { "index": 9 }],
+        ["tap", { "index": 10 }],
+        ["tap", { "index": 10 }],
+        ["tap", { "index": 11 }],
+        ["tap", { "index": 13 }],
+        ["tap", { "index": 13 }],
+        "next",
+        ["tap", { "index": 0 }]
+      ]
+    },
+    {
+      "name": "Late evening",
+      "now": "2026-12-18T23:50:00",
+      "taps": [
+        ["tap", { "index": 0 }],
+        ["tap", { "index": 0 }]
+      ]
+    }
+  ]
+}

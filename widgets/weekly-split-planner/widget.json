@@ -1,0 +1,29 @@
+{
+  "name": "Weekly Split Planner",
+  "prompt": "Which workout of your weekly split is up today, with what it trains, and a ring for the day of the split. Done moves on to the next day, with Undo. Large lists the next days with their weekdays; extra large adds a mark per split day and the last 4 weeks trained. The split is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Which workout of your split is up today, with Done to move on to the next one.",
+    "tags": ["fitness", "workout"],
+    "sizes": {
+      "small": "Today's workout and what it trains, with Undo and Done.",
+      "medium": "Adds a ring for the day of the split.",
+      "large": "Adds the next days with the weekday each falls on.",
+      "extraLarge": "Adds a mark per split day and the last 4 weeks as dots.",
+      "lockScreen": "Today's workout, what it trains, or one line.",
+      "controlCenter": "Marks today's workout done."
+    },
+    "setup": [
+      {
+        "name": "SPLIT",
+        "default": "Push, Pull, Legs, Rest, Upper, Lower, Rest",
+        "about": "Your split in order, each day with a short name and what it trains."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Your training days stay in the widget's own state for about two months."
+  }
+}

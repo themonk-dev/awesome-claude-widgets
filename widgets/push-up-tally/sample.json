@@ -1,0 +1,25 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Start of the day", "taps": [] },
+    { "name": "35 done", "taps": ["addBig", "addBig", ["add", { "by": 5 }], "addBig"] },
+    { "name": "After Undo", "taps": ["addBig", "addBig", ["add", { "by": 5 }], "undo"] },
+    {
+      "name": "Goal reached",
+      "taps": [
+        "addBig",
+        "addBig",
+        "addBig",
+        "addBig",
+        "addBig",
+        "addBig",
+        "addBig",
+        "addBig",
+        "addBig",
+        ["add", { "by": 5 }],
+        ["add", { "by": 5 }]
+      ]
+    }
+  ]
+}

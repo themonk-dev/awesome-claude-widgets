@@ -1,0 +1,120 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://hacker-news.firebaseio.com/v0/topstories.json": [
+      50947153, 50947421, 50948647, 50940325, 50936183, 50947359, 50931799, 50948607, 50936753,
+      50942394, 50946331, 50949129
+    ],
+    "https://hacker-news.firebaseio.com/v0/item/50947153.json": {
+      "by": "sample_one",
+      "descendants": 118,
+      "id": 50947153,
+      "score": 412,
+      "time": 1797579600,
+      "title": "Show HN: A tiny SQLite browser in one HTML file",
+      "type": "story",
+      "url": "https://example.org/sqlite-one-file"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50947421.json": {
+      "by": "sample_two",
+      "descendants": 203,
+      "id": 50947421,
+      "score": 287,
+      "time": 1797576000,
+      "title": "The quiet return of the paper notebook",
+      "type": "story",
+      "url": "https://example.com/notebooks"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50948647.json": {
+      "by": "sample_three",
+      "descendants": 341,
+      "id": 50948647,
+      "score": 196,
+      "time": 1797582000,
+      "title": "Ask HN: How do you run a local model for coding?",
+      "type": "story",
+      "text": "Curious what people run day to day."
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50940325.json": {
+      "by": "sample_four",
+      "descendants": 54,
+      "id": 50940325,
+      "score": 168,
+      "time": 1797555600,
+      "title": "Building a 3 kg weather station from scrap parts",
+      "type": "story",
+      "url": "http://example.net/weather-station"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50936183.json": {
+      "by": "sample_five",
+      "descendants": 77,
+      "id": 50936183,
+      "score": 143,
+      "time": 1797541200,
+      "title": "Why every database grows a query planner",
+      "type": "story",
+      "url": "https://example.org/query-planners"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50947359.json": {
+      "by": "sample_six",
+      "descendants": 39,
+      "id": 50947359,
+      "score": 121,
+      "time": 1797574000,
+      "title": "A field guide to London's lost rivers",
+      "type": "story",
+      "url": "https://example.com/lost-rivers"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50931799.json": {
+      "by": "sample_seven",
+      "descendants": 88,
+      "id": 50931799,
+      "score": 104,
+      "time": 1797530000,
+      "title": "Show HN: I rebuilt my blog as a single static file",
+      "type": "story",
+      "url": "https://example.net/one-file-blog"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50948607.json": {
+      "by": "sample_eight",
+      "descendants": 25,
+      "id": 50948607,
+      "score": 92,
+      "time": 1797581000,
+      "title": "What makes a good error message",
+      "type": "story",
+      "url": "https://example.org/error-messages"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50936753.json": {
+      "by": "sample_nine",
+      "descendants": 61,
+      "id": 50936753,
+      "score": 77,
+      "time": 1797542000,
+      "title": "The economics of tiny satellites",
+      "type": "story",
+      "url": "https://example.com/tiny-satellites"
+    },
+    "https://hacker-news.firebaseio.com/v0/item/50942394.json": {
+      "by": "sample_ten",
+      "descendants": 19,
+      "id": 50942394,
+      "score": 64,
+      "time": 1797560000,
+      "title": "Fonts that read well at small sizes",
+      "type": "story",
+      "url": "https://example.net/small-fonts"
+    }
+  },
+  "states": [
+    { "name": "Top stories", "taps": [] },
+    { "name": "After refresh", "taps": ["refresh"] },
+    {
+      "name": "No stories",
+      "replies": { "https://hacker-news.firebaseio.com/v0/topstories.json": [] },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

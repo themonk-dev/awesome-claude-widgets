@@ -1,0 +1,22 @@
+{
+  "now": "2026-12-18T19:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"hero\": \"Pip the fox\", \"place\": \"a tall lighthouse\", \"lines\": [\"Pip the fox lived at the top of a tall lighthouse.\", \"Every night Pip polished the big lamp until it glowed.\"]}",
+    "{\"line\": \"One night the lamp blinked out, and the sea went dark.\"}",
+    "{\"line\": \"A small moth tapped on the glass, holding a tiny lantern.\"}",
+    "{\"line\": \"Together they carried the light up and lit the lamp again.\"}",
+    "{\"line\": \"The boats came home safe, and Pip and the moth fell asleep.\"}"
+  ],
+  "states": [
+    { "name": "Story start", "taps": [] },
+    { "name": "One twist", "taps": ["twist"] },
+    { "name": "The end", "taps": ["twist", "twist", "twist", "twist"] },
+    { "name": "Offline, built-in story", "offline": true, "taps": ["twist"] },
+    {
+      "name": "Offline, new story",
+      "offline": true,
+      "taps": ["fresh", "twist", "twist", "twist", "twist"]
+    }
+  ]
+}

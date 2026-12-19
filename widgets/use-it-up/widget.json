@@ -1,0 +1,32 @@
+{
+  "name": "Use It Up",
+  "prompt": "A dinner idea made from the staples listed in the code, written by Claude, with which staples it uses and how long it takes. Another idea gives a new one, and a tap on the dish searches it on the web. Three ideas per Claude answer, as JSON.",
+  "hosts": ["www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "A dinner idea from the staples you usually have in, with which ones it uses.",
+    "tags": ["food", "cooking"],
+    "sizes": {
+      "small": "Tonight's dish, with a button for another idea.",
+      "medium": "The dish, its time and a ring of how many staples it uses.",
+      "large": "Adds a short how-to and your staples with the used ones ticked.",
+      "extraLarge": "Adds two more ideas to try."
+    },
+    "setup": [
+      {
+        "name": "STAPLES",
+        "default": "rice, eggs, onions, tomatoes, pasta, cheddar, frozen peas, garlic",
+        "about": "What you usually have in, up to 8, in lower case."
+      },
+      {
+        "name": "ASKS_A_DAY",
+        "default": "6",
+        "about": "Times a day it asks Claude. After that it uses built-in ideas."
+      }
+    ],
+    "data": "Sends your staples to Claude for ideas, once a day and on Another idea. A tap on a dish opens a Google search for it."
+  }
+}

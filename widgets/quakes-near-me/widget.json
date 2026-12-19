@@ -1,0 +1,25 @@
+{
+  "name": "Quakes Near Me",
+  "prompt": "Earthquakes of magnitude 2.5 or more within 500 km of where I am in the past week, with the count and each quake's magnitude, place, time and distance. A tap on a quake opens its USGS page. Public data from the USGS.",
+  "hosts": ["earthquake.usgs.gov"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "How many earthquakes hit near you this week, with each one's magnitude, place and distance.",
+    "tags": ["nature", "news"],
+    "sizes": {
+      "small": "The count and the latest quakes with magnitude and time.",
+      "medium": "The week's count and quakes with their place, time and distance, with Refresh.",
+      "large": "The count, the strongest quake and a row per quake.",
+      "extraLarge": "Adds how many quakes came on each of the last 7 days."
+    },
+    "setup": [
+      { "name": "RADIUS_KM", "default": "500", "about": "How far from you to look, in km." },
+      { "name": "MIN_MAGNITUDE", "default": "2.5", "about": "The smallest quake to show." },
+      { "name": "DAYS", "default": "7", "about": "How many days back to look." }
+    ],
+    "data": "Sends your location, rounded to about 10 km, to the USGS earthquake catalog every 30 minutes. A tap on a quake opens its USGS page."
+  }
+}

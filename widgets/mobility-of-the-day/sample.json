@@ -1,0 +1,47 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"name\": \"Hips and back\", \"items\": [{\"stretch\": \"Cat cow\", \"sec\": 60}, {\"stretch\": \"Hip flexor lunge\", \"sec\": 60}, {\"stretch\": \"Thread the needle\", \"sec\": 60}, {\"stretch\": \"Figure four\", \"sec\": 60}, {\"stretch\": \"Child's pose\", \"sec\": 60}]}",
+    "{\"name\": \"Desk break\", \"items\": [{\"stretch\": \"Neck tilts\", \"sec\": 45}, {\"stretch\": \"Chest opener\", \"sec\": 60}, {\"stretch\": \"Seated twist\", \"sec\": 60}, {\"stretch\": \"Wrist stretch\", \"sec\": 45}, {\"stretch\": \"Standing fold\", \"sec\": 90}]}"
+  ],
+  "states": [
+    {
+      "name": "Today's routine",
+      "taps": []
+    },
+    {
+      "name": "Done today",
+      "taps": [
+        [
+          "done",
+          {
+            "on": true
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Done, then undone",
+      "taps": ["done", "done"]
+    },
+    {
+      "name": "Another",
+      "taps": ["another"]
+    },
+    {
+      "name": "Out of new routines",
+      "taps": ["another", "another", "another", "another"]
+    },
+    {
+      "name": "Unreadable answer",
+      "ask": ["Sure, here is a routine."],
+      "taps": []
+    },
+    {
+      "name": "Offline uses a built-in routine",
+      "offline": true,
+      "taps": ["done"]
+    }
+  ]
+}

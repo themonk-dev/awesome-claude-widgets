@@ -1,0 +1,23 @@
+{
+  "name": "Fact or Fib",
+  "prompt": "Claude writes a short surprising claim, I tap Fact or Fib, then see the truth with a one-line reason and my running score. Next claim asks Claude for a new one; a few built-in claims cover the first round and times Claude can't answer.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Claude writes a surprising claim; tap Fact or Fib, then see the truth and your score.",
+    "tags": ["game", "quiz", "learning"],
+    "sizes": {
+      "small": "The claim with Fact and Fib, then the verdict with Next.",
+      "medium": "Adds your score in a ring.",
+      "large": "The score, the claim on a card, and the answer buttons.",
+      "extraLarge": "Adds your earlier claims, each marked right or wrong."
+    },
+    "setup": [
+      { "name": "DAILY_ASKS", "default": "30", "about": "Most claims asked of Claude a day." }
+    ],
+    "data": "Claims come from Claude, asked with only the recent claims to avoid repeats. Your answers and score stay on your iPhone."
+  }
+}

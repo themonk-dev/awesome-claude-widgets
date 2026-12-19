@@ -1,0 +1,11 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Nothing yet", "taps": [] },
+    { "name": "Cooked tonight", "taps": ["add"] },
+    { "name": "Two meals today", "taps": ["add", "add"] },
+    { "name": "Undone", "taps": ["add", "add", "undo"] },
+    { "name": "First of the month", "now": "2027-01-01T19:00:00", "taps": ["add"] }
+  ]
+}

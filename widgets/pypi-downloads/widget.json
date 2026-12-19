@@ -1,0 +1,24 @@
+{
+  "name": "PyPI Downloads",
+  "prompt": "Recent downloads of one Python package from pypistats.org, with how they changed on the span before. Buttons switch between the last day, week and month; larger sizes show the other spans and the weekday pattern. A tap opens the package's stats page.",
+  "hosts": ["pypistats.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "Recent downloads of one Python package by day, week or month, and the change on the span before.",
+    "tags": ["developer", "stats"],
+    "sizes": {
+      "small": "Downloads for the span shown, the change, and a button for the next span.",
+      "medium": "Adds columns for recent spans and tabs for day, week and month.",
+      "large": "Adds the dates and the totals for the other two spans.",
+      "extraLarge": "Adds the average for each weekday over the last 4 weeks.",
+      "lockScreen": "Downloads in the last 7 days, the change, or one line."
+    },
+    "setup": [
+      { "name": "PACKAGE", "default": "requests", "about": "The package's name on pypi.org." }
+    ],
+    "data": "Reads public download numbers from pypistats.org every 6 hours. Only the package name is sent."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Pomodoro Focus",
+  "prompt": "A 25 minute focus timer that counts down live once you tap Start, with Pause and Reset, a red bar that fills as time runs, and the focus sessions finished today as dots for a set of 4. Large adds the last 7 days; extra large lists today's sessions. The minutes are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "A live focus timer with Start, Pause and Reset, and the sessions you finished today.",
+    "tags": ["focus", "productivity"],
+    "sizes": {
+      "small": "The time left over a bar, with Reset and Start or Pause.",
+      "medium": "Adds when the session ends and today's sessions as dots.",
+      "large": "Adds the last 7 days as columns.",
+      "extraLarge": "Adds today's sessions with their times.",
+      "lockScreen": "A live countdown or today's count, the state, or one line.",
+      "controlCenter": "Starts or pauses a session."
+    },
+    "setup": [
+      { "name": "FOCUS", "default": "25", "about": "Minutes in a focus session." },
+      { "name": "BREAK", "default": "5", "about": "Minutes of the short break after a session." },
+      { "name": "SET", "default": "4", "about": "Sessions in a set, shown as dots." }
+    ],
+    "data": "Nothing leaves your iPhone. Sessions stay in the widget's own state for 8 days."
+  }
+}

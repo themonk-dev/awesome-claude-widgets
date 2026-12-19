@@ -1,0 +1,34 @@
+{
+  "name": "Open the Windows",
+  "prompt": "Yes or no: should I open the windows now, from the outside temperature, rain and air quality where I am. A tap shows the next good hour, and larger sizes show the hours ahead. Uses the Open-Meteo forecast and air quality, which need no key.",
+  "hosts": ["api.open-meteo.com", "air-quality-api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "Yes or no for opening the windows now, from temperature, rain and air quality, and the next good hour.",
+    "tags": ["home", "weather"],
+    "sizes": {
+      "small": "Yes or No with the reason, and a button for the next good hour.",
+      "medium": "Adds tabs for now and the next good hour, and a sign for the weather.",
+      "large": "Adds the temperature, rain and air index now, and the next 12 hours as bars.",
+      "extraLarge": "Swaps the bars for a list of the hours ahead, each with its reason.",
+      "lockScreen": "Yes or No, the reason and the next good hour, or one line."
+    },
+    "setup": [
+      { "name": "COLD", "default": "6", "about": "Colder than this many degrees Celsius is a no." },
+      { "name": "HOT", "default": "27", "about": "Warmer than this many degrees Celsius is a no." },
+      {
+        "name": "WET",
+        "default": "40",
+        "about": "A chance of rain at or over this percent is a no."
+      },
+      { "name": "AIR", "default": "40", "about": "A European air quality index over this is a no." }
+    ],
+    "data": "Sends your location, rounded to about a kilometre, to Open-Meteo for the forecast and air quality each hour. Nothing else leaves your iPhone."
+  }
+}

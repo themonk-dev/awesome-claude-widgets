@@ -1,0 +1,20 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Two thirsty", "taps": [] },
+    { "name": "Fern watered", "taps": [["water", { "name": "Fern" }]] },
+    { "name": "Undo", "taps": [["water", { "name": "Fern" }], "undo"] },
+    {
+      "name": "All watered",
+      "taps": [
+        ["water", { "name": "Fern" }],
+        ["water", { "name": "Basil" }],
+        ["water", { "name": "Monstera" }],
+        ["water", { "name": "Snake plant" }],
+        ["water", { "name": "Pothos" }]
+      ]
+    },
+    { "name": "A week later", "taps": [], "now": "2026-12-25T09:40:00" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Pair Flip",
+  "prompt": "A memory game. Flip two tiles at a time to find the pairs, and found pairs stay face up. Shows pairs left, moves and best score, with New game. A bigger board on larger sizes.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A memory game of purple tiles: flip two at a time to find the pairs.",
+    "tags": ["game", "memory", "fun"],
+    "sizes": {
+      "small": "Three pairs, with pairs left and New game.",
+      "medium": "Six pairs, with a bar of pairs found.",
+      "large": "Eight pairs, with moves, pairs found and your best score.",
+      "extraLarge": "Ten pairs on a bigger board."
+    },
+    "setup": [],
+    "data": "Nothing leaves your iPhone. Each size keeps its own game and best score in the widget's own state."
+  }
+}

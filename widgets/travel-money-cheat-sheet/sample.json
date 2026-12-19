@@ -1,0 +1,52 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://open.er-api.com/v6/latest/EUR": {
+      "result": "success",
+      "time_last_update_unix": 1797552001,
+      "time_next_update_unix": 1797639001,
+      "base_code": "EUR",
+      "rates": {
+        "EUR": 1,
+        "AUD": 1.6532,
+        "CAD": 1.4987,
+        "CHF": 0.9312,
+        "GBP": 0.8412,
+        "INR": 92.41,
+        "JPY": 165.83,
+        "THB": 36.02,
+        "USD": 1.0874
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "EUR to GBP",
+      "taps": []
+    },
+    {
+      "name": "Swapped",
+      "taps": ["swap"]
+    },
+    {
+      "name": "Swapped back and refreshed",
+      "taps": ["swap", "swap", "refresh"]
+    },
+    {
+      "name": "Bad reply",
+      "replies": {
+        "https://open.er-api.com/v6/latest/EUR": {
+          "result": "error",
+          "error-type": "unsupported-code"
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

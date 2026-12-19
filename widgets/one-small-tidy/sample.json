@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"task\": \"Clear the hall table\", \"room\": \"Hallway\", \"how\": \"Keys in the bowl, post in one pile, the rest back where it lives.\"}",
+    "{\"task\": \"Wipe the bathroom sink\", \"room\": \"Bathroom\", \"how\": \"Spray, wipe the tap and the bowl, then dry with a cloth.\"}",
+    "{\"task\": \"Sort the shoe pile\", \"room\": \"Hallway\", \"how\": \"Pairs together, the ones you never wear go in a bag.\"}"
+  ],
+  "states": [
+    { "name": "New task", "taps": [] },
+    { "name": "Done", "taps": ["done"] },
+    { "name": "Skipped", "taps": ["skip"] },
+    { "name": "Done twice", "taps": ["done", "more", "done"] },
+    { "name": "Undone", "taps": ["done", "undo"] },
+    { "name": "Claude gives no task", "ask": ["Sorry, no idea today."], "taps": [] },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

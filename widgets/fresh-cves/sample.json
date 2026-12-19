@@ -1,0 +1,213 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://cve.circl.lu/api/vulnerability/?vendor=openssl&product=openssl&source=cvelistv5&per_page=8": [
+      {
+        "dataType": "CVE_RECORD",
+        "dataVersion": "5.1",
+        "cveMetadata": {
+          "cveId": "CVE-2026-99107",
+          "assignerShortName": "sample",
+          "state": "PUBLISHED",
+          "datePublished": "2026-12-16T14:00:00.000Z",
+          "dateUpdated": "2026-12-17T09:12:00.000Z"
+        },
+        "containers": {
+          "cna": {
+            "title": "Sample: name check reads past a buffer",
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "A crafted certificate can make the name check read past a buffer and crash a TLS client."
+              }
+            ],
+            "metrics": [
+              {
+                "format": "CVSS",
+                "cvssV3_1": {
+                  "version": "3.1",
+                  "baseScore": 7.5,
+                  "baseSeverity": "HIGH"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "dataType": "CVE_RECORD",
+        "dataVersion": "5.1",
+        "cveMetadata": {
+          "cveId": "CVE-2026-99104",
+          "assignerShortName": "sample",
+          "state": "PUBLISHED",
+          "datePublished": "2026-12-09T10:30:00.000Z",
+          "dateUpdated": "2026-12-10T08:00:00.000Z"
+        },
+        "containers": {
+          "cna": {
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "A timing gap in RSA decryption may leak data to an attacker who sends many requests."
+              }
+            ]
+          },
+          "adp": [
+            {
+              "title": "CISA ADP Vulnrichment",
+              "metrics": [
+                {
+                  "cvssV3_1": {
+                    "version": "3.1",
+                    "baseScore": 5.9,
+                    "baseSeverity": "MEDIUM"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "dataType": "CVE_RECORD",
+        "dataVersion": "5.1",
+        "cveMetadata": {
+          "cveId": "CVE-2026-99102",
+          "assignerShortName": "sample",
+          "state": "PUBLISHED",
+          "datePublished": "2026-12-02T16:45:00.000Z",
+          "dateUpdated": "2026-12-02T16:45:00.000Z"
+        },
+        "containers": {
+          "cna": {
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "An overlong ASN.1 string can use too much memory and slow the service down."
+              }
+            ],
+            "metrics": [
+              {
+                "cvssV3_1": {
+                  "version": "3.1",
+                  "baseScore": 3.7,
+                  "baseSeverity": "LOW"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "dataType": "CVE_RECORD",
+        "dataVersion": "5.1",
+        "cveMetadata": {
+          "cveId": "CVE-2026-99098",
+          "assignerShortName": "sample",
+          "state": "PUBLISHED",
+          "datePublished": "2026-11-24T12:00:00.000Z",
+          "dateUpdated": "2026-11-24T12:00:00.000Z"
+        },
+        "containers": {
+          "cna": {
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "A missing check in the PKCS#12 parser can lead to a null pointer read."
+              }
+            ]
+          }
+        }
+      },
+      {
+        "dataType": "CVE_RECORD",
+        "dataVersion": "5.1",
+        "cveMetadata": {
+          "cveId": "CVE-2026-99091",
+          "assignerShortName": "sample",
+          "state": "PUBLISHED",
+          "datePublished": "2026-11-12T09:00:00.000Z",
+          "dateUpdated": "2026-11-13T11:20:00.000Z"
+        },
+        "containers": {
+          "cna": {
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "A use after free in session resumption may let a remote peer run code."
+              }
+            ],
+            "metrics": [
+              {
+                "cvssV3_1": {
+                  "version": "3.1",
+                  "baseScore": 8.1,
+                  "baseSeverity": "HIGH"
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "dataType": "CVE_RECORD",
+        "dataVersion": "5.1",
+        "cveMetadata": {
+          "cveId": "CVE-2026-99085",
+          "assignerShortName": "sample",
+          "state": "PUBLISHED",
+          "datePublished": "2026-10-30T15:10:00.000Z",
+          "dateUpdated": "2026-10-31T07:00:00.000Z"
+        },
+        "containers": {
+          "cna": {
+            "descriptions": [
+              {
+                "lang": "en",
+                "value": "Some error messages may include parts of a private key in debug logs."
+              }
+            ],
+            "metrics": [
+              {
+                "cvssV4_0": {
+                  "version": "4.0",
+                  "baseScore": 4.3,
+                  "baseSeverity": "MEDIUM"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Newest",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Two months on",
+      "now": "2027-02-20T09:40:00",
+      "taps": []
+    },
+    {
+      "name": "None listed",
+      "replies": {
+        "https://cve.circl.lu/api/vulnerability/?vendor=openssl&product=openssl&source=cvelistv5&per_page=8": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

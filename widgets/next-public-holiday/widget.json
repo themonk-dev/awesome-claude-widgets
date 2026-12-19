@@ -1,0 +1,44 @@
+{
+  "name": "Next Public Holiday",
+  "prompt": "The next public holiday in your country with its name, date and days to go, beside a calendar page. A button toggles to the coming holidays; large lists them. Country and region are constants at the top. Public data from date.nager.at.",
+  "hosts": ["date.nager.at"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 1440
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "Days to go until the next public holiday in your country, with its name and date.",
+    "tags": ["calendar", "holidays"],
+    "sizes": {
+      "small": "Days to go, the name and date, with a button for the coming holidays.",
+      "medium": "Adds a calendar page and the date of the holiday after it.",
+      "large": "Adds a list of the coming holidays.",
+      "extraLarge": "A longer list of the coming holidays.",
+      "lockScreen": "Days to go, the name and date, or one line."
+    },
+    "setup": [
+      {
+        "name": "COUNTRY",
+        "default": "GB",
+        "about": "Two-letter country code, like US, DE, FR or IN."
+      },
+      {
+        "name": "REGION",
+        "default": "GB-ENG",
+        "about": "Also show one region's holidays, as date.nager.at names it, like US-CA. Empty for national ones only."
+      }
+    ],
+    "data": "Reads public holidays for your country from date.nager.at, with no account. Nothing else leaves your iPhone."
+  }
+}

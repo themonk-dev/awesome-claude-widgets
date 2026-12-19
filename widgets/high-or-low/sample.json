@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First card", "taps": [] },
+    { "name": "Three guesses", "taps": ["lower", "higher", "lower"] },
+    {
+      "name": "Many guesses",
+      "taps": ["higher", "higher", "higher", "higher", "higher", "higher"]
+    },
+    {
+      "name": "New game",
+      "taps": ["higher", "higher", "higher", "higher", "higher", "higher", "again"]
+    }
+  ]
+}

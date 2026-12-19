@@ -1,0 +1,27 @@
+{
+  "name": "Capital Cities Quiz",
+  "prompt": "A country and four capitals from the same continent to pick from, with a running score. After a pick the right capital is marked. Next or Skip asks a new country, and a country asked in the last 10 questions doesn't come back. Built in, no network.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A quick geography question: a country and four capitals to pick from, with your running score.",
+    "tags": ["game", "learning"],
+    "sizes": {
+      "small": "The country with Pick and Skip; Pick shows the four answers.",
+      "medium": "The country and score beside four answer keys.",
+      "large": "The score ring, the country and four lettered answer tiles.",
+      "extraLarge": "Adds your last answers."
+    },
+    "setup": [
+      {
+        "name": "REGION",
+        "default": "the whole world",
+        "about": "Keep to one continent: Europe, Asia, Africa, Americas or Oceania."
+      }
+    ],
+    "data": "Built in: 73 countries and their capitals. Nothing leaves your iPhone, and your score stays in the widget."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Tonight", "taps": [] },
+    { "name": "Next 4 phases", "taps": ["toggle"] },
+    { "name": "Back to tonight", "taps": ["toggle", "toggle"] },
+    { "name": "Full moon day", "now": "2026-12-24T12:00:00", "taps": [] },
+    { "name": "Waning", "now": "2027-01-03T21:00:00", "taps": [] }
+  ]
+}

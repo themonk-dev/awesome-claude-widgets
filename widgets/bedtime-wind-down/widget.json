@@ -1,0 +1,33 @@
+{
+  "name": "Bedtime Wind-down",
+  "prompt": "A live countdown to bedtime with a bar that empties through the last hour, and a short wind-down checklist to tick: screens off, teeth, read, lights out. The list starts fresh at noon. Bedtime is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 10 }
+  ],
+  "about": {
+    "summary": "How long until bed, and which wind-down steps are left tonight.",
+    "tags": ["sleep", "health", "routine"],
+    "sizes": {
+      "small": "Bedtime or the countdown, the bar, the next step and Done.",
+      "medium": "Bedtime, the bar and the four steps to tick.",
+      "large": "The steps as a list, each with the time you ticked it.",
+      "extraLarge": "Adds the last 7 nights, one column a night.",
+      "lockScreen": "Bedtime, steps done over a bar, or a live timer in one line."
+    },
+    "setup": [
+      { "name": "BEDTIME", "default": "22:30", "about": "Your bedtime, 24 hour clock." },
+      { "name": "WIND_DOWN", "default": "60", "about": "Minutes of wind-down before bed." },
+      {
+        "name": "STEPS",
+        "default": "Screens off, Teeth, Read, Lights out",
+        "about": "Your steps, each a name and an icon. Medium shows the first four."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state for the last 30 nights."
+  }
+}

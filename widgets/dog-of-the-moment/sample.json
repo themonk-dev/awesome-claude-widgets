@@ -1,0 +1,30 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://dog.ceo/api/breeds/image/random": {
+      "message": "https://images.dog.ceo/breeds/retriever-golden/n02099601_3004.jpg",
+      "status": "success"
+    }
+  },
+  "states": [
+    { "name": "First dog", "taps": [] },
+    { "name": "After Another dog", "taps": ["another", "another"] },
+    {
+      "name": "Sub-breed",
+      "replies": {
+        "https://dog.ceo/api/breeds/image/random": {
+          "message": "https://images.dog.ceo/breeds/hound-afghan/n02088094_1003.jpg",
+          "status": "success"
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Bad reply",
+      "replies": { "https://dog.ceo/api/breeds/image/random": { "status": "error" } },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

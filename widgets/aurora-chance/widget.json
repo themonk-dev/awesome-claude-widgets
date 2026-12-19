@@ -1,0 +1,31 @@
+{
+  "name": "Aurora Chance",
+  "prompt": "The planetary Kp index now from NOAA's space weather center with an aurora verdict, and the next 3 days as 3 hour bars. A tap flips between now and the 3 days. Kp 5 and up stands out.",
+  "hosts": ["services.swpc.noaa.gov", "www.swpc.noaa.gov"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": 180 },
+    { "kind": "poll", "origin": "inferred", "minutes": 30 }
+  ],
+  "about": {
+    "summary": "The Kp index now with a Low, Fair or Good chance of aurora, and the next 3 days in 3 hour bars.",
+    "tags": ["space", "weather", "sky"],
+    "sizes": {
+      "small": "Kp now in a ring with the verdict, or the 3 day peak and bars.",
+      "medium": "Kp now and the verdict, with a Now and 3 days switch.",
+      "large": "Kp now, the ring and the 3 day bars, with a link to NOAA.",
+      "extraLarge": "Adds the highest Kp for each of the 3 days and the last 7 days.",
+      "lockScreen": "A Kp gauge, Kp with the peak, or one line."
+    },
+    "setup": [
+      {
+        "name": "STRONG",
+        "default": "5",
+        "about": "The Kp from which a 3 hour bar stands out. 5 is a G1 storm."
+      }
+    ],
+    "data": "Reads NOAA's public Kp forecast every 30 minutes. Kp is global, so it does not say whether your sky is clear. Nothing about you is sent."
+  }
+}

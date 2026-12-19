@@ -1,0 +1,23 @@
+{
+  "name": "HN Top Five",
+  "prompt": "The top Hacker News stories with their points and comment counts. A tap on a story opens its thread on Hacker News. Uses the public Hacker News API, no key.",
+  "hosts": ["hacker-news.firebaseio.com", "news.ycombinator.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "What tops Hacker News now, with points and comments. A tap opens the thread.",
+    "tags": ["news", "tech"],
+    "sizes": {
+      "small": "One story a page with its points.",
+      "medium": "Two stories a page with points, comments and refresh.",
+      "large": "The top story as a headline, then the rest in a list.",
+      "extraLarge": "Adds a column per story, as tall as its points."
+    },
+    "setup": [
+      { "name": "TOP", "default": "10", "about": "How many top stories to load, 5 to 10." }
+    ],
+    "data": "Stories come from the public Hacker News API every 30 minutes. A tap opens the story's thread on news.ycombinator.com, where its link sits at the top."
+  }
+}

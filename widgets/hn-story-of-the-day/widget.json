@@ -1,0 +1,21 @@
+{
+  "name": "HN Top Story",
+  "prompt": "The best Hacker News story of the last 24 hours with its points and comment count. A tap opens the story, and Comments opens its thread on news.ycombinator.com.",
+  "hosts": ["hn.algolia.com", "news.ycombinator.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "The Hacker News story with the most points in the last 24 hours, with its points and comments.",
+    "tags": ["news", "tech"],
+    "sizes": {
+      "small": "The title and its points.",
+      "medium": "The points on a panel, the title, the comment count and Refresh.",
+      "large": "The title as a headline, its site and age, points and comments, and Open and Comments buttons.",
+      "extraLarge": "Adds when in the last 24 hours the story was posted."
+    },
+    "setup": [],
+    "data": "Reads public stories from the Hacker News search by Algolia every 30 minutes. Nothing about you is sent. The story link opens the site it points to."
+  }
+}

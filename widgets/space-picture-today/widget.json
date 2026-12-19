@@ -1,0 +1,39 @@
+{
+  "name": "Space Picture Today",
+  "prompt": "Today's top space story with its picture, title and source. A tap opens the story. Stories from the Spaceflight News API, no key.",
+  "hosts": [
+    "api.spaceflightnewsapi.net",
+    "www.nasa.gov",
+    "science.nasa.gov",
+    "www.jpl.nasa.gov",
+    "www.esa.int",
+    "spacenews.com",
+    "spaceflightnow.com",
+    "www.space.com",
+    "www.nasaspaceflight.com",
+    "i0.wp.com",
+    "cdn.mos.cms.futurecdn.net"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "Today's top space story with its picture, from the Spaceflight News feed.",
+    "tags": ["space", "news", "photos"],
+    "sizes": {
+      "small": "The picture across the top and the title.",
+      "medium": "The picture beside the source, how long ago and the title.",
+      "large": "The picture as a banner, the title and the summary's first line.",
+      "extraLarge": "A bigger picture, the summary and Read the story."
+    },
+    "setup": [
+      {
+        "name": "STORY_SITES",
+        "default": "NASA, ESA, SpaceNews, Spaceflight Now, Space.com, NASASpaceflight",
+        "about": "News sites whose stories open and whose pictures show. Add a site to the widget's hosts too."
+      }
+    ],
+    "data": "Reads the newest stories from the free Spaceflight News API once an hour, with no account. Pictures load from the news sites listed. A tap opens the story on its site."
+  }
+}

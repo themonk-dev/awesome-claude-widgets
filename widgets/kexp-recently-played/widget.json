@@ -1,0 +1,22 @@
+{
+  "name": "KEXP Recently Played",
+  "prompt": "The last songs played on KEXP radio, newest first, with the time each played. A tap on a song searches for it in Apple Music. Uses KEXP's public plays API, no key.",
+  "hosts": ["api.kexp.org", "music.apple.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "What KEXP radio just played, newest first, with the time each song aired.",
+    "tags": ["music", "radio"],
+    "sizes": {
+      "small": "One song a page with the time it played.",
+      "medium": "Two songs a page with artist and time, and refresh.",
+      "large": "The last songs in a list with refresh.",
+      "extraLarge": "The newest song as a headline with its album, then the earlier songs.",
+      "lockScreen": "The last song's time, the song and artist, or one line."
+    },
+    "setup": [{ "name": "PLAYS", "default": "12", "about": "How many plays to load." }],
+    "data": "Plays come from KEXP's public API about every 15 minutes. A tap opens an Apple Music search for the song."
+  }
+}

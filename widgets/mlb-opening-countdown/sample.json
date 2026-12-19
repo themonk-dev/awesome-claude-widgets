@@ -1,0 +1,202 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "America/New_York",
+  "replies": {
+    "https://statsapi.mlb.com/api/v1/seasons/2027?sportId=1": {
+      "copyright": "Sample data",
+      "seasons": [
+        {
+          "seasonId": "2027",
+          "hasWildcard": true,
+          "preSeasonStartDate": "2027-01-01",
+          "preSeasonEndDate": "2027-02-18",
+          "seasonStartDate": "2027-02-19",
+          "springStartDate": "2027-02-19",
+          "springEndDate": "2027-03-23",
+          "regularSeasonStartDate": "2027-03-24",
+          "lastDate1stHalf": "2027-07-11",
+          "allStarDate": "2027-07-13",
+          "firstDate2ndHalf": "2027-07-16",
+          "regularSeasonEndDate": "2027-09-26",
+          "postSeasonStartDate": "2027-09-27",
+          "postSeasonEndDate": "2027-10-31",
+          "seasonEndDate": "2027-10-31",
+          "offseasonStartDate": "2027-11-01",
+          "offSeasonEndDate": "2027-12-31",
+          "seasonLevelGamedayType": "P",
+          "gameLevelGamedayType": "P",
+          "qualifierPlateAppearances": 3.1,
+          "qualifierOutsPitched": 3.0
+        }
+      ]
+    },
+    "https://statsapi.mlb.com/api/v1/schedule*": {
+      "copyright": "Sample data",
+      "totalGames": 0,
+      "dates": []
+    }
+  },
+  "states": [
+    {
+      "name": "Countdown",
+      "taps": []
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Game today",
+      "taps": [],
+      "now": "2027-04-02T12:00:00",
+      "replies": {
+        "https://statsapi.mlb.com/api/v1/seasons/2027?sportId=1": {
+          "copyright": "Sample data",
+          "seasons": [
+            {
+              "seasonId": "2027",
+              "hasWildcard": true,
+              "preSeasonStartDate": "2027-01-01",
+              "preSeasonEndDate": "2027-02-18",
+              "seasonStartDate": "2027-02-19",
+              "springStartDate": "2027-02-19",
+              "springEndDate": "2027-03-23",
+              "regularSeasonStartDate": "2027-03-24",
+              "lastDate1stHalf": "2027-07-11",
+              "allStarDate": "2027-07-13",
+              "firstDate2ndHalf": "2027-07-16",
+              "regularSeasonEndDate": "2027-09-26",
+              "postSeasonStartDate": "2027-09-27",
+              "postSeasonEndDate": "2027-10-31",
+              "seasonEndDate": "2027-10-31",
+              "offseasonStartDate": "2027-11-01",
+              "offSeasonEndDate": "2027-12-31",
+              "seasonLevelGamedayType": "P",
+              "gameLevelGamedayType": "P",
+              "qualifierPlateAppearances": 3.1,
+              "qualifierOutsPitched": 3.0
+            }
+          ]
+        },
+        "https://statsapi.mlb.com/api/v1/schedule*": {
+          "copyright": "Sample data",
+          "totalGames": 1,
+          "dates": [
+            {
+              "date": "2027-04-02",
+              "games": [
+                {
+                  "gamePk": 778001,
+                  "gameDate": "2027-04-02T23:05:00Z",
+                  "status": {
+                    "abstractGameState": "Preview",
+                    "detailedState": "Scheduled",
+                    "startTimeTBD": false
+                  },
+                  "teams": {
+                    "away": {
+                      "team": {
+                        "id": 111,
+                        "name": "Boston Red Sox"
+                      }
+                    },
+                    "home": {
+                      "team": {
+                        "id": 147,
+                        "name": "New York Yankees"
+                      }
+                    }
+                  },
+                  "venue": {
+                    "name": "Yankee Stadium"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Won today",
+      "taps": [],
+      "now": "2027-04-02T20:00:00",
+      "replies": {
+        "https://statsapi.mlb.com/api/v1/seasons/2027?sportId=1": {
+          "copyright": "Sample data",
+          "seasons": [
+            {
+              "seasonId": "2027",
+              "hasWildcard": true,
+              "preSeasonStartDate": "2027-01-01",
+              "preSeasonEndDate": "2027-02-18",
+              "seasonStartDate": "2027-02-19",
+              "springStartDate": "2027-02-19",
+              "springEndDate": "2027-03-23",
+              "regularSeasonStartDate": "2027-03-24",
+              "lastDate1stHalf": "2027-07-11",
+              "allStarDate": "2027-07-13",
+              "firstDate2ndHalf": "2027-07-16",
+              "regularSeasonEndDate": "2027-09-26",
+              "postSeasonStartDate": "2027-09-27",
+              "postSeasonEndDate": "2027-10-31",
+              "seasonEndDate": "2027-10-31",
+              "offseasonStartDate": "2027-11-01",
+              "offSeasonEndDate": "2027-12-31",
+              "seasonLevelGamedayType": "P",
+              "gameLevelGamedayType": "P",
+              "qualifierPlateAppearances": 3.1,
+              "qualifierOutsPitched": 3.0
+            }
+          ]
+        },
+        "https://statsapi.mlb.com/api/v1/schedule*": {
+          "copyright": "Sample data",
+          "totalGames": 1,
+          "dates": [
+            {
+              "date": "2027-04-02",
+              "games": [
+                {
+                  "gamePk": 778001,
+                  "gameDate": "2027-04-02T17:05:00Z",
+                  "status": {
+                    "abstractGameState": "Final",
+                    "detailedState": "Final",
+                    "startTimeTBD": false
+                  },
+                  "teams": {
+                    "away": {
+                      "team": {
+                        "id": 111,
+                        "name": "Boston Red Sox"
+                      },
+                      "score": 3
+                    },
+                    "home": {
+                      "team": {
+                        "id": 147,
+                        "name": "New York Yankees"
+                      },
+                      "score": 5
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Off day",
+      "taps": [],
+      "now": "2027-04-05T12:00:00"
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New puzzle", "taps": [] },
+    {
+      "name": "In play",
+      "taps": [
+        ["flip", { "index": 0 }],
+        ["flip", { "index": 5 }]
+      ]
+    },
+    {
+      "name": "Solved",
+      "taps": [
+        ["flip", { "index": 0 }],
+        ["flip", { "index": 1 }],
+        ["flip", { "index": 2 }],
+        ["flip", { "index": 4 }],
+        ["flip", { "index": 8 }],
+        ["flip", { "index": 9 }],
+        ["flip", { "index": 10 }]
+      ]
+    },
+    {
+      "name": "Next puzzle",
+      "taps": [
+        ["flip", { "index": 0 }],
+        ["flip", { "index": 1 }],
+        ["flip", { "index": 2 }],
+        ["flip", { "index": 4 }],
+        ["flip", { "index": 8 }],
+        ["flip", { "index": 9 }],
+        ["flip", { "index": 10 }],
+        "newPuzzle"
+      ]
+    }
+  ]
+}

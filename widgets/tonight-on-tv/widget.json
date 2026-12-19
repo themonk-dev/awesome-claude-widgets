@@ -1,0 +1,54 @@
+{
+  "name": "Tonight on TV",
+  "prompt": "Tonight's prime-time TV schedule for one country, the UK here, 7 to 11 PM, from TVmaze. The next start time is big, then a list of shows with time and channel. A tap on a show opens its TVmaze page. The country is a line at the top of the code.",
+  "hosts": ["api.tvmaze.com", "www.tvmaze.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 60
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 30
+    }
+  ],
+  "about": {
+    "summary": "What is on TV tonight in prime time, with the next start time big and the shows to come.",
+    "tags": ["tv", "entertainment"],
+    "sizes": {
+      "small": "The next start time, the show and its channel.",
+      "medium": "The shows still to come beside the next start time.",
+      "large": "The next start time, then the shows with time and channel.",
+      "extraLarge": "Adds a prime time bar filled to now.",
+      "lockScreen": "The next time, the next show and channel, or one line."
+    },
+    "setup": [
+      {
+        "name": "COUNTRY",
+        "default": "GB",
+        "about": "The country's two letter code."
+      },
+      {
+        "name": "ZONE",
+        "default": "Europe/London",
+        "about": "That country's time zone, which sets tonight."
+      },
+      {
+        "name": "FROM",
+        "default": "19",
+        "about": "Hour prime time starts."
+      },
+      {
+        "name": "TO",
+        "default": "23",
+        "about": "Hour prime time ends."
+      }
+    ],
+    "data": "Reads TVmaze's public schedule for the country every hour. A tap opens the show on TVmaze. TVmaze data is shared under CC BY-SA, credited on the widget. Nothing about you is sent."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "F1 Next Session",
+  "prompt": "The next Formula 1 practice, qualifying, sprint or race with its place, day and time in my time zone and a countdown, with start lights for the weekend's sessions. Quiet in the off-season. A tap toggles this session and the weekend plan. Public data from OpenF1.",
+  "hosts": ["api.openf1.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "The next Formula 1 session, where and when in your time zone, with a countdown.",
+    "tags": ["sport", "motorsport"],
+    "sizes": {
+      "small": "The next session, its place, day and countdown, or the weekend plan.",
+      "medium": "Adds a ring that fills over the last 7 days and a refresh button.",
+      "large": "The session with start lights for the weekend and the weekend's plan.",
+      "extraLarge": "Adds the next three weekends.",
+      "lockScreen": "The session's short name, the session and when, or one line."
+    },
+    "setup": [],
+    "data": "Reads the session calendar from OpenF1 every 6 hours. OpenF1 is a free community-run source, not official, and may change. Nothing about you is sent."
+  }
+}

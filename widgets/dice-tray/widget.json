@@ -1,0 +1,27 @@
+{
+  "name": "Dice Tray",
+  "prompt": "Roll 1 to 5 dice with a tap and see the total, with a Roll button and buttons for 1 to 5 dice. Larger sizes show the odds of each total and the last rolls.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Roll up to five dice with a tap and see the total.",
+    "tags": ["games", "fun"],
+    "sizes": {
+      "small": "The total, the dice and Roll. Pick how many dice in a larger size.",
+      "medium": "The total and the dice, with buttons for 1 to 5 dice and Roll.",
+      "large": "Adds the sum of the roll and the odds of every total, with yours marked.",
+      "extraLarge": "Adds the last 20 totals and how many rolls you made today."
+    },
+    "setup": [
+      {
+        "name": "START_DICE",
+        "default": "2",
+        "about": "How many dice the tray starts with, 1 to 5."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Rolls stay in the widget's own state."
+  }
+}

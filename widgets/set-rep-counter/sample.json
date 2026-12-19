@@ -1,0 +1,56 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Start", "taps": [] },
+    { "name": "Mid set", "taps": ["setDone", "rep", "rep", "rep", "rep", "rep"] },
+    { "name": "Resting", "taps": ["setDone", "setDone"] },
+    { "name": "Rest undone", "taps": ["setDone", "setDone", "undo"] },
+    { "name": "Lift done", "taps": ["setDone", "setDone", "setDone", "setDone"] },
+    {
+      "name": "Workout done",
+      "taps": [
+        "setDone",
+        "setDone",
+        "setDone",
+        "setDone",
+        "next",
+        "setDone",
+        "setDone",
+        "setDone",
+        "setDone",
+        "next",
+        "setDone",
+        "setDone",
+        "setDone",
+        "next",
+        "setDone",
+        "setDone",
+        "setDone"
+      ]
+    },
+    {
+      "name": "Again",
+      "taps": [
+        "setDone",
+        "setDone",
+        "setDone",
+        "setDone",
+        "next",
+        "setDone",
+        "setDone",
+        "setDone",
+        "setDone",
+        "next",
+        "setDone",
+        "setDone",
+        "setDone",
+        "next",
+        "setDone",
+        "setDone",
+        "setDone",
+        "again"
+      ]
+    }
+  ]
+}

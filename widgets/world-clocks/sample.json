@@ -1,0 +1,10 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "London big", "taps": [] },
+    { "name": "New York big", "taps": [["pick", { "index": 1 }]] },
+    { "name": "Tokyo big", "taps": [["pick", { "index": 2 }]] },
+    { "name": "Late evening", "now": "2026-12-18T23:10:00", "taps": [["pick", { "index": 3 }]] }
+  ]
+}

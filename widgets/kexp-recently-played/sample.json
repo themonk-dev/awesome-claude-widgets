@@ -1,0 +1,190 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.kexp.org/v2/plays/?limit=12": {
+      "next": "https://api.kexp.org/v2/plays/?limit=12&offset=12",
+      "previous": null,
+      "results": [
+        {
+          "id": 3900112,
+          "uri": "https://api.kexp.org/v2/plays/3900112/",
+          "airdate": "2026-12-18T01:37:10-08:00",
+          "show": 70001,
+          "song": "Harbour Lights",
+          "artist": "The Paper Tides",
+          "album": "Low Season",
+          "release_date": "2026-03-06",
+          "is_live": false,
+          "is_request": false,
+          "is_local": true,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900111,
+          "uri": "https://api.kexp.org/v2/plays/3900111/",
+          "airdate": "2026-12-18T01:33:02-08:00",
+          "show": 70001,
+          "song": "Glass Orchard",
+          "artist": "Mira Vale",
+          "album": "Glass Orchard",
+          "release_date": "2025-10-10",
+          "is_live": false,
+          "is_request": false,
+          "is_local": false,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900110,
+          "uri": "https://api.kexp.org/v2/plays/3900110/",
+          "airdate": "2026-12-18T01:30:40-08:00",
+          "show": 70001,
+          "play_type": "airbreak",
+          "song": null,
+          "artist": null,
+          "album": null
+        },
+        {
+          "id": 3900109,
+          "uri": "https://api.kexp.org/v2/plays/3900109/",
+          "airdate": "2026-12-18T01:26:15-08:00",
+          "show": 70001,
+          "song": "Static on the Ferry",
+          "artist": "Northbound Choir",
+          "album": "Sound Crossing",
+          "release_date": "2024-05-17",
+          "is_live": false,
+          "is_request": true,
+          "is_local": true,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900108,
+          "uri": "https://api.kexp.org/v2/plays/3900108/",
+          "airdate": "2026-12-18T01:22:48-08:00",
+          "show": 70001,
+          "song": "Saltwater Radio",
+          "artist": "Kestrel Park",
+          "album": "Night Shift",
+          "release_date": "2026-01-23",
+          "is_live": false,
+          "is_request": false,
+          "is_local": false,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900107,
+          "uri": "https://api.kexp.org/v2/plays/3900107/",
+          "airdate": "2026-12-18T01:18:30-08:00",
+          "show": 70001,
+          "song": "Slow Motion Weather",
+          "artist": "Ada Lumen",
+          "album": "Barometer",
+          "release_date": "2023-09-01",
+          "is_live": false,
+          "is_request": false,
+          "is_local": false,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900106,
+          "uri": "https://api.kexp.org/v2/plays/3900106/",
+          "airdate": "2026-12-18T01:14:05-08:00",
+          "show": 70001,
+          "song": "Copper Wire",
+          "artist": "Fen & Field",
+          "album": null,
+          "release_date": null,
+          "is_live": false,
+          "is_request": false,
+          "is_local": true,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900105,
+          "uri": "https://api.kexp.org/v2/plays/3900105/",
+          "airdate": "2026-12-18T01:10:20-08:00",
+          "show": 70001,
+          "song": "Everything Is a Lighthouse",
+          "artist": "The Quiet Arcade",
+          "album": "Signals",
+          "release_date": "2022-02-11",
+          "is_live": false,
+          "is_request": false,
+          "is_local": false,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900104,
+          "uri": "https://api.kexp.org/v2/plays/3900104/",
+          "airdate": "2026-12-18T01:06:44-08:00",
+          "song": "Paper Moons",
+          "artist": "June Hollow",
+          "album": "Paper Moons",
+          "release_date": "2026-11-14",
+          "is_live": false,
+          "is_request": false,
+          "is_local": false,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900103,
+          "uri": "https://api.kexp.org/v2/plays/3900103/",
+          "airdate": "2026-12-18T01:02:12-08:00",
+          "song": "Rain Check",
+          "artist": "Velvet Transit",
+          "album": "Commuter",
+          "release_date": "2021-06-04",
+          "is_live": false,
+          "is_request": false,
+          "is_local": false,
+          "play_type": "trackplay",
+          "comment": ""
+        },
+        {
+          "id": 3900102,
+          "uri": "https://api.kexp.org/v2/plays/3900102/",
+          "airdate": "2026-12-18T00:58:01-08:00",
+          "song": "Blue Hour Drive",
+          "artist": "Otto Brightwater",
+          "album": "Lanes",
+          "release_date": "2025-08-29",
+          "is_live": false,
+          "is_request": false,
+          "is_local": true,
+          "play_type": "trackplay",
+          "comment": ""
+        }
+      ]
+    }
+  },
+  "states": [
+    { "name": "Latest songs", "taps": [] },
+    { "name": "Refreshed", "taps": ["refresh"] },
+    {
+      "name": "Only airbreaks",
+      "replies": {
+        "https://api.kexp.org/v2/plays/?limit=12": {
+          "results": [
+            {
+              "id": 1,
+              "airdate": "2026-12-18T01:30:40-08:00",
+              "play_type": "airbreak",
+              "song": null
+            }
+          ]
+        }
+      },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

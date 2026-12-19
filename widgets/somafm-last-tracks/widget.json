@@ -1,0 +1,34 @@
+{
+  "name": "SomaFM Last Tracks",
+  "prompt": "The recent songs on a SomaFM station, newest first, with buttons to switch between two stations (Groove Salad and Drone Zone) and a Listen link that opens the station's player. A tap on a song searches for it in Apple Music. Uses SomaFM's public song lists, no key.",
+  "hosts": ["somafm.com", "music.apple.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 15
+    }
+  ],
+  "about": {
+    "summary": "What your SomaFM station just played, newest first, with two stations to switch between.",
+    "tags": ["music", "radio"],
+    "sizes": {
+      "small": "One song a page under the station's short name.",
+      "medium": "Station buttons and Listen beside two songs a page.",
+      "large": "Station buttons, Listen and the last songs with their times.",
+      "extraLarge": "Adds the last song big with its album.",
+      "lockScreen": "The last song's time, the station with the song, or one line."
+    },
+    "setup": [
+      {
+        "name": "STATIONS",
+        "default": "Groove Salad and Drone Zone",
+        "about": "Two stations, each with SomaFM's id, its name and a short name for small."
+      }
+    ],
+    "data": "Songs come from SomaFM's public song lists about every 15 minutes. These lists are not an official API and may change. A tap on a song opens an Apple Music search."
+  }
+}

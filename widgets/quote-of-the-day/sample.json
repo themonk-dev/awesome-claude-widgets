@@ -1,0 +1,82 @@
+{
+  "now": "2026-12-18T07:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://zenquotes.io/api/today": [
+      {
+        "q": "The journey of a thousand miles begins with one step.",
+        "a": "Lao Tzu",
+        "h": "<blockquote>&ldquo;The journey of a thousand miles begins with one step.&rdquo; &mdash; <footer>Lao Tzu</footer></blockquote>"
+      }
+    ],
+    "https://zenquotes.io/api/quotes": [
+      {
+        "q": "Well done is better than well said.",
+        "a": "Benjamin Franklin",
+        "h": "<blockquote>&ldquo;Well done is better than well said.&rdquo; &mdash; <footer>Benjamin Franklin</footer></blockquote>"
+      },
+      {
+        "q": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+        "a": "Marie Curie",
+        "h": "<blockquote>&ldquo;Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.&rdquo; &mdash; <footer>Marie Curie</footer></blockquote>"
+      },
+      {
+        "q": "Turn your wounds into wisdom.",
+        "a": "Oprah Winfrey",
+        "h": "<blockquote>&ldquo;Turn your wounds into wisdom.&rdquo; &mdash; <footer>Oprah Winfrey</footer></blockquote>"
+      },
+      {
+        "q": "The only way to do great work is to love what you do.",
+        "a": "Steve Jobs",
+        "h": "<blockquote>&ldquo;The only way to do great work is to love what you do.&rdquo; &mdash; <footer>Steve Jobs</footer></blockquote>"
+      },
+      {
+        "q": "What you do today can improve all your tomorrows.",
+        "a": "Ralph Marston",
+        "h": "<blockquote>&ldquo;What you do today can improve all your tomorrows.&rdquo; &mdash; <footer>Ralph Marston</footer></blockquote>"
+      },
+      {
+        "q": "Do what you can, with what you have, where you are.",
+        "a": "Theodore Roosevelt",
+        "h": "<blockquote>&ldquo;Do what you can, with what you have, where you are.&rdquo; &mdash; <footer>Theodore Roosevelt</footer></blockquote>"
+      },
+      {
+        "q": "Change your thoughts and you change your world.",
+        "a": "Norman Vincent Peale",
+        "h": "<blockquote>&ldquo;Change your thoughts and you change your world.&rdquo; &mdash; <footer>Norman Vincent Peale</footer></blockquote>"
+      },
+      {
+        "q": "Too many of us are not living our dreams because we are living our fears.",
+        "a": "Les Brown",
+        "h": "<blockquote>&ldquo;Too many of us are not living our dreams because we are living our fears.&rdquo; &mdash; <footer>Les Brown</footer></blockquote>"
+      }
+    ]
+  },
+  "states": [
+    { "name": "Today", "taps": [] },
+    { "name": "Another", "taps": ["another", "another"] },
+    { "name": "Picked from the list", "taps": [["pick", { "index": 2 }]] },
+    {
+      "name": "Back to today's",
+      "taps": [
+        ["pick", { "index": 2 }],
+        ["pick", { "index": -1 }]
+      ]
+    },
+    {
+      "name": "Only today's quote",
+      "replies": {
+        "https://zenquotes.io/api/today": [
+          {
+            "q": "The journey of a thousand miles begins with one step.",
+            "a": "Lao Tzu",
+            "h": "<blockquote>&ldquo;The journey of a thousand miles begins with one step.&rdquo; &mdash; <footer>Lao Tzu</footer></blockquote>"
+          }
+        ],
+        "https://zenquotes.io/api/quotes": []
+      },
+      "taps": ["another"]
+    },
+    { "name": "Offline", "offline": true, "taps": ["another"] }
+  ]
+}

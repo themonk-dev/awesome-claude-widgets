@@ -1,0 +1,139 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://mempool.space/api/v1/fees/recommended": {
+      "fastestFee": 12,
+      "halfHourFee": 8,
+      "hourFee": 5,
+      "economyFee": 3,
+      "minimumFee": 1
+    },
+    "https://mempool.space/api/v1/fees/mempool-blocks": [
+      {
+        "blockVSize": 997912,
+        "nTx": 3104,
+        "medianFee": 12.4
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3154,
+        "medianFee": 8.6
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3204,
+        "medianFee": 6.3
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3254,
+        "medianFee": 5.1
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3304,
+        "medianFee": 4.2
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3354,
+        "medianFee": 3.5
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3404,
+        "medianFee": 3.0
+      },
+      {
+        "blockVSize": 997912,
+        "nTx": 3454,
+        "medianFee": 1.6
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Fast",
+      "taps": []
+    },
+    {
+      "name": "Normal",
+      "taps": [
+        [
+          "setSpeed",
+          {
+            "speed": "normal"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Slow, cheap now",
+      "taps": [
+        [
+          "setSpeed",
+          {
+            "speed": "slow"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Next speed button",
+      "taps": ["setSpeed", "setSpeed"]
+    },
+    {
+      "name": "Tabs",
+      "taps": [
+        [
+          "setSpeed",
+          {
+            "value": "normal"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "High fees",
+      "replies": {
+        "https://mempool.space/api/v1/fees/recommended": {
+          "fastestFee": 64,
+          "halfHourFee": 38,
+          "hourFee": 22,
+          "economyFee": 10,
+          "minimumFee": 2
+        },
+        "https://mempool.space/api/v1/fees/mempool-blocks": []
+      },
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No blocks",
+      "replies": {
+        "https://mempool.space/api/v1/fees/recommended": {
+          "fastestFee": 3,
+          "halfHourFee": 2,
+          "hourFee": 1,
+          "economyFee": 1,
+          "minimumFee": 1
+        },
+        "https://mempool.space/api/v1/fees/mempool-blocks": "oops"
+      },
+      "taps": []
+    },
+    {
+      "name": "Empty reply",
+      "replies": {
+        "https://mempool.space/api/v1/fees/recommended": {},
+        "https://mempool.space/api/v1/fees/mempool-blocks": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

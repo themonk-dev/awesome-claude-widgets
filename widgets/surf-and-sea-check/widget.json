@@ -1,0 +1,32 @@
+{
+  "name": "Surf and Sea Check",
+  "prompt": "Wave height, wave period and water temperature at one beach (Brighton by default), now or tomorrow, with Now and Tomorrow buttons and a curve of wave height. Uses the Open-Meteo marine forecast, no key.",
+  "hosts": ["marine-api.open-meteo.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 120 },
+    { "kind": "clock", "origin": "inferred", "every": 120 }
+  ],
+  "about": {
+    "summary": "How big the waves are at your beach now or tomorrow, with the period and water temperature.",
+    "tags": ["weather", "outdoors"],
+    "sizes": {
+      "small": "Wave height, period and water, with one button that flips between now and tomorrow.",
+      "medium": "Height, period and water, a curve of the day's waves, and Now and Tomorrow.",
+      "large": "Adds a word for the size, how clean the waves are and hour marks under the curve.",
+      "extraLarge": "Adds a list every 3 hours.",
+      "lockScreen": "Wave height, height with period and water, or one line."
+    },
+    "setup": [
+      {
+        "name": "BEACH",
+        "default": "Brighton, 50.82, -0.14",
+        "about": "The name, latitude and longitude of the shore you surf or swim at."
+      },
+      { "name": "NOON", "default": "12", "about": "The hour of tomorrow to show, 0 to 23." }
+    ],
+    "data": "The forecast for the beach's set position comes from Open-Meteo every 2 hours. Your own location isn't used."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Hand Duel",
+  "prompt": "Rock, paper, scissors against the widget. Rock, Paper and Scissors buttons, both hands of the last round, who won, and the score. First to 3 rounds takes the match, then New match.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Rock, paper, scissors against the widget, first to 3 rounds takes the match.",
+    "tags": ["game", "fun"],
+    "sizes": {
+      "small": "The score, the last two hands and three hand keys.",
+      "medium": "A bigger score, both hands in badges and who won the round.",
+      "large": "Adds this match round by round and how many matches each side has won.",
+      "extraLarge": "Adds which hand beats which."
+    },
+    "setup": [
+      {
+        "name": "WIN",
+        "default": "3",
+        "about": "Rounds needed to take a match. 3 makes it best of five."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The score stays in the widget's own state."
+  }
+}

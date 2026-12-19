@@ -1,0 +1,69 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "First card",
+      "taps": []
+    },
+    {
+      "name": "Card flipped",
+      "taps": ["flip"]
+    },
+    {
+      "name": "In use",
+      "taps": ["flip", "got", "flip", "again", "flip"]
+    },
+    {
+      "name": "Deck done",
+      "taps": [
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got"
+      ]
+    },
+    {
+      "name": "New round",
+      "taps": [
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "flip",
+        "got",
+        "restart"
+      ]
+    }
+  ]
+}

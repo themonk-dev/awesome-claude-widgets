@@ -1,0 +1,27 @@
+{
+  "name": "Race Day Countdown",
+  "prompt": "Days to my race and the weeks of training left, with a ring of the plan done. A tap switches between days left and weeks of training. The race name, date, plan length and taper are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Days to race day, or weeks of training left, with a ring of the plan done.",
+    "tags": ["running", "fitness", "countdown"],
+    "sizes": {
+      "small": "The days left, the race date and a switch to weeks.",
+      "medium": "Adds the ring of the plan done and Days and Weeks tabs.",
+      "large": "Adds the plan start, taper start and race day.",
+      "extraLarge": "Adds a dot for every day to the race, with taper days stronger.",
+      "lockScreen": "A gauge with the days left, the race and date over a bar, or one line."
+    },
+    "setup": [
+      { "name": "RACE", "default": "Spring marathon", "about": "The race's name." },
+      { "name": "RACE_DATE", "default": "2027-04-25", "about": "Race day, as year-month-day." },
+      { "name": "PLAN_WEEKS", "default": "16", "about": "Weeks your training plan runs." },
+      { "name": "TAPER_WEEKS", "default": "3", "about": "Weeks of taper before race day." }
+    ],
+    "data": "Nothing leaves your iPhone. It counts from the iPhone's own date."
+  }
+}

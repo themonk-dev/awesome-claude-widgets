@@ -1,0 +1,30 @@
+{
+  "name": "Cooked at Home",
+  "prompt": "Meals cooked at home this month as a grid of dots, one per day, with a plus button for tonight and Undo. Extra large adds the nights cooked so far and the months before.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "How many meals you cooked at home this month, with the month as a grid of dots.",
+    "tags": ["food", "habit"],
+    "sizes": {
+      "small": "The month's count, with Undo and a plus button.",
+      "medium": "The count and Tonight button beside the month's dots.",
+      "large": "The month with weekday letters, and the months before once there are some.",
+      "extraLarge": "Adds the nights cooked so far this month.",
+      "lockScreen": "The count, the count and tonight, or one line.",
+      "controlCenter": "Logs a meal cooked tonight."
+    },
+    "setup": [
+      {
+        "name": "WEEK_STARTS",
+        "default": "1",
+        "about": "First column of the month: 1 for Monday, 0 for Sunday."
+      },
+      { "name": "MAX_A_DAY", "default": "3", "about": "The most home meals one day can hold." }
+    ],
+    "data": "Nothing leaves your iPhone. Meals stay in the widget's own state for about 13 months."
+  }
+}

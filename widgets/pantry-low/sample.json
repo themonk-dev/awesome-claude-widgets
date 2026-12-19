@@ -1,0 +1,29 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "All stocked", "taps": [] },
+    {
+      "name": "Three low",
+      "taps": [
+        ["toggle", { "name": "Milk" }],
+        ["toggle", { "name": "Coffee" }],
+        ["toggle", { "name": "Eggs" }]
+      ]
+    },
+    {
+      "name": "After a shop",
+      "taps": [
+        ["toggle", { "name": "Milk" }],
+        ["toggle", { "name": "Coffee" }],
+        ["toggle", { "name": "Eggs" }],
+        "bought"
+      ]
+    },
+    {
+      "name": "Shop undone",
+      "taps": [["toggle", { "name": "Milk" }], "bought", "undo"]
+    },
+    { "name": "Small, second staple low", "taps": ["nextStaple", "toggle"] }
+  ]
+}

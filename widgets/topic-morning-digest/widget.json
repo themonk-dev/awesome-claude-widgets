@@ -1,0 +1,42 @@
+{
+  "name": "Topic Morning Digest",
+  "prompt": "Three headlines on a topic you choose, each with its source, written each morning by a scheduled task from a web search. A tap on a headline opens a news search for it. Constant: the topic.",
+  "hosts": ["news.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each morning",
+      "cron": "43 6 * * *",
+      "when": "every morning at about 7",
+      "reads": [],
+      "most": { "stories": 3 }
+    }
+  ],
+  "about": {
+    "summary": "Three headlines on your topic each morning, with their sources.",
+    "tags": ["news", "reading"],
+    "sizes": {
+      "small": "The topic and one headline a page.",
+      "medium": "The topic and two headlines a page.",
+      "large": "The topic as a tag with the day, then all three headlines with their sources.",
+      "extraLarge": "The topic as a big title, the headlines and a button for more news on it."
+    },
+    "setup": [
+      {
+        "name": "TOPIC",
+        "default": "Robotics",
+        "about": "The name shown before the first run. Set the same topic in the task."
+      },
+      {
+        "name": "STALE_AFTER",
+        "default": "2",
+        "about": "Days without a new digest before it's marked old."
+      }
+    ],
+    "data": "A scheduled task you set up searches the web each morning and writes only the headlines and their sources. A tap opens a Google News search."
+  }
+}

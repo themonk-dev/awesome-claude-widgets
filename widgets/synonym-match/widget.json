@@ -1,0 +1,27 @@
+{
+  "name": "Synonym Match",
+  "prompt": "A word and four answers: pick the one that means the same. Four answer buttons, a running score and Next. Synonyms come from the Datamuse API with no key, and a few built-in words cover the first run and no network.",
+  "hosts": ["api.datamuse.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 720 }],
+  "about": {
+    "summary": "A word and four answers: pick the one that means the same, with a running score.",
+    "tags": ["words", "game", "learning"],
+    "sizes": {
+      "small": "The word, then its answers two to a page, then right or not.",
+      "medium": "The word and score beside the four answers.",
+      "large": "The score, the word, four lettered answer tiles and Next.",
+      "extraLarge": "Adds the earlier words with their matches."
+    },
+    "setup": [
+      {
+        "name": "WORDS",
+        "default": "24 common words like brave, quick and calm",
+        "about": "Words to ask about. Edit for a harder or easier set."
+      }
+    ],
+    "data": "Reads synonyms for four words at a time from the free Datamuse API, with no account. Your score stays in the widget's own state."
+  }
+}

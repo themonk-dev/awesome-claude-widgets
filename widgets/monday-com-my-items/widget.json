@@ -1,0 +1,44 @@
+{
+  "name": "monday.com My Items",
+  "prompt": "The monday.com items assigned to me on one board, each with its status in words, stuck ones first and done ones last. A tap on an item opens it in monday.com, and a refresh button loads again.",
+  "hosts": ["example.monday.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "monday.com", "tools": ["get_board_items_page"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "Your monday.com items on one board with their status, stuck ones first.",
+    "tags": ["work", "projects", "to-do"],
+    "sizes": {
+      "small": "How many are open, then one item a page with its status.",
+      "medium": "The count and two items a page, with Refresh.",
+      "large": "Open and stuck counts, then four items a page.",
+      "extraLarge": "Adds one bar split by status, with a key.",
+      "lockScreen": "The open count, the first item and its status, or one line."
+    },
+    "setup": [
+      {
+        "name": "ACCOUNT",
+        "default": "example",
+        "about": "Your account's address, as in ACCOUNT.monday.com. Put that host in the widget's hosts too."
+      },
+      {
+        "name": "BOARD",
+        "default": "1234567890",
+        "about": "The board id, from the board's address."
+      },
+      {
+        "name": "BOARD_NAME",
+        "default": "Team tasks",
+        "about": "The board's name, shown over the list."
+      },
+      { "name": "PEOPLE_COLUMN", "default": "person", "about": "The board's People column id." },
+      { "name": "STATUS_COLUMN", "default": "status", "about": "The board's Status column id." },
+      { "name": "DATE_COLUMN", "default": "date4", "about": "The board's Date column id." }
+    ],
+    "data": "Reads your items on the board through the monday.com connector once an hour, or when you tap Load or Refresh. Item names are hidden when the iPhone is locked. A tap opens the item in monday.com."
+  }
+}

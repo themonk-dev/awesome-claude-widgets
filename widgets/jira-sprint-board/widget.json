@@ -1,0 +1,33 @@
+{
+  "name": "Jira Sprint Board",
+  "prompt": "The issues of my Jira project's open sprint by status as bars, plus how many open ones are mine. A tap on a bar opens that status in Jira, and a refresh button reloads.",
+  "hosts": ["example.atlassian.net"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "Atlassian",
+    "tools": ["getAccessibleAtlassianResources", "atlassianUserInfo", "searchJiraIssuesUsingJql"]
+  },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Where your Jira sprint stands by status, and how many open issues are yours.",
+    "tags": ["work", "jira"],
+    "sizes": {
+      "small": "Your open issues and a bar of how much of the sprint is done.",
+      "medium": "Your open issues beside To do, In progress and Done as bars.",
+      "large": "A bar for each status, the smallest ones grouped as Other.",
+      "extraLarge": "Adds tiles for the three groups and more statuses.",
+      "lockScreen": "Your open count, the count and done, or one line."
+    },
+    "setup": [
+      {
+        "name": "SITE",
+        "default": "example.atlassian.net",
+        "about": "Your Jira site. Put it in hosts in widget.json too."
+      },
+      { "name": "PROJECT", "default": "WEB", "about": "The project key." },
+      { "name": "KEEP", "default": "100", "about": "Issues read from each load." }
+    ],
+    "data": "Reads the open sprint's issues through the Atlassian connector every 30 minutes, with their status and who they are assigned to. Links open Jira on your site."
+  }
+}

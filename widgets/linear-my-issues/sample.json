@@ -1,0 +1,172 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_issues": {
+      "issues": [
+        {
+          "id": "9f1c2a10-0001-4c1a-9a01-000000000001",
+          "identifier": "WEB-142",
+          "title": "Checkout page shows the old price after a coupon is removed",
+          "url": "https://linear.app/example/issue/WEB-142/checkout-page-shows-the-old-price",
+          "priority": {
+            "value": 1,
+            "name": "Urgent"
+          },
+          "status": "In Progress",
+          "team": "Web",
+          "updatedAt": "2026-12-18T08:20:00Z"
+        },
+        {
+          "id": "9f1c2a10-0002-4c1a-9a01-000000000002",
+          "identifier": "WEB-139",
+          "title": "Add empty state to the saved items list",
+          "url": "https://linear.app/example/issue/WEB-139/add-empty-state-to-saved-items",
+          "priority": {
+            "value": 2,
+            "name": "High"
+          },
+          "status": "In Progress",
+          "team": "Web",
+          "updatedAt": "2026-12-17T16:05:00Z"
+        },
+        {
+          "id": "9f1c2a10-0003-4c1a-9a01-000000000003",
+          "identifier": "API-88",
+          "title": "Rate limit headers missing on the search endpoint",
+          "url": "https://linear.app/example/issue/API-88/rate-limit-headers-missing",
+          "priority": {
+            "value": 2,
+            "name": "High"
+          },
+          "status": "In Progress",
+          "team": "API",
+          "updatedAt": "2026-12-17T11:40:00Z"
+        },
+        {
+          "id": "9f1c2a10-0004-4c1a-9a01-000000000004",
+          "identifier": "WEB-131",
+          "title": "Dark mode: chart labels too faint on the reports page",
+          "url": "https://linear.app/example/issue/WEB-131/dark-mode-chart-labels",
+          "priority": {
+            "value": 3,
+            "name": "Medium"
+          },
+          "status": "In Progress",
+          "team": "Web",
+          "updatedAt": "2026-12-16T09:30:00Z"
+        },
+        {
+          "id": "9f1c2a10-0005-4c1a-9a01-000000000005",
+          "identifier": "DOC-21",
+          "title": "Update the setup guide for the new CLI flags",
+          "url": "https://linear.app/example/issue/DOC-21/update-setup-guide",
+          "priority": {
+            "value": 4,
+            "name": "Low"
+          },
+          "status": "In Progress",
+          "team": "Docs",
+          "updatedAt": "2026-12-15T14:00:00Z"
+        },
+        {
+          "id": "9f1c2a10-0006-4c1a-9a01-000000000006",
+          "identifier": "API-80",
+          "title": "Remove the unused v1 webhook route",
+          "url": "https://linear.app/example/issue/API-80/remove-unused-v1-webhook",
+          "priority": {
+            "value": 0,
+            "name": "No priority"
+          },
+          "status": "In Progress",
+          "team": "API",
+          "updatedAt": "2026-12-12T10:10:00Z"
+        }
+      ],
+      "hasNextPage": false
+    },
+    "save_issue": {
+      "id": "9f1c2a10-0001-4c1a-9a01-000000000001",
+      "state": "Done"
+    }
+  },
+  "states": [
+    {
+      "name": "In progress",
+      "taps": []
+    },
+    {
+      "name": "Two done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0001-4c1a-9a01-000000000001"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0002-4c1a-9a01-000000000002"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0001-4c1a-9a01-000000000001"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0002-4c1a-9a01-000000000002"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0003-4c1a-9a01-000000000003"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0004-4c1a-9a01-000000000004"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0005-4c1a-9a01-000000000005"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "9f1c2a10-0006-4c1a-9a01-000000000006"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Nothing in progress",
+      "taps": [],
+      "connector": {
+        "list_issues": {
+          "issues": [],
+          "hasNextPage": false
+        }
+      }
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "now": "2026-12-18T20:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.tvmaze.com/singlesearch/shows?q=Fawlty%20Towers&embed=episodes": {
+      "id": 1001,
+      "url": "https://www.tvmaze.com/shows/1001/fawlty-towers",
+      "name": "Fawlty Towers",
+      "type": "Scripted",
+      "language": "English",
+      "genres": ["Comedy"],
+      "status": "Ended",
+      "runtime": 30,
+      "premiered": "1975-09-19",
+      "ended": "1979-10-25",
+      "schedule": { "time": "", "days": [] },
+      "rating": { "average": 8.6 },
+      "network": {
+        "id": 51,
+        "name": "BBC Two",
+        "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+      },
+      "image": null,
+      "summary": "<p>A sample summary.</p>",
+      "_links": { "self": { "href": "https://api.tvmaze.com/shows/1001" } },
+      "_embedded": {
+        "episodes": [
+          {
+            "id": 90001,
+            "url": "https://www.tvmaze.com/episodes/90001/fawlty-towers-1x01-a-touch-of-class",
+            "name": "A Touch of Class",
+            "season": 1,
+            "number": 1,
+            "type": "regular",
+            "airdate": "1975-09-19",
+            "airtime": "21:00",
+            "airstamp": "1975-09-19T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90002,
+            "url": "https://www.tvmaze.com/episodes/90002/fawlty-towers-1x02-the-builders",
+            "name": "The Builders",
+            "season": 1,
+            "number": 2,
+            "type": "regular",
+            "airdate": "1975-09-26",
+            "airtime": "21:00",
+            "airstamp": "1975-09-26T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90003,
+            "url": "https://www.tvmaze.com/episodes/90003/fawlty-towers-1x03-the-wedding-party",
+            "name": "The Wedding Party",
+            "season": 1,
+            "number": 3,
+            "type": "regular",
+            "airdate": "1975-10-03",
+            "airtime": "21:00",
+            "airstamp": "1975-10-03T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90004,
+            "url": "https://www.tvmaze.com/episodes/90004/fawlty-towers-1x04-the-hotel-inspectors",
+            "name": "The Hotel Inspectors",
+            "season": 1,
+            "number": 4,
+            "type": "regular",
+            "airdate": "1975-10-10",
+            "airtime": "21:00",
+            "airstamp": "1975-10-10T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90005,
+            "url": "https://www.tvmaze.com/episodes/90005/fawlty-towers-1x05-gourmet-night",
+            "name": "Gourmet Night",
+            "season": 1,
+            "number": 5,
+            "type": "regular",
+            "airdate": "1975-10-17",
+            "airtime": "21:00",
+            "airstamp": "1975-10-17T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90006,
+            "url": "https://www.tvmaze.com/episodes/90006/fawlty-towers-1x06-the-germans",
+            "name": "The Germans",
+            "season": 1,
+            "number": 6,
+            "type": "regular",
+            "airdate": "1975-10-24",
+            "airtime": "21:00",
+            "airstamp": "1975-10-24T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90007,
+            "url": "https://www.tvmaze.com/episodes/90007/fawlty-towers-2x01-communication-problems",
+            "name": "Communication Problems",
+            "season": 2,
+            "number": 1,
+            "type": "regular",
+            "airdate": "1979-02-19",
+            "airtime": "21:00",
+            "airstamp": "1979-02-19T21:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90008,
+            "url": "https://www.tvmaze.com/episodes/90008/fawlty-towers-2x02-the-psychiatrist",
+            "name": "The Psychiatrist",
+            "season": 2,
+            "number": 2,
+            "type": "regular",
+            "airdate": "1979-02-26",
+            "airtime": "21:00",
+            "airstamp": "1979-02-26T21:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90009,
+            "url": "https://www.tvmaze.com/episodes/90009/fawlty-towers-2x03-waldorf-salad",
+            "name": "Waldorf Salad",
+            "season": 2,
+            "number": 3,
+            "type": "regular",
+            "airdate": "1979-03-05",
+            "airtime": "21:00",
+            "airstamp": "1979-03-05T21:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90010,
+            "url": "https://www.tvmaze.com/episodes/90010/fawlty-towers-2x04-the-kipper-and-the-corpse",
+            "name": "The Kipper and the Corpse",
+            "season": 2,
+            "number": 4,
+            "type": "regular",
+            "airdate": "1979-03-12",
+            "airtime": "21:00",
+            "airstamp": "1979-03-12T21:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90011,
+            "url": "https://www.tvmaze.com/episodes/90011/fawlty-towers-2x05-the-anniversary",
+            "name": "The Anniversary",
+            "season": 2,
+            "number": 5,
+            "type": "regular",
+            "airdate": "1979-03-26",
+            "airtime": "21:00",
+            "airstamp": "1979-03-26T21:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          },
+          {
+            "id": 90012,
+            "url": "https://www.tvmaze.com/episodes/90012/fawlty-towers-2x06-basil-the-rat",
+            "name": "Basil the Rat",
+            "season": 2,
+            "number": 6,
+            "type": "regular",
+            "airdate": "1979-10-25",
+            "airtime": "21:00",
+            "airstamp": "1979-10-25T20:00:00+00:00",
+            "runtime": 30,
+            "image": null,
+            "summary": null
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    { "name": "Not started", "taps": [] },
+    { "name": "Watching", "taps": ["watch", "watch", "watch", "watch", "watch"] },
+    { "name": "Undo", "taps": ["watch", "watch", "undo"] },
+    {
+      "name": "All seen",
+      "taps": [
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch"
+      ]
+    },
+    {
+      "name": "Watch again",
+      "taps": [
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "watch",
+        "restart"
+      ]
+    },
+    {
+      "name": "Next one not aired yet",
+      "replies": {
+        "https://api.tvmaze.com/singlesearch/shows?q=Fawlty%20Towers&embed=episodes": {
+          "id": 1001,
+          "url": "https://www.tvmaze.com/shows/1001/fawlty-towers",
+          "name": "Fawlty Towers",
+          "type": "Scripted",
+          "language": "English",
+          "genres": ["Comedy"],
+          "status": "Ended",
+          "runtime": 30,
+          "premiered": "1975-09-19",
+          "ended": "1979-10-25",
+          "schedule": { "time": "", "days": [] },
+          "rating": { "average": 8.6 },
+          "network": {
+            "id": 51,
+            "name": "BBC Two",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "image": null,
+          "summary": "<p>A sample summary.</p>",
+          "_links": { "self": { "href": "https://api.tvmaze.com/shows/1001" } },
+          "_embedded": {
+            "episodes": [
+              {
+                "id": 91001,
+                "name": "Pilot",
+                "season": 1,
+                "number": 1,
+                "type": "regular",
+                "airdate": "2026-12-17",
+                "airstamp": "2026-12-17T21:00:00+00:00"
+              },
+              {
+                "id": 91002,
+                "name": "The Second One",
+                "season": 1,
+                "number": 2,
+                "type": "regular",
+                "airdate": "2026-12-24",
+                "airstamp": "2026-12-24T21:00:00+00:00"
+              }
+            ]
+          }
+        }
+      },
+      "taps": ["watch", "watch"]
+    },
+    {
+      "name": "No episodes",
+      "replies": {
+        "https://api.tvmaze.com/singlesearch/shows?q=Fawlty%20Towers&embed=episodes": {
+          "name": "Fawlty Towers",
+          "_embedded": { "episodes": [] }
+        }
+      },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Fork Tale",
+  "prompt": "A short story in four parts where each tap picks one of two paths and Claude writes the next part. Two path buttons each turn, a ring for the part, and Start over.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 720 }],
+  "about": {
+    "summary": "A short story where you pick one of two paths each turn and Claude writes what happens next.",
+    "tags": ["story", "game", "fun"],
+    "sizes": {
+      "small": "The title, the part and the two paths as arrow buttons.",
+      "medium": "The part's ring, the latest part of the story and the two paths.",
+      "large": "Adds the title, Start over and the paths picked so far.",
+      "extraLarge": "Adds your path, one row per part with the choice that led to it."
+    },
+    "setup": [
+      {
+        "name": "GENRE",
+        "default": "a gentle fantasy adventure",
+        "about": "The kind of story, like a cozy mystery or a light sci-fi tale."
+      },
+      { "name": "PARTS", "default": "4", "about": "Parts in a story. The last one ends it." },
+      {
+        "name": "ASKS_A_DAY",
+        "default": "20",
+        "about": "Most asks to Claude a day. A built-in part keeps the story going after that."
+      }
+    ],
+    "data": "Claude writes each part inside the app, from the story so far and your pick. The story stays in the widget's own state."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "name": "School Run Outfit",
+  "prompt": "What to wear on the school run (coat, umbrella or shorts) from the hourly forecast where you are, with Morning and Afternoon buttons. Uses Open-Meteo with no key.",
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "What a child wears for the next school run, from the forecast where you are.",
+    "tags": ["weather", "family", "kids"],
+    "sizes": {
+      "small": "The outfit for the next run and a button to swap to the other run.",
+      "medium": "The outfit with its icon, the temperature and rain, and Morning and Afternoon tabs.",
+      "large": "Adds coat, umbrella and shorts as tiles and the rain chance each hour of the school day.",
+      "extraLarge": "Adds the outfit for the other run.",
+      "lockScreen": "The outfit icon and temperature, the advice, or one line."
+    },
+    "setup": [
+      { "name": "MORNING", "default": "8", "about": "Hour the morning run starts, 24 hour clock." },
+      { "name": "AFTERNOON", "default": "15", "about": "Hour of pickup, 24 hour clock." },
+      { "name": "COLD", "default": "10", "about": "Feels-like °C under which it says Coat." },
+      { "name": "COOL", "default": "16", "about": "Feels-like °C under which it says Jumper." },
+      {
+        "name": "WARM",
+        "default": "20",
+        "about": "Feels-like °C at or over which, when dry, it says Shorts."
+      },
+      {
+        "name": "RAIN",
+        "default": "40",
+        "about": "Chance of rain in percent that calls for an umbrella."
+      }
+    ],
+    "data": "Sends your location, rounded to 2 decimals, to Open-Meteo every hour for the forecast. Nothing else leaves your iPhone."
+  }
+}

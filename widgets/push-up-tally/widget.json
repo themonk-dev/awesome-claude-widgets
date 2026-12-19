@@ -1,0 +1,31 @@
+{
+  "name": "Push-up Tally",
+  "prompt": "Push-ups done today with +5 and +10 buttons and Undo, a ring toward the daily goal and a chart of the last 7 days. The daily goal is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Push-ups done today against a daily goal, with a ring that fills and the last 7 days.",
+    "tags": ["fitness", "health"],
+    "sizes": {
+      "small": "Today's count beside a small ring, with Undo and Plus 10.",
+      "medium": "The count in a ring, what is left, the last 7 days and Plus 5.",
+      "large": "Today against the goal, a bigger ring and the last 7 days as columns.",
+      "extraLarge": "Adds the last 4 weeks as dots, the days at goal and the total.",
+      "lockScreen": "A gauge, the count over a bar, or one line.",
+      "controlCenter": "Adds 10 push-ups."
+    },
+    "setup": [
+      { "name": "GOAL", "default": "100", "about": "Push-ups a day." },
+      { "name": "SMALL_STEP", "default": "5", "about": "What the smaller plus button adds." },
+      {
+        "name": "BIG_STEP",
+        "default": "10",
+        "about": "What the main plus button and the control add."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Counts stay in the widget's own state, and only the last 5 weeks are kept."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Top Albums Chart",
+  "prompt": "Apple Music's most played albums in my country, ranked, with cover, album and artist. A tap on an album opens it in Apple Music. The country is a constant at the top. Public data from Apple's chart feed.",
+  "hosts": [
+    "rss.marketingtools.apple.com",
+    "music.apple.com",
+    "is1-ssl.mzstatic.com",
+    "is2-ssl.mzstatic.com",
+    "is3-ssl.mzstatic.com",
+    "is4-ssl.mzstatic.com",
+    "is5-ssl.mzstatic.com"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "Apple Music's most played albums in your country, ranked, with covers.",
+    "tags": ["music", "charts"],
+    "sizes": {
+      "small": "The number one album with its cover and artist.",
+      "medium": "The top two albums with covers.",
+      "large": "The top five albums, ranked.",
+      "extraLarge": "The top eight albums, ranked."
+    },
+    "setup": [
+      {
+        "name": "COUNTRY",
+        "default": "gb",
+        "about": "The two-letter code of the Apple Music store, in lower case."
+      }
+    ],
+    "data": "Reads Apple's public chart feed every 6 hours and covers from Apple's image servers. Nothing of yours is sent."
+  }
+}

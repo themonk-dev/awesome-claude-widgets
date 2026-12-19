@@ -1,0 +1,173 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_board_items_page": {
+      "items": [
+        {
+          "id": "9876543201",
+          "name": "Update the pricing page copy",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543201",
+          "group": {
+            "id": "topics",
+            "title": "This week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": "Working on it"
+            },
+            {
+              "id": "date4",
+              "text": "2026-12-19"
+            }
+          ]
+        },
+        {
+          "id": "9876543202",
+          "name": "Fix the broken signup email link",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543202",
+          "group": {
+            "id": "topics",
+            "title": "This week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": "Stuck"
+            },
+            {
+              "id": "date4",
+              "text": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "id": "9876543203",
+          "name": "Prepare the Q1 planning deck",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543203",
+          "group": {
+            "id": "group_next",
+            "title": "Next week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": ""
+            },
+            {
+              "id": "date4",
+              "text": "2026-12-22"
+            }
+          ]
+        },
+        {
+          "id": "9876543204",
+          "name": "Write the onboarding checklist for new support staff",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543204",
+          "group": {
+            "id": "topics",
+            "title": "This week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": "Working on it"
+            },
+            {
+              "id": "date4",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "id": "9876543205",
+          "name": "Renew the design tool licences",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543205",
+          "group": {
+            "id": "topics",
+            "title": "This week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": "Done"
+            },
+            {
+              "id": "date4",
+              "text": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "id": "9876543206",
+          "name": "Draft the holiday support rota",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543206",
+          "group": {
+            "id": "group_next",
+            "title": "Next week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": ""
+            },
+            {
+              "id": "date4",
+              "text": "2026-12-23"
+            }
+          ]
+        },
+        {
+          "id": "9876543207",
+          "name": "Send the partner newsletter",
+          "url": "https://example.monday.com/boards/1234567890/pulses/9876543207",
+          "group": {
+            "id": "topics",
+            "title": "This week"
+          },
+          "column_values": [
+            {
+              "id": "status",
+              "text": "Done"
+            },
+            {
+              "id": "date4",
+              "text": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "has_more": false
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Morning",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Nothing assigned",
+      "connector": {
+        "get_board_items_page": {
+          "items": [],
+          "pagination": {
+            "has_more": false
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First hour", "taps": [] },
+    { "name": "Done this hour", "taps": [["done", { "hour": 9 }]] },
+    {
+      "name": "Undone",
+      "taps": [
+        ["done", { "hour": 9 }],
+        ["done", { "hour": 9 }]
+      ]
+    },
+    { "name": "Another stretch", "taps": [["another", { "hour": 9 }]] },
+    {
+      "name": "Afternoon, three done",
+      "now": "2026-12-18T14:10:00",
+      "taps": [
+        ["done", { "hour": 11 }],
+        ["done", { "hour": 12 }],
+        ["done", { "hour": 14 }]
+      ]
+    },
+    { "name": "Last hour", "now": "2026-12-18T16:20:00", "taps": [] },
+    { "name": "After work", "now": "2026-12-18T19:00:00", "taps": [] },
+    { "name": "Weekend", "now": "2026-12-19T11:00:00", "taps": [] }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First day", "taps": [] },
+    { "name": "Push done", "taps": ["done"] },
+    { "name": "Two days done", "taps": ["done", "done"] },
+    { "name": "Undone", "taps": ["done", "undo"] },
+    { "name": "Whole split done", "taps": ["done", "done", "done", "done", "done", "done", "done"] }
+  ]
+}

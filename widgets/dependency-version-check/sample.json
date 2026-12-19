@@ -1,0 +1,68 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://registry.npmjs.org/-/package/react/dist-tags": {
+      "beta": "19.0.0-beta-26f2496093-20240514",
+      "rc": "19.0.0-rc.1",
+      "next": "19.3.0-canary-d5736f09-20260507",
+      "latest": "19.3.1",
+      "backport": "19.1.10",
+      "canary": "19.3.0-canary-ad68f00c-20261219"
+    },
+    "https://registry.npmjs.org/-/package/typescript/dist-tags": {
+      "dev": "3.9.4",
+      "latest": "7.1.2",
+      "beta": "7.1.0-beta",
+      "rc": "7.1.1-rc",
+      "next": "7.2.0-dev.20261217.1"
+    },
+    "https://registry.npmjs.org/-/package/express/dist-tags": {
+      "latest-4": "4.22.3",
+      "latest": "5.3.0"
+    },
+    "https://registry.npmjs.org/-/package/zod/dist-tags": {
+      "next": "3.25.0-beta.20250519T094321",
+      "beta": "4.1.13-beta.0",
+      "canary": "4.5.0-canary.20260828T171753",
+      "latest": "4.6.7"
+    }
+  },
+  "states": [
+    { "name": "Two behind", "taps": [] },
+    { "name": "After refresh", "taps": ["refresh"] },
+    {
+      "name": "All current",
+      "replies": {
+        "https://registry.npmjs.org/-/package/react/dist-tags": {
+          "beta": "19.0.0-beta-26f2496093-20240514",
+          "rc": "19.0.0-rc.1",
+          "next": "19.3.0-canary-d5736f09-20260507",
+          "latest": "19.1.0",
+          "backport": "19.1.10",
+          "canary": "19.3.0-canary-ad68f00c-20261219"
+        },
+        "https://registry.npmjs.org/-/package/typescript/dist-tags": {
+          "dev": "3.9.4",
+          "latest": "7.1.2",
+          "beta": "7.1.0-beta",
+          "rc": "7.1.1-rc",
+          "next": "7.2.0-dev.20261217.1"
+        },
+        "https://registry.npmjs.org/-/package/express/dist-tags": {
+          "latest-4": "4.22.3",
+          "latest": "4.21.2"
+        },
+        "https://registry.npmjs.org/-/package/zod/dist-tags": {
+          "next": "3.25.0-beta.20250519T094321",
+          "beta": "4.1.13-beta.0",
+          "canary": "4.5.0-canary.20260828T171753",
+          "latest": "4.6.7"
+        }
+      },
+      "taps": []
+    },
+    { "name": "No versions", "replies": { "https://registry.npmjs.org/*": {} }, "taps": [] },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Planes Overhead",
+  "prompt": "Aircraft within about 25 km of where I am, with callsign, altitude and heading, closest first, and a small radar of dots. Tap a plane to open it on a live flight map, and refresh. Uses adsb.lol with no key.",
+  "hosts": ["api.adsb.lol", "globe.adsb.lol"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "How many planes are flying near you, with a radar of dots and each one's callsign and height.",
+    "tags": ["aviation", "nearby"],
+    "sizes": {
+      "small": "How many planes, and the nearest one beside a small radar.",
+      "medium": "The radar beside the closest planes with height and heading.",
+      "large": "The count and a bigger radar over the closest planes.",
+      "extraLarge": "Adds a count of planes by height band.",
+      "lockScreen": "The count, the count with the nearest plane, or one line."
+    },
+    "setup": [
+      {
+        "name": "RADIUS_NM",
+        "default": "14",
+        "about": "How far to look, in nautical miles. 14 is about 26 km."
+      }
+    ],
+    "data": "Sends your location, rounded to about a kilometre, to adsb.lol every 15 minutes to find planes nearby. A tap opens the plane on the adsb.lol live map."
+  }
+}

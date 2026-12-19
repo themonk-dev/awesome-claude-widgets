@@ -1,0 +1,64 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://poetrydb.org/linecount,random/14;1": [
+      {
+        "title": "Sonnet 18: Shall I compare thee to a summer's day?",
+        "author": "William Shakespeare",
+        "lines": [
+          "Shall I compare thee to a summer's day?",
+          "Thou art more lovely and more temperate:",
+          "Rough winds do shake the darling buds of May,",
+          "And summer's lease hath all too short a date;",
+          "Sometime too hot the eye of heaven shines,",
+          "And often is his gold complexion dimm'd;",
+          "And every fair from fair sometime declines,",
+          "By chance or nature's changing course untrimm'd;",
+          "But thy eternal summer shall not fade,",
+          "Nor lose possession of that fair thou ow'st;",
+          "Nor shall Death brag thou wander'st in his shade,",
+          "When in eternal lines to time thou grow'st:",
+          "So long as men can breathe or eyes can see,",
+          "So long lives this, and this gives life to thee."
+        ],
+        "linecount": "14"
+      }
+    ]
+  },
+  "states": [
+    { "name": "Today's poem", "taps": [] },
+    { "name": "Another poem", "taps": ["another"] },
+    {
+      "name": "With stanza breaks",
+      "replies": {
+        "https://poetrydb.org/linecount,random/14;1": [
+          {
+            "title": "Stanzas",
+            "author": "Sample Poet",
+            "lines": [
+              "The kettle sings, the window fogs,",
+              "The cat is curled beside the logs.",
+              "",
+              "A letter waits upon the mat,",
+              "Unopened yet, and that is that.",
+              "",
+              "The evening comes in quiet blue,",
+              "And all the day is nearly through."
+            ],
+            "linecount": "8"
+          }
+        ]
+      },
+      "taps": []
+    },
+    {
+      "name": "Nothing found",
+      "replies": {
+        "https://poetrydb.org/linecount,random/14;1": { "status": 404, "reason": "Not found" }
+      },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

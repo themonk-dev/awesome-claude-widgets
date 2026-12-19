@@ -1,0 +1,30 @@
+{
+  "name": "Quote of the Day",
+  "prompt": "A quote and its author, new each morning, from ZenQuotes with a credit link. An Another button shows a new quote, and a tap on the author opens a Wikipedia search for them.",
+  "hosts": ["zenquotes.io", "en.wikipedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 360 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "One short quote a day with its author. Another steps through more.",
+    "tags": ["quotes", "reading"],
+    "sizes": {
+      "small": "The quote, the author and Another.",
+      "medium": "A quote mark, the quote, the author as a link and Another.",
+      "large": "Adds the ZenQuotes credit and a list of the day's quotes; a tap on one shows it.",
+      "extraLarge": "The same with the quote in bigger type."
+    },
+    "setup": [
+      {
+        "name": "LONGEST",
+        "default": "66",
+        "about": "Longest quote to show, in characters. Longer ones are skipped."
+      }
+    ],
+    "data": "Quotes come from ZenQuotes once a day. Nothing about you is sent. A tap on the author opens a Wikipedia search."
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://hn.algolia.com/api/v1/search?tags=story*": {
+      "hits": [
+        {
+          "title": "Show HN: A tiny SQLite browser in one HTML file",
+          "url": "https://example.org/sqlite-one-file",
+          "author": "sample_one",
+          "points": 812,
+          "num_comments": 241,
+          "created_at_i": 1797562800,
+          "objectID": "50947153"
+        },
+        {
+          "title": "The quiet return of the paper notebook",
+          "url": "https://example.com/notebooks",
+          "author": "sample_two",
+          "points": 534,
+          "num_comments": 318,
+          "created_at_i": 1797555600,
+          "objectID": "50947421"
+        },
+        {
+          "title": "Ask HN: How do you run a local model for everyday coding?",
+          "url": null,
+          "author": "sample_three",
+          "points": 401,
+          "num_comments": 377,
+          "created_at_i": 1797566400,
+          "objectID": "50948647"
+        },
+        {
+          "title": "Building a 3 kg weather station from scrap parts",
+          "url": "http://example.net/weather-station",
+          "author": "sample_four",
+          "points": 288,
+          "num_comments": 64,
+          "created_at_i": 1797541200,
+          "objectID": "50940325"
+        },
+        {
+          "title": "Why every database eventually grows a query planner",
+          "url": "https://example.org/query-planners",
+          "author": "sample_five",
+          "points": 251,
+          "num_comments": 97,
+          "created_at_i": 1797537600,
+          "objectID": "50936183"
+        },
+        {
+          "title": "A field guide to London's lost rivers",
+          "url": "https://example.com/lost-rivers",
+          "author": "sample_six",
+          "points": 199,
+          "num_comments": 41,
+          "created_at_i": 1797570000,
+          "objectID": "50947359"
+        },
+        {
+          "title": "What makes a good error message",
+          "url": "https://example.org/error-messages",
+          "author": "sample_seven",
+          "points": 163,
+          "num_comments": 58,
+          "created_at_i": 1797573600,
+          "objectID": "50948607"
+        },
+        {
+          "title": "Fonts that read well at small sizes",
+          "url": "https://example.net/small-fonts",
+          "author": "sample_eight",
+          "points": 121,
+          "num_comments": 22,
+          "created_at_i": 1797577200,
+          "objectID": "50942394"
+        }
+      ],
+      "nbHits": 8,
+      "page": 0,
+      "nbPages": 1,
+      "hitsPerPage": 8,
+      "query": "",
+      "params": "tags=story&hitsPerPage=8"
+    }
+  },
+  "states": [
+    {
+      "name": "Story of the day",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Ask HN on top",
+      "replies": {
+        "https://hn.algolia.com/api/v1/search?tags=story*": {
+          "hits": [
+            {
+              "title": "Show HN: A tiny SQLite browser in one HTML file",
+              "url": "https://example.org/sqlite-one-file",
+              "author": "sample_one",
+              "points": 812,
+              "num_comments": 241,
+              "created_at_i": 1797562800,
+              "objectID": "50947153"
+            },
+            {
+              "title": "The quiet return of the paper notebook",
+              "url": "https://example.com/notebooks",
+              "author": "sample_two",
+              "points": 534,
+              "num_comments": 318,
+              "created_at_i": 1797555600,
+              "objectID": "50947421"
+            },
+            {
+              "title": "Ask HN: How do you run a local model for everyday coding?",
+              "url": null,
+              "author": "sample_three",
+              "points": 900,
+              "num_comments": 377,
+              "created_at_i": 1797566400,
+              "objectID": "50948647"
+            },
+            {
+              "title": "Building a 3 kg weather station from scrap parts",
+              "url": "http://example.net/weather-station",
+              "author": "sample_four",
+              "points": 288,
+              "num_comments": 64,
+              "created_at_i": 1797541200,
+              "objectID": "50940325"
+            },
+            {
+              "title": "Why every database eventually grows a query planner",
+              "url": "https://example.org/query-planners",
+              "author": "sample_five",
+              "points": 251,
+              "num_comments": 97,
+              "created_at_i": 1797537600,
+              "objectID": "50936183"
+            },
+            {
+              "title": "A field guide to London's lost rivers",
+              "url": "https://example.com/lost-rivers",
+              "author": "sample_six",
+              "points": 199,
+              "num_comments": 41,
+              "created_at_i": 1797570000,
+              "objectID": "50947359"
+            },
+            {
+              "title": "What makes a good error message",
+              "url": "https://example.org/error-messages",
+              "author": "sample_seven",
+              "points": 163,
+              "num_comments": 58,
+              "created_at_i": 1797573600,
+              "objectID": "50948607"
+            },
+            {
+              "title": "Fonts that read well at small sizes",
+              "url": "https://example.net/small-fonts",
+              "author": "sample_eight",
+              "points": 121,
+              "num_comments": 22,
+              "created_at_i": 1797577200,
+              "objectID": "50942394"
+            }
+          ]
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Plain http link",
+      "replies": {
+        "https://hn.algolia.com/api/v1/search?tags=story*": {
+          "hits": [
+            {
+              "title": "Show HN: A tiny SQLite browser in one HTML file",
+              "url": "https://example.org/sqlite-one-file",
+              "author": "sample_one",
+              "points": 812,
+              "num_comments": 241,
+              "created_at_i": 1797562800,
+              "objectID": "50947153"
+            },
+            {
+              "title": "The quiet return of the paper notebook",
+              "url": "https://example.com/notebooks",
+              "author": "sample_two",
+              "points": 534,
+              "num_comments": 318,
+              "created_at_i": 1797555600,
+              "objectID": "50947421"
+            },
+            {
+              "title": "Ask HN: How do you run a local model for everyday coding?",
+              "url": null,
+              "author": "sample_three",
+              "points": 401,
+              "num_comments": 377,
+              "created_at_i": 1797566400,
+              "objectID": "50948647"
+            },
+            {
+              "title": "Building a 3 kg weather station from scrap parts",
+              "url": "http://example.net/weather-station",
+              "author": "sample_four",
+              "points": 950,
+              "num_comments": 64,
+              "created_at_i": 1797541200,
+              "objectID": "50940325"
+            },
+            {
+              "title": "Why every database eventually grows a query planner",
+              "url": "https://example.org/query-planners",
+              "author": "sample_five",
+              "points": 251,
+              "num_comments": 97,
+              "created_at_i": 1797537600,
+              "objectID": "50936183"
+            },
+            {
+              "title": "A field guide to London's lost rivers",
+              "url": "https://example.com/lost-rivers",
+              "author": "sample_six",
+              "points": 199,
+              "num_comments": 41,
+              "created_at_i": 1797570000,
+              "objectID": "50947359"
+            },
+            {
+              "title": "What makes a good error message",
+              "url": "https://example.org/error-messages",
+              "author": "sample_seven",
+              "points": 163,
+              "num_comments": 58,
+              "created_at_i": 1797573600,
+              "objectID": "50948607"
+            },
+            {
+              "title": "Fonts that read well at small sizes",
+              "url": "https://example.net/small-fonts",
+              "author": "sample_eight",
+              "points": 121,
+              "num_comments": 22,
+              "created_at_i": 1797577200,
+              "objectID": "50942394"
+            }
+          ]
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Long title",
+      "replies": {
+        "https://hn.algolia.com/api/v1/search?tags=story*": {
+          "hits": [
+            {
+              "title": "A very long title about how a small team rebuilt their whole build system in a weekend and what they learned along the way",
+              "url": "https://example.org/build",
+              "points": 12,
+              "num_comments": 3,
+              "created_at_i": 1797577200,
+              "objectID": "50949999"
+            }
+          ]
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "No stories",
+      "replies": {
+        "https://hn.algolia.com/api/v1/search?tags=story*": {
+          "hits": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

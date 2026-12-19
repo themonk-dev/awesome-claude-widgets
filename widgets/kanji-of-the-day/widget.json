@@ -1,0 +1,28 @@
+{
+  "name": "Kanji of the Day",
+  "prompt": "One kanji a day with its meanings and readings, with a Reveal button that shows the on and kun readings and a Next button for another kanji.",
+  "hosts": ["kanjiapi.dev"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 180
+    }
+  ],
+  "about": {
+    "summary": "One jōyō kanji a day with its meanings, and its readings behind a Reveal button.",
+    "tags": ["learning", "language"],
+    "sizes": {
+      "small": "The kanji, its meaning and Reveal, with Next for another.",
+      "medium": "The kanji on a tile, its meaning, the on and kun readings, Reveal and Next.",
+      "large": "Adds strokes, school grade and how common it is in the news.",
+      "extraLarge": "The kanji on a wide tile, plus readings used in names.",
+      "lockScreen": "The kanji, the kanji with its readings, or one line."
+    },
+    "setup": [],
+    "data": "Reads public kanji data from kanjiapi.dev, which serves KANJIDIC from EDRDG under CC BY-SA 4.0, credited on the widget. The list of kanji is kept on your iPhone after the first load. Nothing about you is sent."
+  }
+}

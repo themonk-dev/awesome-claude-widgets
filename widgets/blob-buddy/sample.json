@@ -1,0 +1,12 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Morning", "taps": [] },
+    { "name": "Fed and played", "taps": ["feed", "play"] },
+    { "name": "Full", "taps": ["feed", "feed", "feed"] },
+    { "name": "Asleep", "taps": ["sleep"] },
+    { "name": "Woken up", "taps": ["sleep", "sleep", "feed", "play"] },
+    { "name": "Late at night", "now": "2026-12-18T22:30:00", "taps": [] }
+  ]
+}

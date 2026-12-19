@@ -1,0 +1,91 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://kanjiapi.dev/v1/kanji/joyo": ["海", "森", "蛍"],
+    "https://kanjiapi.dev/v1/kanji/%E6%B5%B7": {
+      "alternate_stroke_counts": [],
+      "freq_mainichi_shinbun": 200,
+      "grade": 2,
+      "heisig_en": "sea",
+      "jlpt": 4,
+      "kanji": "海",
+      "kun_readings": ["うみ"],
+      "meanings": ["sea", "ocean"],
+      "name_readings": ["あ", "ひろし", "わたる"],
+      "notes": [],
+      "on_readings": ["カイ"],
+      "stroke_count": 9,
+      "unicode": "6D77"
+    },
+    "https://kanjiapi.dev/v1/kanji/%E6%A3%AE": {
+      "alternate_stroke_counts": [],
+      "freq_mainichi_shinbun": 609,
+      "grade": 1,
+      "heisig_en": "forest",
+      "jlpt": 2,
+      "kanji": "森",
+      "kun_readings": ["もり"],
+      "meanings": ["forest", "woods"],
+      "name_readings": ["もと"],
+      "notes": [],
+      "on_readings": ["シン"],
+      "stroke_count": 12,
+      "unicode": "68EE"
+    },
+    "https://kanjiapi.dev/v1/kanji/%E8%9B%8D": {
+      "alternate_stroke_counts": [],
+      "freq_mainichi_shinbun": 2031,
+      "grade": 8,
+      "heisig_en": "lightning-bug",
+      "jlpt": 1,
+      "kanji": "蛍",
+      "kun_readings": ["ほたる"],
+      "meanings": ["lightning-bug", "firefly"],
+      "name_readings": [],
+      "notes": [],
+      "on_readings": ["ケイ"],
+      "stroke_count": 11,
+      "unicode": "86CD"
+    }
+  },
+  "states": [
+    {
+      "name": "Readings hidden",
+      "taps": []
+    },
+    {
+      "name": "Readings shown",
+      "taps": ["reveal"]
+    },
+    {
+      "name": "Hidden again",
+      "taps": ["reveal", "reveal"]
+    },
+    {
+      "name": "Next kanji",
+      "taps": ["next"]
+    },
+    {
+      "name": "Next twice, shown",
+      "taps": ["next", "next", "reveal"]
+    },
+    {
+      "name": "Next day",
+      "now": "2026-12-19T08:00:00",
+      "taps": []
+    },
+    {
+      "name": "Empty list",
+      "replies": {
+        "https://kanjiapi.dev/v1/kanji/joyo": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

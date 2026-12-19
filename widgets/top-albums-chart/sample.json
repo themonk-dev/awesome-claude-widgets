@@ -1,0 +1,229 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/albums.json": {
+      "feed": {
+        "title": "Top Albums",
+        "id": "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/albums.json",
+        "author": {
+          "name": "Apple",
+          "url": "https://www.apple.com/"
+        },
+        "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
+        "country": "gb",
+        "icon": "https://www.apple.com/favicon.ico",
+        "updated": "Fri, 18 Dec 2026 13:14:37 +0000",
+        "results": [
+          {
+            "artistName": "Various Artists",
+            "id": "1439640317",
+            "name": "Christmas Hits",
+            "releaseDate": "2019-12-13",
+            "kind": "albums",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/72/ad/2072ad2a-ca61-b326-374e-fd290159a984/886447389782.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "34",
+                "name": "Music",
+                "url": "https://itunes.apple.com/gb/genre/id34"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/christmas-hits/1439640317"
+          },
+          {
+            "artistName": "Michael Bublé",
+            "id": "1831874210",
+            "name": "Christmas (Deluxe 10th Anniversary Edition)",
+            "releaseDate": "2024-12-05",
+            "kind": "albums",
+            "artistId": "799597",
+            "artistUrl": "https://music.apple.com/gb/artist/michael-bubl%C3%A9/799597",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "34",
+                "name": "Music",
+                "url": "https://itunes.apple.com/gb/genre/id34"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/christmas-deluxe-10th-anniversary-edition/1831874210"
+          },
+          {
+            "artistName": "Don Toliver",
+            "id": "6842594048",
+            "name": "NITROUS",
+            "releaseDate": "2026-12-04",
+            "kind": "albums",
+            "artistId": "1237012992",
+            "artistUrl": "https://music.apple.com/gb/artist/don-toliver/1237012992",
+            "contentAdvisoryRating": "Explict",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "18",
+                "name": "Hip-Hop/Rap",
+                "url": "https://itunes.apple.com/gb/genre/id18"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/nitrous/6842594048"
+          },
+          {
+            "artistName": "Olivia Rodrigo",
+            "id": "1889992111",
+            "name": "you seem pretty sad for a girl so in love",
+            "releaseDate": "2026-06-12",
+            "kind": "albums",
+            "artistId": "979458609",
+            "artistUrl": "https://music.apple.com/gb/artist/olivia-rodrigo/979458609",
+            "contentAdvisoryRating": "Explict",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "14",
+                "name": "Pop",
+                "url": "https://itunes.apple.com/gb/genre/id14"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/you-seem-pretty-sad-for-a-girl-so-in-love/1889992111"
+          },
+          {
+            "artistName": "Rain Sounds",
+            "id": "1831729178",
+            "name": "To Fall Asleep To",
+            "releaseDate": "2022-04-02",
+            "kind": "albums",
+            "artistId": "446274578",
+            "artistUrl": "https://music.apple.com/gb/artist/rain-sounds/446274578",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/2c/e5/202ce578-3c96-12e7-7f55-72618aeffd60/850113.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "19",
+                "name": "Worldwide",
+                "url": "https://itunes.apple.com/gb/genre/id19"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/to-fall-asleep-to/1831729178"
+          },
+          {
+            "artistName": "Various Artists",
+            "id": "6839091071",
+            "name": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+            "releaseDate": "2026-11-30",
+            "kind": "albums",
+            "contentAdvisoryRating": "Explict",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "16",
+                "name": "Soundtrack",
+                "url": "https://itunes.apple.com/gb/genre/id16"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071"
+          },
+          {
+            "artistName": "SleepTherapy",
+            "id": "1417709876",
+            "name": "Brown Noise: Loops for Relaxation, Deep Sleep, Meditation, And Babies",
+            "releaseDate": "2018-07-17",
+            "kind": "albums",
+            "artistId": "993038489",
+            "artistUrl": "https://music.apple.com/gb/artist/sleeptherapy/993038489",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/21/1e/77/211e77f4-beed-c073-526c-c182bbed597f/859727751685_cover.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "34",
+                "name": "Music",
+                "url": "https://itunes.apple.com/gb/genre/id34"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/brown-noise-loops-for-relaxation-deep-sleep-meditation/1417709876"
+          },
+          {
+            "artistName": "Baby Lullaby Academy",
+            "id": "1065946325",
+            "name": "Baby Lullaby: Relaxing Piano Lullabies and Natural Sleep Aid for Baby Sleep Music",
+            "releaseDate": "2015-11-24",
+            "kind": "albums",
+            "artistId": "940778269",
+            "artistUrl": "https://music.apple.com/gb/artist/baby-lullaby-academy/940778269",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/cb/17/abcb1725-a2e0-c4bc-8666-136f5782635a/859714545211_cover.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "4",
+                "name": "Children’s Music",
+                "url": "https://itunes.apple.com/gb/genre/id4"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/baby-lullaby-relaxing-piano-lullabies-and-natural/1065946325"
+          },
+          {
+            "artistName": "Fontaines D.C.",
+            "id": "6792085051",
+            "name": "Dopamine Chamber",
+            "releaseDate": "2026-10-16",
+            "kind": "albums",
+            "artistId": "1341828470",
+            "artistUrl": "https://music.apple.com/gb/artist/fontaines-d-c/1341828470",
+            "contentAdvisoryRating": "Explict",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/10/8c/24108c9c-845b-40f3-6175-9effb95e1d5c/191404167373.png/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "20",
+                "name": "Alternative",
+                "url": "https://itunes.apple.com/gb/genre/id20"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/dopamine-chamber/6792085051"
+          },
+          {
+            "artistName": "Olivia Dean",
+            "id": "1817609404",
+            "name": "The Art of Loving",
+            "releaseDate": "2025-09-26",
+            "kind": "albums",
+            "artistId": "1487253329",
+            "artistUrl": "https://music.apple.com/gb/artist/olivia-dean/1487253329",
+            "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/100x100bb.jpg",
+            "genres": [
+              {
+                "genreId": "14",
+                "name": "Pop",
+                "url": "https://itunes.apple.com/gb/genre/id14"
+              }
+            ],
+            "url": "https://music.apple.com/gb/album/the-art-of-loving/1817609404"
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Chart",
+      "taps": []
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Empty chart",
+      "taps": [],
+      "replies": {
+        "https://rss.marketingtools.apple.com/api/v2/gb/music/most-played/10/albums.json": {
+          "feed": {
+            "title": "Top Albums",
+            "results": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

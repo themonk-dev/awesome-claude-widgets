@@ -1,0 +1,54 @@
+{
+  "name": "Best Hour to Run",
+  "prompt": "The best dry hour left today for a run where you are: the coolest one when it is warm, the mildest when it is cold, with its temperature and rain chance, a row of hour capsules and a list of the hours left. Shows tomorrow once today's hours are gone.",
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 60
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 60
+    }
+  ],
+  "about": {
+    "summary": "The best dry hour left today for a run where you are, picked for a comfortable temperature.",
+    "tags": ["fitness", "weather"],
+    "sizes": {
+      "small": "The best hour, its temperature and a row of hour capsules.",
+      "medium": "The best hour with its rain chance, a temperature curve and Refresh.",
+      "large": "Adds the hour capsules and a list of the hours left.",
+      "extraLarge": "Adds wind, temperature and tomorrow's best hour.",
+      "lockScreen": "The best hour as a mark, three lines or one line."
+    },
+    "setup": [
+      {
+        "name": "FROM",
+        "default": "6",
+        "about": "First hour you would run."
+      },
+      {
+        "name": "TO",
+        "default": "21",
+        "about": "Last hour you would run."
+      },
+      {
+        "name": "IDEAL",
+        "default": "10",
+        "about": "Best running temperature in °C. Above it the coolest dry hour wins, below it the mildest."
+      },
+      {
+        "name": "WET",
+        "default": "30",
+        "about": "Rain chance in percent from which an hour counts as wet."
+      }
+    ],
+    "data": "Your place, rounded to 2 decimals, goes to Open-Meteo for an hourly forecast. Nothing else leaves your iPhone."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "MLB Opening Countdown",
+  "prompt": "Days to Opening Day for my baseball team, then today's game with the opponent and start time once the season runs, and the season's key dates. A tap opens the schedule or today's game on mlb.com. The team is a constant at the top.",
+  "hosts": ["statsapi.mlb.com", "www.mlb.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 180 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Days to Opening Day for your baseball team, then today's game and its start time.",
+    "tags": ["sports", "baseball", "countdown"],
+    "sizes": {
+      "small": "Days to Opening Day, or today's game, with the date.",
+      "medium": "Adds a bar of the off-season or season gone.",
+      "large": "Adds the season's key dates: spring games, Opening Day, the All-Star Game and the last game.",
+      "extraLarge": "Adds a dot for each day of the off-season or season.",
+      "lockScreen": "Days left, today's game, or one line."
+    },
+    "setup": [
+      {
+        "name": "TEAM",
+        "default": "Yankees, id 147",
+        "about": "Your team's MLB Stats API id, a short name and the part of its mlb.com address."
+      }
+    ],
+    "data": "Reads public schedule data from the MLB Stats API every 3 hours. That API has no official public terms and may change without notice. Nothing of yours is sent. Links open mlb.com."
+  }
+}

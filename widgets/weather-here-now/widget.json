@@ -1,0 +1,27 @@
+{
+  "name": "Weather Here Now",
+  "prompt": "The weather where you are now, the next 12 hours and the rain chance, with buttons that switch Now, Hours and Tomorrow, and a refresh. Uses Open-Meteo, no key.",
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": 60 },
+    { "kind": "poll", "origin": "inferred", "minutes": 30 }
+  ],
+  "about": {
+    "summary": "How warm it is where you are and whether it will rain, with the next 12 hours.",
+    "tags": ["weather"],
+    "sizes": {
+      "small": "The temperature, the sky and a ring for the highest rain chance in the next 12 hours.",
+      "medium": "Now, Hours and Tomorrow buttons over the temperature and rain ring, or the next hours.",
+      "large": "Adds the day's high and low, the next 12 hours in 2 hour steps, and sunrise and sunset.",
+      "extraLarge": "Adds an hourly list, each hour with a rain bar.",
+      "lockScreen": "The temperature with the sky, the place with the rain chance, or one line."
+    },
+    "setup": [
+      { "name": "RAINY", "default": "30", "about": "Rain chance, in percent, that counts as rain." }
+    ],
+    "data": "Your location, rounded to about 1 km, goes to Open-Meteo to get the forecast. The last forecast stays in the widget."
+  }
+}

@@ -1,0 +1,751 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=30m": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "AAPL",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 268.4,
+              "regularMarketDayHigh": 268.4,
+              "regularMarketDayLow": 265.21,
+              "longName": "Apple Inc.",
+              "shortName": "Apple Inc.",
+              "chartPreviousClose": 265.22,
+              "previousClose": 265.22,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "30m",
+              "range": "1d"
+            },
+            "timestamp": [
+              1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800, 1797528600,
+              1797530400, 1797532200, 1797534000, 1797535800, 1797537600, 1797539400, 1797541200
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "open": [
+                    265.21, 265.49, 265.4, 265.44, 265.67, 265.95, 265.88, 266.5, 266.84, 267.03,
+                    267.13, 267.67, 268.04, 267.88
+                  ],
+                  "close": [
+                    265.49, 265.4, 265.44, 265.67, 265.95, 265.88, 266.5, 266.84, 267.03, 267.13,
+                    267.67, 268.04, 267.88, 268.4
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1mo&interval=1d": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "AAPL",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 268.4,
+              "regularMarketDayHigh": 268.4,
+              "regularMarketDayLow": 265.21,
+              "longName": "Apple Inc.",
+              "shortName": "Apple Inc.",
+              "chartPreviousClose": 254.98,
+              "previousClose": 265.22,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "1d",
+              "range": "1mo"
+            },
+            "timestamp": [
+              1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600, 1795617000,
+              1795703400, 1795789800, 1796049000, 1796135400, 1796221800, 1796308200, 1796394600,
+              1796653800, 1796740200, 1796826600, 1796913000, 1796999400, 1797258600, 1797345000,
+              1797431400, 1797517800
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "close": [
+                    250.6, 251.97, 251.65, 252.68, 253.46, 253.25, 252.69, 255.09, 257.49, 257.05,
+                    257.74, 260.1, 259.85, 260.45, 261.49, 262.91, 262.99, 262.83, 265.51, 266.05,
+                    265.98, 265.22, 268.4
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1d&interval=30m": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "MSFT",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 481.2,
+              "regularMarketDayHigh": 484.57,
+              "regularMarketDayLow": 481.2,
+              "longName": "Microsoft Corporation",
+              "shortName": "Microsoft Corporation",
+              "chartPreviousClose": 485.08,
+              "previousClose": 485.08,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "30m",
+              "range": "1d"
+            },
+            "timestamp": [
+              1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800, 1797528600,
+              1797530400, 1797532200, 1797534000, 1797535800, 1797537600, 1797539400, 1797541200
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "open": [
+                    484.41, 484.57, 484.1, 483.64, 482.81, 483.27, 482.66, 483.03, 482.73, 482.09,
+                    482.06, 481.7, 481.91, 481.78
+                  ],
+                  "close": [
+                    484.57, 484.1, 483.64, 482.81, 483.27, 482.66, 483.03, 482.73, 482.09, 482.06,
+                    481.7, 481.91, 481.78, 481.2
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=1mo&interval=1d": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "MSFT",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 481.2,
+              "regularMarketDayHigh": 484.57,
+              "regularMarketDayLow": 481.2,
+              "longName": "Microsoft Corporation",
+              "shortName": "Microsoft Corporation",
+              "chartPreviousClose": 457.14,
+              "previousClose": 485.08,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "1d",
+              "range": "1mo"
+            },
+            "timestamp": [
+              1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600, 1795617000,
+              1795703400, 1795789800, 1796049000, 1796135400, 1796221800, 1796308200, 1796394600,
+              1796653800, 1796740200, 1796826600, 1796913000, 1796999400, 1797258600, 1797345000,
+              1797431400, 1797517800
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "close": [
+                    476.84, 476.76, 474.6, 472.32, 472.28, 473.82, 475.1, 478.11, 477.31, 477.23,
+                    477.51, 477.46, 479.76, 479.62, 479.44, 478.3, 477.19, 479.26, 477.53, 477.12,
+                    480.02, 485.08, 481.2
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=30m": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "NVDA",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 176.9,
+              "regularMarketDayHigh": 176.9,
+              "regularMarketDayLow": 173.56,
+              "longName": "NVIDIA Corporation",
+              "shortName": "NVIDIA Corporation",
+              "chartPreviousClose": 173.26,
+              "previousClose": 173.26,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "30m",
+              "range": "1d"
+            },
+            "timestamp": [
+              1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800, 1797528600,
+              1797530400, 1797532200, 1797534000, 1797535800, 1797537600, 1797539400, 1797541200
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "open": [
+                    173.56, 173.99, 174.34, 174.63, 174.86, 174.82, 174.95, 175.12, 175.22, 175.45,
+                    175.84, 176.23, 176.33, 176.86
+                  ],
+                  "close": [
+                    173.99, 174.34, 174.63, 174.86, 174.82, 174.95, 175.12, 175.22, 175.45, 175.84,
+                    176.23, 176.33, 176.86, 176.9
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1mo&interval=1d": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "NVDA",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 176.9,
+              "regularMarketDayHigh": 176.9,
+              "regularMarketDayLow": 173.56,
+              "longName": "NVIDIA Corporation",
+              "shortName": "NVIDIA Corporation",
+              "chartPreviousClose": 168.06,
+              "previousClose": 173.26,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "1d",
+              "range": "1mo"
+            },
+            "timestamp": [
+              1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600, 1795617000,
+              1795703400, 1795789800, 1796049000, 1796135400, 1796221800, 1796308200, 1796394600,
+              1796653800, 1796740200, 1796826600, 1796913000, 1796999400, 1797258600, 1797345000,
+              1797431400, 1797517800
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "close": [
+                    160.87, 161.78, 162.37, 162.23, 164.04, 164.66, 166.17, 167.03, 167.62, 167.49,
+                    168.83, 170.35, 170.44, 170.08, 170.1, 171.39, 172.6, 173.66, 175.09, 174.97,
+                    176.31, 173.26, 176.9
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=30m": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "AMZN",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 226.3,
+              "regularMarketDayHigh": 226.89,
+              "regularMarketDayLow": 225.83,
+              "longName": "Amazon.com, Inc.",
+              "shortName": "Amazon.com, Inc.",
+              "chartPreviousClose": 227.21,
+              "previousClose": 227.21,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "30m",
+              "range": "1d"
+            },
+            "timestamp": [
+              1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800, 1797528600,
+              1797530400, 1797532200, 1797534000, 1797535800, 1797537600, 1797539400, 1797541200
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "open": [
+                    226.83, 226.47, 226.48, 226.69, 226.89, 226.59, 226.55, 226.22, 226.08, 226.11,
+                    225.85, 225.86, 225.83, 225.92
+                  ],
+                  "close": [
+                    226.47, 226.48, 226.69, 226.89, 226.59, 226.55, 226.22, 226.08, 226.11, 225.85,
+                    225.86, 225.83, 225.92, 226.3
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1mo&interval=1d": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "AMZN",
+              "exchangeName": "NMS",
+              "instrumentType": "EQUITY",
+              "regularMarketTime": 1797541200,
+              "exchangeTimezoneName": "America/New_York",
+              "regularMarketPrice": 226.3,
+              "regularMarketDayHigh": 226.89,
+              "regularMarketDayLow": 225.83,
+              "longName": "Amazon.com, Inc.",
+              "shortName": "Amazon.com, Inc.",
+              "chartPreviousClose": 214.99,
+              "previousClose": 227.21,
+              "currentTradingPeriod": {
+                "regular": {
+                  "timezone": "EST",
+                  "start": 1797517800,
+                  "end": 1797541200,
+                  "gmtoffset": -18000
+                }
+              },
+              "dataGranularity": "1d",
+              "range": "1mo"
+            },
+            "timestamp": [
+              1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600, 1795617000,
+              1795703400, 1795789800, 1796049000, 1796135400, 1796221800, 1796308200, 1796394600,
+              1796653800, 1796740200, 1796826600, 1796913000, 1796999400, 1797258600, 1797345000,
+              1797431400, 1797517800
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "close": [
+                    221.42, 220.73, 219.64, 220.31, 219.5, 219.62, 218.95, 219.35, 219.58, 218.72,
+                    220, 220.4, 221.58, 221.61, 223.3, 224.27, 224.93, 224.53, 224.5, 223.8, 225.67,
+                    227.21, 226.3
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  },
+  "states": [
+    { "name": "Watchlist", "taps": [] },
+    { "name": "Next ticker, 1 month", "taps": ["next", ["setRange", { "value": "1mo" }]] },
+    {
+      "name": "Back to 1 day",
+      "taps": [
+        ["setRange", { "value": "1mo" }],
+        ["setRange", { "value": "1d" }]
+      ]
+    },
+    {
+      "name": "One ticker fails",
+      "replies": {
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1d&interval=30m": {
+          "chart": {
+            "result": [
+              {
+                "meta": {
+                  "currency": "USD",
+                  "symbol": "AAPL",
+                  "exchangeName": "NMS",
+                  "instrumentType": "EQUITY",
+                  "regularMarketTime": 1797541200,
+                  "exchangeTimezoneName": "America/New_York",
+                  "regularMarketPrice": 268.4,
+                  "regularMarketDayHigh": 268.4,
+                  "regularMarketDayLow": 265.21,
+                  "longName": "Apple Inc.",
+                  "shortName": "Apple Inc.",
+                  "chartPreviousClose": 265.22,
+                  "previousClose": 265.22,
+                  "currentTradingPeriod": {
+                    "regular": {
+                      "timezone": "EST",
+                      "start": 1797517800,
+                      "end": 1797541200,
+                      "gmtoffset": -18000
+                    }
+                  },
+                  "dataGranularity": "30m",
+                  "range": "1d"
+                },
+                "timestamp": [
+                  1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800,
+                  1797528600, 1797530400, 1797532200, 1797534000, 1797535800, 1797537600,
+                  1797539400, 1797541200
+                ],
+                "indicators": {
+                  "quote": [
+                    {
+                      "open": [
+                        265.21, 265.49, 265.4, 265.44, 265.67, 265.95, 265.88, 266.5, 266.84,
+                        267.03, 267.13, 267.67, 268.04, 267.88
+                      ],
+                      "close": [
+                        265.49, 265.4, 265.44, 265.67, 265.95, 265.88, 266.5, 266.84, 267.03,
+                        267.13, 267.67, 268.04, 267.88, 268.4
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "error": null
+          }
+        },
+        "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=1mo&interval=1d": {
+          "chart": {
+            "result": [
+              {
+                "meta": {
+                  "currency": "USD",
+                  "symbol": "AAPL",
+                  "exchangeName": "NMS",
+                  "instrumentType": "EQUITY",
+                  "regularMarketTime": 1797541200,
+                  "exchangeTimezoneName": "America/New_York",
+                  "regularMarketPrice": 268.4,
+                  "regularMarketDayHigh": 268.4,
+                  "regularMarketDayLow": 265.21,
+                  "longName": "Apple Inc.",
+                  "shortName": "Apple Inc.",
+                  "chartPreviousClose": 254.98,
+                  "previousClose": 265.22,
+                  "currentTradingPeriod": {
+                    "regular": {
+                      "timezone": "EST",
+                      "start": 1797517800,
+                      "end": 1797541200,
+                      "gmtoffset": -18000
+                    }
+                  },
+                  "dataGranularity": "1d",
+                  "range": "1mo"
+                },
+                "timestamp": [
+                  1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600,
+                  1795617000, 1795703400, 1795789800, 1796049000, 1796135400, 1796221800,
+                  1796308200, 1796394600, 1796653800, 1796740200, 1796826600, 1796913000,
+                  1796999400, 1797258600, 1797345000, 1797431400, 1797517800
+                ],
+                "indicators": {
+                  "quote": [
+                    {
+                      "close": [
+                        250.6, 251.97, 251.65, 252.68, 253.46, 253.25, 252.69, 255.09, 257.49,
+                        257.05, 257.74, 260.1, 259.85, 260.45, 261.49, 262.91, 262.99, 262.83,
+                        265.51, 266.05, 265.98, 265.22, 268.4
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "error": null
+          }
+        },
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1d&interval=30m": {
+          "chart": {
+            "result": [
+              {
+                "meta": {
+                  "currency": "USD",
+                  "symbol": "NVDA",
+                  "exchangeName": "NMS",
+                  "instrumentType": "EQUITY",
+                  "regularMarketTime": 1797541200,
+                  "exchangeTimezoneName": "America/New_York",
+                  "regularMarketPrice": 176.9,
+                  "regularMarketDayHigh": 176.9,
+                  "regularMarketDayLow": 173.56,
+                  "longName": "NVIDIA Corporation",
+                  "shortName": "NVIDIA Corporation",
+                  "chartPreviousClose": 173.26,
+                  "previousClose": 173.26,
+                  "currentTradingPeriod": {
+                    "regular": {
+                      "timezone": "EST",
+                      "start": 1797517800,
+                      "end": 1797541200,
+                      "gmtoffset": -18000
+                    }
+                  },
+                  "dataGranularity": "30m",
+                  "range": "1d"
+                },
+                "timestamp": [
+                  1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800,
+                  1797528600, 1797530400, 1797532200, 1797534000, 1797535800, 1797537600,
+                  1797539400, 1797541200
+                ],
+                "indicators": {
+                  "quote": [
+                    {
+                      "open": [
+                        173.56, 173.99, 174.34, 174.63, 174.86, 174.82, 174.95, 175.12, 175.22,
+                        175.45, 175.84, 176.23, 176.33, 176.86
+                      ],
+                      "close": [
+                        173.99, 174.34, 174.63, 174.86, 174.82, 174.95, 175.12, 175.22, 175.45,
+                        175.84, 176.23, 176.33, 176.86, 176.9
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "error": null
+          }
+        },
+        "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=1mo&interval=1d": {
+          "chart": {
+            "result": [
+              {
+                "meta": {
+                  "currency": "USD",
+                  "symbol": "NVDA",
+                  "exchangeName": "NMS",
+                  "instrumentType": "EQUITY",
+                  "regularMarketTime": 1797541200,
+                  "exchangeTimezoneName": "America/New_York",
+                  "regularMarketPrice": 176.9,
+                  "regularMarketDayHigh": 176.9,
+                  "regularMarketDayLow": 173.56,
+                  "longName": "NVIDIA Corporation",
+                  "shortName": "NVIDIA Corporation",
+                  "chartPreviousClose": 168.06,
+                  "previousClose": 173.26,
+                  "currentTradingPeriod": {
+                    "regular": {
+                      "timezone": "EST",
+                      "start": 1797517800,
+                      "end": 1797541200,
+                      "gmtoffset": -18000
+                    }
+                  },
+                  "dataGranularity": "1d",
+                  "range": "1mo"
+                },
+                "timestamp": [
+                  1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600,
+                  1795617000, 1795703400, 1795789800, 1796049000, 1796135400, 1796221800,
+                  1796308200, 1796394600, 1796653800, 1796740200, 1796826600, 1796913000,
+                  1796999400, 1797258600, 1797345000, 1797431400, 1797517800
+                ],
+                "indicators": {
+                  "quote": [
+                    {
+                      "close": [
+                        160.87, 161.78, 162.37, 162.23, 164.04, 164.66, 166.17, 167.03, 167.62,
+                        167.49, 168.83, 170.35, 170.44, 170.08, 170.1, 171.39, 172.6, 173.66,
+                        175.09, 174.97, 176.31, 173.26, 176.9
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "error": null
+          }
+        },
+        "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1d&interval=30m": {
+          "chart": {
+            "result": [
+              {
+                "meta": {
+                  "currency": "USD",
+                  "symbol": "AMZN",
+                  "exchangeName": "NMS",
+                  "instrumentType": "EQUITY",
+                  "regularMarketTime": 1797541200,
+                  "exchangeTimezoneName": "America/New_York",
+                  "regularMarketPrice": 226.3,
+                  "regularMarketDayHigh": 226.89,
+                  "regularMarketDayLow": 225.83,
+                  "longName": "Amazon.com, Inc.",
+                  "shortName": "Amazon.com, Inc.",
+                  "chartPreviousClose": 227.21,
+                  "previousClose": 227.21,
+                  "currentTradingPeriod": {
+                    "regular": {
+                      "timezone": "EST",
+                      "start": 1797517800,
+                      "end": 1797541200,
+                      "gmtoffset": -18000
+                    }
+                  },
+                  "dataGranularity": "30m",
+                  "range": "1d"
+                },
+                "timestamp": [
+                  1797517800, 1797519600, 1797521400, 1797523200, 1797525000, 1797526800,
+                  1797528600, 1797530400, 1797532200, 1797534000, 1797535800, 1797537600,
+                  1797539400, 1797541200
+                ],
+                "indicators": {
+                  "quote": [
+                    {
+                      "open": [
+                        226.83, 226.47, 226.48, 226.69, 226.89, 226.59, 226.55, 226.22, 226.08,
+                        226.11, 225.85, 225.86, 225.83, 225.92
+                      ],
+                      "close": [
+                        226.47, 226.48, 226.69, 226.89, 226.59, 226.55, 226.22, 226.08, 226.11,
+                        225.85, 225.86, 225.83, 225.92, 226.3
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "error": null
+          }
+        },
+        "https://query1.finance.yahoo.com/v8/finance/chart/AMZN?range=1mo&interval=1d": {
+          "chart": {
+            "result": [
+              {
+                "meta": {
+                  "currency": "USD",
+                  "symbol": "AMZN",
+                  "exchangeName": "NMS",
+                  "instrumentType": "EQUITY",
+                  "regularMarketTime": 1797541200,
+                  "exchangeTimezoneName": "America/New_York",
+                  "regularMarketPrice": 226.3,
+                  "regularMarketDayHigh": 226.89,
+                  "regularMarketDayLow": 225.83,
+                  "longName": "Amazon.com, Inc.",
+                  "shortName": "Amazon.com, Inc.",
+                  "chartPreviousClose": 214.99,
+                  "previousClose": 227.21,
+                  "currentTradingPeriod": {
+                    "regular": {
+                      "timezone": "EST",
+                      "start": 1797517800,
+                      "end": 1797541200,
+                      "gmtoffset": -18000
+                    }
+                  },
+                  "dataGranularity": "1d",
+                  "range": "1mo"
+                },
+                "timestamp": [
+                  1794925800, 1795012200, 1795098600, 1795185000, 1795444200, 1795530600,
+                  1795617000, 1795703400, 1795789800, 1796049000, 1796135400, 1796221800,
+                  1796308200, 1796394600, 1796653800, 1796740200, 1796826600, 1796913000,
+                  1796999400, 1797258600, 1797345000, 1797431400, 1797517800
+                ],
+                "indicators": {
+                  "quote": [
+                    {
+                      "close": [
+                        221.42, 220.73, 219.64, 220.31, 219.5, 219.62, 218.95, 219.35, 219.58,
+                        218.72, 220, 220.4, 221.58, 221.61, 223.3, 224.27, 224.93, 224.53, 224.5,
+                        223.8, 225.67, 227.21, 226.3
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "error": null
+          }
+        },
+        "https://query1.finance.yahoo.com/v8/finance/chart/MSFT*": {
+          "chart": { "result": null, "error": { "code": "Not Found" } }
+        }
+      },
+      "taps": ["next"]
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

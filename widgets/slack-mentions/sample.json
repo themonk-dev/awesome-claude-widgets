@@ -1,0 +1,107 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "slack_search_public_and_private": {
+      "data": {
+        "ok": true,
+        "query": "to:me",
+        "messages": {
+          "total": 7,
+          "matches": [
+            {
+              "iid": "a1",
+              "ts": "1797583500.000100",
+              "type": "message",
+              "user": "U0EX00001",
+              "username": "maya.lin",
+              "text": "<@U0EX00099> can you look at the new onboarding copy before the 3pm review? Two lines changed in step 2",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797583500000100",
+              "channel": {
+                "id": "C0EX00001",
+                "name": "design",
+                "is_im": false,
+                "is_mpim": false,
+                "is_private": false
+              }
+            },
+            {
+              "iid": "a2",
+              "ts": "1797581100.000200",
+              "type": "message",
+              "user": "U0EX00002",
+              "username": "jon.park",
+              "text": "Morning! Do you have the link to the slides from Tuesday? I can't find them in the drive",
+              "permalink": "https://example.slack.com/archives/D0EX00002/p1797581100000200",
+              "channel": { "id": "D0EX00002", "name": "U0EX00002", "is_im": true, "is_mpim": false }
+            },
+            {
+              "iid": "a3",
+              "ts": "1797577800.000300",
+              "type": "message",
+              "user": "U0EX00003",
+              "username": "priya.s",
+              "text": "<@U0EX00099> release notes are in the doc, please add the line about the export fix when you get a minute",
+              "permalink": "https://example.slack.com/archives/C0EX00003/p1797577800000300",
+              "channel": { "id": "C0EX00003", "name": "release", "is_im": false, "is_mpim": false }
+            },
+            {
+              "iid": "a4",
+              "ts": "1797572400.000400",
+              "type": "message",
+              "user": "U0EX00004",
+              "username": "sam.taylor",
+              "text": "Thanks for the quick fix yesterday, the customer confirmed it works now <https://status.example.com|status page>",
+              "permalink": "https://example.slack.com/archives/C0EX00004/p1797572400000400",
+              "channel": { "id": "C0EX00004", "name": "support", "is_im": false, "is_mpim": false }
+            },
+            {
+              "iid": "a5",
+              "ts": "1797548400.000500",
+              "type": "message",
+              "user": "U0EX00005",
+              "username": "lee.chen",
+              "text": "Lunch Thursday? There is a new ramen place near the office",
+              "permalink": "https://example.slack.com/archives/D0EX00005/p1797548400000500",
+              "channel": { "id": "D0EX00005", "name": "U0EX00005", "is_im": true, "is_mpim": false }
+            },
+            {
+              "iid": "a6",
+              "ts": "1797526800.000600",
+              "type": "message",
+              "user": "U0EX00006",
+              "username": "ana.ruiz",
+              "text": "<!here> standup moves to 9:45 tomorrow, <@U0EX00099> you're first",
+              "permalink": "https://example.slack.com/archives/C0EX00006/p1797526800000600",
+              "channel": { "id": "C0EX00006", "name": "team-web", "is_im": false, "is_mpim": false }
+            },
+            {
+              "iid": "a7",
+              "ts": "1797494400.000700",
+              "type": "message",
+              "user": "U0EX00007",
+              "username": "omar.farah",
+              "text": "Shared the final icon set in <#C0EX00001|design>",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797494400000700",
+              "channel": { "id": "C0EX00001", "name": "design", "is_im": false, "is_mpim": false }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "states": [
+    { "name": "Latest", "taps": [] },
+    { "name": "After refresh", "taps": ["refresh"] },
+    {
+      "name": "All quiet",
+      "connector": {
+        "slack_search_public_and_private": {
+          "data": { "ok": true, "messages": { "total": 0, "matches": [] } }
+        }
+      },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

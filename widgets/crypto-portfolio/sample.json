@@ -1,0 +1,191 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd,eur&include_24hr_change=true": {
+      "bitcoin": {
+        "usd": 104250,
+        "usd_24h_change": 1.8266,
+        "eur": 99180,
+        "eur_24h_change": 1.6194
+      },
+      "ethereum": {
+        "usd": 3890.12,
+        "usd_24h_change": -0.9184,
+        "eur": 3701.4,
+        "eur_24h_change": -1.0995
+      },
+      "solana": {
+        "usd": 218.41,
+        "usd_24h_change": 3.2135,
+        "eur": 207.83,
+        "eur_24h_change": 3.0168
+      }
+    },
+    "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=7&interval=daily": {
+      "prices": [
+        [1796947200000, 99800.4],
+        [1797033600000, 101200.9],
+        [1797120000000, 100400.2],
+        [1797206400000, 102900.7],
+        [1797292800000, 103600.1],
+        [1797379200000, 102350.5],
+        [1797465600000, 102380.3],
+        [1797586800000, 104250]
+      ],
+      "market_caps": [],
+      "total_volumes": []
+    },
+    "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=eur&days=7&interval=daily": {
+      "prices": [
+        [1796947200000, 94910.2],
+        [1797033600000, 96240.6],
+        [1797120000000, 95480.1],
+        [1797206400000, 97860.4],
+        [1797292800000, 98520.8],
+        [1797379200000, 97330.9],
+        [1797465600000, 97360.2],
+        [1797586800000, 99180]
+      ],
+      "market_caps": [],
+      "total_volumes": []
+    },
+    "https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=usd&days=7&interval=daily": {
+      "prices": [
+        [1796947200000, 3720.5],
+        [1797033600000, 3805.2],
+        [1797120000000, 3760.8],
+        [1797206400000, 3912.4],
+        [1797292800000, 3958.1],
+        [1797379200000, 3926.3],
+        [1797465600000, 3926.2],
+        [1797586800000, 3890.12]
+      ],
+      "market_caps": [],
+      "total_volumes": []
+    },
+    "https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=eur&days=7&interval=daily": {
+      "prices": [
+        [1796947200000, 3538.2],
+        [1797033600000, 3619.4],
+        [1797120000000, 3576.9],
+        [1797206400000, 3720.6],
+        [1797292800000, 3764.3],
+        [1797379200000, 3734.1],
+        [1797465600000, 3734.0],
+        [1797586800000, 3701.4]
+      ],
+      "market_caps": [],
+      "total_volumes": []
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=7&interval=daily": {
+      "prices": [
+        [1796947200000, 201.52],
+        [1797033600000, 206.21],
+        [1797120000000, 204.93],
+        [1797206400000, 211.34],
+        [1797292800000, 214.82],
+        [1797379200000, 211.61],
+        [1797465600000, 211.6],
+        [1797586800000, 218.41]
+      ],
+      "market_caps": [],
+      "total_volumes": []
+    },
+    "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=eur&days=7&interval=daily": {
+      "prices": [
+        [1796947200000, 191.63],
+        [1797033600000, 196.12],
+        [1797120000000, 194.91],
+        [1797206400000, 201.03],
+        [1797292800000, 204.31],
+        [1797379200000, 201.24],
+        [1797465600000, 201.2],
+        [1797586800000, 207.83]
+      ],
+      "market_caps": [],
+      "total_volumes": []
+    }
+  },
+  "states": [
+    {
+      "name": "Total in USD",
+      "taps": []
+    },
+    {
+      "name": "By coin",
+      "taps": [
+        [
+          "setView",
+          {
+            "value": "coins"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "7 days in EUR",
+      "taps": [
+        [
+          "setView",
+          {
+            "value": "week"
+          }
+        ],
+        "nextCurrency"
+      ]
+    },
+    {
+      "name": "Back to USD",
+      "taps": ["nextCurrency", "nextCurrency", "refresh"]
+    },
+    {
+      "name": "No 7 day data",
+      "replies": {
+        "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd,eur&include_24hr_change=true": {
+          "bitcoin": {
+            "usd": 104250,
+            "usd_24h_change": 1.8266,
+            "eur": 99180,
+            "eur_24h_change": 1.6194
+          },
+          "ethereum": {
+            "usd": 3890.12,
+            "usd_24h_change": -0.9184,
+            "eur": 3701.4,
+            "eur_24h_change": -1.0995
+          },
+          "solana": {
+            "usd": 218.41,
+            "usd_24h_change": 3.2135,
+            "eur": 207.83,
+            "eur_24h_change": 3.0168
+          }
+        },
+        "https://api.coingecko.com/api/v3/coins/*": {
+          "prices": []
+        }
+      },
+      "taps": [
+        [
+          "setView",
+          {
+            "value": "week"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Empty reply",
+      "replies": {
+        "https://api.coingecko.com/api/v3/*": {}
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

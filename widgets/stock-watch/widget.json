@@ -1,0 +1,28 @@
+{
+  "name": "Stock Watch",
+  "prompt": "A short watchlist of 3 to 5 tickers with price and day change. Buttons switch the ticker and the line between 1 day and 1 month, and a tap opens the quote page. Data from Yahoo Finance's chart endpoint, which is unofficial and has no key, so test it first. The tickers are a constant at the top.",
+  "hosts": ["query1.finance.yahoo.com", "finance.yahoo.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "A few stocks with price and day change in green or red, and a line over 1 day or 1 month.",
+    "tags": ["money", "stocks"],
+    "sizes": {
+      "small": "One ticker's price, change and line.",
+      "medium": "The price with 1D and 1M tabs, the line, Next and Refresh.",
+      "large": "Adds the watchlist with each ticker's price and day change.",
+      "extraLarge": "A bigger price and line, whether the market is open, and the watchlist.",
+      "lockScreen": "The day change, the price and change, or one line."
+    },
+    "setup": [
+      {
+        "name": "TICKERS",
+        "default": "AAPL, MSFT, NVDA, AMZN",
+        "about": "3 to 5 Yahoo Finance symbols, such as TSLA or VOD.L."
+      }
+    ],
+    "data": "Reads public prices from Yahoo Finance's unofficial chart endpoint every 30 minutes. It can stop working without notice. Nothing about you is sent."
+  }
+}

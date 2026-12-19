@@ -1,0 +1,30 @@
+{
+  "name": "Waiting On Replies",
+  "prompt": "Mail I sent from Gmail over 3 days ago that nobody has answered, with who it went to and how many days I've waited, oldest first. A tap opens the thread so I can nudge; Snooze hides it for 3 days.",
+  "hosts": ["mail.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Gmail", "tools": ["search_threads"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "Mail you sent that nobody has answered, with who and how long you've waited, oldest first.",
+    "tags": ["mail", "work"],
+    "sizes": {
+      "small": "How many wait, the oldest with its days and Snooze.",
+      "medium": "The two oldest, each with days waited and Snooze.",
+      "large": "More mails with the person's initial, days waited and a check to snooze.",
+      "extraLarge": "Adds how many have waited under a week, one to two weeks and longer.",
+      "lockScreen": "The count, the oldest, or one line."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "in:sent older_than:3d newer_than:30d",
+        "about": "The Gmail search for mail you sent."
+      },
+      { "name": "WAIT_DAYS", "default": "3", "about": "Days with no answer before a mail shows." },
+      { "name": "SNOOZE_DAYS", "default": "3", "about": "How long Snooze hides a mail." }
+    ],
+    "data": "Searches your sent mail through the Gmail connector every 15 minutes and reads the 20 newest matching threads. Snooze stays on your iPhone and changes nothing in Gmail. Links open only Gmail."
+  }
+}

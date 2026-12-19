@@ -1,0 +1,550 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://crates.io/api/v1/crates/serde?include=default_version,downloads": {
+      "crate": {
+        "id": "serde",
+        "name": "serde",
+        "updated_at": "2026-12-08T22:29:31.624491Z",
+        "versions": null,
+        "keywords": null,
+        "categories": null,
+        "badges": [],
+        "created_at": "2014-12-05T20:20:39.487502Z",
+        "downloads": 1961135149,
+        "recent_downloads": 547439250,
+        "default_version": "1.0.230",
+        "num_versions": 317,
+        "yanked": false,
+        "max_version": "1.0.230",
+        "newest_version": "1.0.230",
+        "max_stable_version": "1.0.230",
+        "description": "A generic serialization/deserialization framework",
+        "homepage": "https://serde.rs",
+        "documentation": "https://docs.rs/serde",
+        "repository": "https://github.com/serde-rs/serde",
+        "links": {
+          "version_downloads": "/api/v1/crates/serde/downloads",
+          "versions": "/api/v1/crates/serde/versions",
+          "owners": "/api/v1/crates/serde/owners",
+          "owner_team": "/api/v1/crates/serde/owner_team",
+          "owner_user": "/api/v1/crates/serde/owner_user",
+          "reverse_dependencies": "/api/v1/crates/serde/reverse_dependencies"
+        },
+        "exact_match": false,
+        "trustpub_only": false
+      },
+      "versions": [
+        {
+          "id": 4118835,
+          "crate": "serde",
+          "num": "1.0.230",
+          "dl_path": "/api/v1/crates/serde/1.0.230/download",
+          "readme_path": "/api/v1/crates/serde/1.0.230/readme",
+          "updated_at": "2026-12-08T22:29:31.624491Z",
+          "created_at": "2026-12-08T22:29:31.624491Z",
+          "downloads": 23163341,
+          "yanked": false,
+          "yank_message": null
+        }
+      ],
+      "keywords": null,
+      "categories": null
+    },
+    "https://crates.io/api/v1/crates/serde/downloads": {
+      "version_downloads": [
+        {
+          "version": 4118835,
+          "downloads": 2924099,
+          "date": "2026-09-20"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4364618,
+          "date": "2026-09-21"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4758533,
+          "date": "2026-09-22"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4944882,
+          "date": "2026-09-23"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5040368,
+          "date": "2026-09-24"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4791064,
+          "date": "2026-09-25"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3246164,
+          "date": "2026-09-26"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3237059,
+          "date": "2026-09-27"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5190794,
+          "date": "2026-09-28"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5312721,
+          "date": "2026-09-29"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5264159,
+          "date": "2026-09-30"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5347223,
+          "date": "2026-10-01"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5101343,
+          "date": "2026-10-02"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3506183,
+          "date": "2026-10-03"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3333200,
+          "date": "2026-10-04"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4903317,
+          "date": "2026-10-05"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5220487,
+          "date": "2026-10-06"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5312349,
+          "date": "2026-10-07"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5500343,
+          "date": "2026-10-08"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5172917,
+          "date": "2026-10-09"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3860726,
+          "date": "2026-10-10"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3650839,
+          "date": "2026-10-11"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5121642,
+          "date": "2026-10-12"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5746786,
+          "date": "2026-10-13"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6053202,
+          "date": "2026-10-14"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5831447,
+          "date": "2026-10-15"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5437895,
+          "date": "2026-10-16"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3728038,
+          "date": "2026-10-17"
+        },
+        {
+          "version": 4118835,
+          "downloads": 3651175,
+          "date": "2026-10-18"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5693187,
+          "date": "2026-10-19"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6032698,
+          "date": "2026-10-20"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6353216,
+          "date": "2026-10-21"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6378978,
+          "date": "2026-10-22"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5979752,
+          "date": "2026-10-23"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4129178,
+          "date": "2026-10-24"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4158441,
+          "date": "2026-10-25"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6103739,
+          "date": "2026-10-26"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6263660,
+          "date": "2026-10-27"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6508096,
+          "date": "2026-10-28"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6546648,
+          "date": "2026-10-29"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6129220,
+          "date": "2026-10-30"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4372795,
+          "date": "2026-10-31"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4487180,
+          "date": "2026-11-01"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6309434,
+          "date": "2026-11-02"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6706480,
+          "date": "2026-11-03"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6569571,
+          "date": "2026-11-04"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6763567,
+          "date": "2026-11-05"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6513269,
+          "date": "2026-11-06"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4526496,
+          "date": "2026-11-07"
+        },
+        {
+          "version": 4118835,
+          "downloads": 4251934,
+          "date": "2026-11-08"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6357673,
+          "date": "2026-11-09"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6991045,
+          "date": "2026-11-10"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6535469,
+          "date": "2026-11-11"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7309315,
+          "date": "2026-11-12"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7264297,
+          "date": "2026-11-13"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5329768,
+          "date": "2026-11-14"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5141916,
+          "date": "2026-11-15"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7317427,
+          "date": "2026-11-16"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7703987,
+          "date": "2026-11-17"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7631212,
+          "date": "2026-11-18"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7321923,
+          "date": "2026-11-19"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7109463,
+          "date": "2026-11-20"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5191682,
+          "date": "2026-11-21"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5123263,
+          "date": "2026-11-22"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7247041,
+          "date": "2026-11-23"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7495077,
+          "date": "2026-11-24"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7527479,
+          "date": "2026-11-25"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6498360,
+          "date": "2026-11-26"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5931475,
+          "date": "2026-11-27"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5654349,
+          "date": "2026-11-28"
+        },
+        {
+          "version": 4118835,
+          "downloads": 5016492,
+          "date": "2026-11-29"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7082820,
+          "date": "2026-11-30"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7999819,
+          "date": "2026-12-01"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8374236,
+          "date": "2026-12-02"
+        },
+        {
+          "version": 4118835,
+          "downloads": 9396053,
+          "date": "2026-12-03"
+        },
+        {
+          "version": 4118835,
+          "downloads": 9341495,
+          "date": "2026-12-04"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7404144,
+          "date": "2026-12-05"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7510587,
+          "date": "2026-12-06"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8746844,
+          "date": "2026-12-07"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8560654,
+          "date": "2026-12-08"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8472531,
+          "date": "2026-12-09"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8414878,
+          "date": "2026-12-10"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8044292,
+          "date": "2026-12-11"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6402232,
+          "date": "2026-12-12"
+        },
+        {
+          "version": 4118835,
+          "downloads": 6015558,
+          "date": "2026-12-13"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8244851,
+          "date": "2026-12-14"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8929477,
+          "date": "2026-12-15"
+        },
+        {
+          "version": 4118835,
+          "downloads": 9242076,
+          "date": "2026-12-16"
+        },
+        {
+          "version": 4118835,
+          "downloads": 8907193,
+          "date": "2026-12-17"
+        },
+        {
+          "version": 4118835,
+          "downloads": 7101624,
+          "date": "2026-12-18"
+        }
+      ],
+      "meta": {
+        "extra_downloads": []
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Downloads",
+      "taps": []
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "New crate",
+      "taps": [],
+      "replies": {
+        "https://crates.io/api/v1/crates/serde?include=default_version,downloads": {
+          "crate": {
+            "downloads": 12,
+            "recent_downloads": 12,
+            "default_version": "0.1.0",
+            "num_versions": 1,
+            "max_stable_version": "0.1.0"
+          },
+          "versions": []
+        },
+        "https://crates.io/api/v1/crates/serde/downloads": {
+          "version_downloads": [],
+          "meta": {
+            "extra_downloads": []
+          }
+        }
+      }
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

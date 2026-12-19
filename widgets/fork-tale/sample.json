@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"title\": \"The Glass Bridge\", \"text\": \"A bridge of glass hums under your feet. Halfway across, a door hangs in the air.\", \"a\": \"Open door\", \"b\": \"Keep walking\"}",
+    "{\"text\": \"Behind the door is a library where the books whisper. One glows on a high shelf.\", \"a\": \"Climb up\", \"b\": \"Ask a book\"}",
+    "{\"text\": \"A small book flutters down and offers to show you the way to the sea.\", \"a\": \"Say yes\", \"b\": \"Stay a while\"}",
+    "{\"text\": \"The book becomes a paper boat, and you sail home on a calm silver tide.\"}"
+  ],
+  "states": [
+    { "name": "Story start", "taps": [] },
+    { "name": "After a pick", "taps": [["choose", { "index": 0 }]] },
+    {
+      "name": "The end",
+      "taps": [
+        ["choose", { "index": 0 }],
+        ["choose", { "index": 1 }],
+        ["choose", { "index": 0 }]
+      ]
+    },
+    {
+      "name": "Started over",
+      "taps": [["choose", { "index": 0 }], "restart"]
+    },
+    { "name": "Offline", "offline": true, "taps": [["choose", { "index": 1 }]] }
+  ]
+}

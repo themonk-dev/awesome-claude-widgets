@@ -1,0 +1,11 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Days to the solstice", "taps": [] },
+    { "name": "Next equinox", "taps": [["toggle", { "value": "equinox" }]] },
+    { "name": "Flip and back", "taps": ["toggle", "toggle"] },
+    { "name": "Solstice day", "now": "2026-12-21T12:00:00", "taps": [] },
+    { "name": "Midsummer", "now": "2027-06-10T08:00:00", "taps": [] }
+  ]
+}

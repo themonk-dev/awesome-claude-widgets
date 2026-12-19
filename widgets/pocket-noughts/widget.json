@@ -1,0 +1,27 @@
+{
+  "name": "Pocket Noughts",
+  "prompt": "Noughts and crosses against a simple bot, played one tap at a time. Tap a cell to play X and the bot answers with O. New game at the end, and a tally of wins, losses and draws.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Noughts and crosses against a simple bot, one tap at a time, with a running tally.",
+    "tags": ["game"],
+    "sizes": {
+      "small": "The board. When a game ends, the result, the score and New game.",
+      "medium": "The board beside the status, the score and New game.",
+      "large": "The board with your wins, the bot's wins and draws beside it.",
+      "extraLarge": "Adds your last games as marks."
+    },
+    "setup": [
+      {
+        "name": "SLIP",
+        "default": "0.2",
+        "about": "How often the bot plays a random cell instead of its best one. 0 is hard to beat, 1 is random."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The board and the tally stay in the widget's own state."
+  }
+}

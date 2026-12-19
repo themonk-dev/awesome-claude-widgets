@@ -1,0 +1,39 @@
+{
+  "name": "Weekend Sports Preview",
+  "prompt": "Every Friday, the weekend's games for my teams with kick-off times, written by a scheduled task from a web search. A tap on a game opens its preview page. The teams are named in the task.",
+  "hosts": ["www.bbc.co.uk", "www.espn.com", "www.skysports.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "every Friday",
+      "cron": "42 7 * * 5",
+      "when": "every Friday at about 8",
+      "reads": [],
+      "most": { "games": 8 }
+    },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "When your teams play this weekend, with kick-off times, the next game first.",
+    "tags": ["sports", "football", "weekend"],
+    "sizes": {
+      "small": "One game a page: the day and kick-off, the team and the opponent.",
+      "medium": "How many games this weekend, two a page.",
+      "large": "The next game first, then the weekend's games.",
+      "extraLarge": "Adds the next kick-off big and games by team.",
+      "lockScreen": "The next day and kick-off, the team and opponent, or one line."
+    },
+    "setup": [
+      {
+        "name": "LINK_HOSTS",
+        "default": "BBC Sport, ESPN and Sky Sports",
+        "about": "Sites a game's link may open. Add a site to the widget's hosts and the task too."
+      }
+    ],
+    "data": "A scheduled task you set up searches the web each Friday and writes only the games: teams, kick-off, competition and a link. Nothing of yours is read. Links open only the sites listed."
+  }
+}

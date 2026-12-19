@@ -1,0 +1,29 @@
+{
+  "name": "Linear My Issues",
+  "prompt": "My Linear issues that are in progress, most urgent first, each with its key and priority. Done on each one moves the issue to Done in Linear, and a tap on an issue opens it in Linear.",
+  "hosts": ["linear.app"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Linear", "tools": ["list_issues", "save_issue"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Your Linear issues in progress, most urgent first, with Done on each one.",
+    "tags": ["work", "linear", "to-do"],
+    "sizes": {
+      "small": "How many are in progress, and the first issue with Done.",
+      "medium": "Two issues with their key and priority, and Done.",
+      "large": "More issues led by a priority badge, with a check to mark each done.",
+      "extraLarge": "Adds counts of urgent, high and other issues.",
+      "lockScreen": "The count, the first issue, or one line."
+    },
+    "setup": [
+      {
+        "name": "STATE",
+        "default": "In Progress",
+        "about": "The status your team uses for work in progress."
+      },
+      { "name": "KEEP", "default": "20", "about": "Most issues kept from each load." }
+    ],
+    "data": "Reads your issues through the Linear connector every 30 minutes. Done moves the issue to Done in Linear. Nothing else leaves your iPhone."
+  }
+}

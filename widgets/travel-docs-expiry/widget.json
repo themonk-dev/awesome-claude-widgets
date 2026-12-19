@@ -1,0 +1,33 @@
+{
+  "name": "Travel Docs Expiry",
+  "prompt": "Months left on my passport, visa and licence, from expiry dates set as a constant, dates only and no document numbers. Under six months a document shows a warning. A tap on a document opens its renewal page.",
+  "hosts": ["www.gov.uk", "travel.state.gov"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Which travel document runs out first, and how many months it has left.",
+    "tags": ["travel", "documents", "reminders"],
+    "sizes": {
+      "small": "The soonest document, its time left and a button to its renewal page.",
+      "medium": "The soonest one big, the others with months left, and a timeline.",
+      "large": "The soonest one big and all documents in a list.",
+      "extraLarge": "Adds the timeline and a Renew button for the soonest document.",
+      "lockScreen": "The soonest document's time left, one line per document, or one line."
+    },
+    "setup": [
+      {
+        "name": "DOCUMENTS",
+        "default": "A passport, a visa and a licence with made-up dates",
+        "about": "Each document's name, icon, expiry date and renewal page. Dates only, never a document number."
+      },
+      {
+        "name": "WARN_MONTHS",
+        "default": "6",
+        "about": "Months left that count as soon."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The expiry dates live in the widget's code. A tap opens the renewal page you set."
+  }
+}

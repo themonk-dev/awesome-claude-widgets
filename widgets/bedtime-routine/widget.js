@@ -1,0 +1,675 @@
+// Design system for Claude widgets on iPhone and iPad.
+// A widget runs as one file with no imports, so every widget.js starts with an exact copy
+// of this file. Edit it here, then run `pnpm sync`.
+/* exported designSystem */
+
+const both = (light, dark) => ({ light, dark });
+
+const palette = {
+  background: both("#FFFFFF", "#000000"),
+  label: both("#000000", "#FFFFFF"),
+  secondaryLabel: both("#000000B3", "#FFFFFFB3"),
+  tertiaryLabel: both("#0000009E", "#FFFFFF8C"),
+};
+
+// One accent per widget. `fill` is the iOS system colour, for shapes. `text` is the same hue,
+// deepened in light mode so words and icons keep 4.5:1 contrast on white.
+const accents = {
+  blue: { fill: "blue", text: both("#0062CC", "#0A84FF") },
+  green: { fill: "green", text: both("#1A7F37", "#30D158") },
+  orange: { fill: "orange", text: both("#A84E00", "#FF9F0A") },
+  pink: { fill: "pink", text: both("#C2185B", "#FF375F") },
+  purple: { fill: "purple", text: both("#8E3FB8", "#BF5AF2") },
+  red: { fill: "red", text: both("#C8102E", "#FF453A") },
+  teal: { fill: "teal", text: both("#00727F", "#40C8E0") },
+  yellow: { fill: "yellow", text: both("#7D6200", "#FFD60A") },
+};
+
+const fontSize = { caption: 13, body: 15, title: 17, number: 28, hero: 34 };
+
+const stretch = { maxWidth: "infinity", maxHeight: "infinity" };
+const fullWidth = { maxWidth: "infinity", frameAlign: "leading" };
+const toShare = value => Math.min(1, Math.max(0, Number(value) || 0));
+const plain = { monospacedDigit: true, fixedSize: true };
+
+function designSystem(accentName) {
+  const accent = accents[accentName];
+  // Empty parts of rings, bars and columns: the accent at 20%, as in Apple's Fitness rings.
+  const track = { color: accent.fill, opacity: 0.2 };
+  const outline = { color: { color: palette.label, opacity: 0.25 }, width: 1 };
+
+  const text = (value, size = fontSize.body, weight = "regular", props = {}) =>
+    Text(String(value), { font: size, weight, color: palette.label, lineLimit: 1, ...props });
+  const secondary = (value, size = fontSize.body, props = {}) =>
+    text(value, size, "regular", { color: palette.secondaryLabel, ...props });
+  const tertiary = (value, size = fontSize.caption, props = {}) =>
+    text(value, size, "regular", { color: palette.tertiaryLabel, ...props });
+
+  // The host pads the root by 16 pt. 4 more gives the 20 pt margin of Apple's widgets.
+  const root = {
+    containerBackground: palette.background,
+    tint: accent.text,
+    color: palette.label,
+    padding: 4,
+    ...stretch,
+  };
+
+  // A big number under its label, with an optional status line.
+  const hero = (label, value, status) =>
+    VStack(
+      { align: "leading", spacing: 2, ...fullWidth },
+      secondary(label),
+      text(value, fontSize.number, "bold", {
+        contentTransition: "numericText",
+        minScale: 0.8,
+        accentable: true,
+      }),
+      status ? secondary(status, fontSize.body, { padding: { top: 2 } }) : null,
+    );
+
+  // A thick ring with round ends. The line is 13% of the diameter.
+  const ring = (diameter, share, center) => {
+    const lineWidth = Math.round(diameter * 0.13);
+    const size = diameter - lineWidth;
+    return ZStack(
+      { width: diameter, height: diameter },
+      Circle({ stroke: track, lineWidth, width: size, height: size }),
+      Circle({
+        stroke: accent.fill,
+        lineWidth,
+        lineCap: "round",
+        trim: [0, toShare(share)],
+        rotation: -90,
+        width: size,
+        height: size,
+        accentable: true,
+      }),
+      center ?? null,
+    );
+  };
+
+  // A capsule per value, bottom aligned. `current` marks one in full colour; the rest are dimmed.
+  // `labels` go under the capsules and `names` are what VoiceOver reads for each one.
+  const columns = (values, { max, height, width = 12, current, labels, names }) =>
+    HStack(
+      { spacing: 0, align: "bottom", maxWidth: "infinity" },
+      values.map((value, index) => [
+        index > 0 ? Spacer({ minLength: 2 }) : null,
+        VStack(
+          { spacing: 6 },
+          ZStack(
+            { align: "bottom", width, height },
+            Capsule({
+              fill: value > 0 ? accent.fill : track,
+              opacity: value > 0 && index !== current ? 0.45 : 1,
+              width,
+              height: Math.max(width, height * toShare(value / max)),
+              accentable: value > 0,
+            }),
+          ),
+          text(labels[index], fontSize.caption, index === current ? "semibold" : "regular", {
+            color: index === current ? palette.label : palette.tertiaryLabel,
+            label: `${names[index]}, ${value}`,
+          }),
+        ),
+      ]),
+    );
+
+  // The main action: filled with the label colour, 40 pt tall, as wide as it is given.
+  const primaryButton = (action, { icon, title, label }) =>
+    Button(
+      { action },
+      HStack(
+        {
+          spacing: 6,
+          height: 40,
+          maxWidth: "infinity",
+          padding: { horizontal: 16 },
+          background: palette.label,
+          clip: "capsule",
+        },
+        Icon(icon, { font: fontSize.title, weight: "semibold", color: palette.background, label }),
+        title ? text(title, fontSize.body, "semibold", { color: palette.background }) : null,
+      ),
+    );
+
+  // A round outlined button with an icon only. `enabled: false` keeps its place but dims it.
+  const iconButton = (action, { icon, label, enabled = true }) =>
+    Button(
+      { action, hidden: !enabled },
+      Icon(icon, {
+        label,
+        font: fontSize.title,
+        weight: "semibold",
+        color: palette.label,
+        width: 40,
+        height: 40,
+        border: outline,
+        clip: "circle",
+      }),
+    );
+
+  const icon = (name, size, label) =>
+    Icon(name, { font: size, style: "fill", color: accent.text, label });
+
+  // Layout. A fixed gap, a gap that grows, and how many rows of a height fit in a room.
+  const gap = size => Spacer({ minLength: size, maxHeight: size });
+  const space = (size = 0) => Spacer({ minLength: size });
+  const rowsThatFit = (room, rowHeight, count = Infinity) =>
+    Math.max(0, Math.min(count, Math.floor(room / rowHeight)));
+
+  // A small title row: icon and title in the accent, with something at the trailing end.
+  const header = (title, { icon: name, trailing } = {}) =>
+    HStack(
+      { spacing: 6, ...fullWidth },
+      name ? Icon(name, { font: fontSize.caption, style: "fill", color: accent.text }) : null,
+      text(title, fontSize.caption, "semibold", { color: accent.text, textCase: "uppercase" }),
+      Spacer({ minLength: 4 }),
+      typeof trailing === "string" ? tertiary(trailing) : (trailing ?? null),
+    );
+
+  // A round mark at the start of a row: an icon or one or two letters on a tinted circle.
+  // `done` greys it out for rows that are finished or past.
+  const mark = (content, { size = 30, done = false } = {}) =>
+    ZStack(
+      { width: size, height: size },
+      Circle({ fill: done ? palette.label : accent.fill, opacity: done ? 0.08 : 0.18 }),
+      content,
+    );
+  const badge = (name, label, { size = 30, done = false } = {}) =>
+    mark(
+      Icon(name, {
+        font: Math.round(size * 0.5),
+        style: "fill",
+        color: done ? palette.tertiaryLabel : accent.text,
+        label,
+      }),
+      { size, done },
+    );
+  const letter = (value, { size = 30, done = false, label } = {}) =>
+    mark(
+      text(String(value).slice(0, 2), Math.round(size * 0.45), "bold", {
+        color: done ? palette.tertiaryLabel : accent.text,
+        label: label ?? String(value),
+      }),
+      { size, done },
+    );
+
+  // A list row: a lead mark, a title with an optional detail line, and a value at the end.
+  const row = (title, { lead, detail, value, height = 44 } = {}) =>
+    HStack(
+      { spacing: 10, height, ...fullWidth },
+      lead ?? null,
+      VStack(
+        { align: "leading", spacing: 1, ...fullWidth },
+        text(title, fontSize.body, "semibold"),
+        detail ? secondary(detail, fontSize.caption) : null,
+      ),
+      value === undefined || value === null ? null : text(value, fontSize.body, "semibold", plain),
+    );
+
+  // A short tag in a tinted capsule.
+  const chip = (value, props = {}) =>
+    text(value, fontSize.caption, "semibold", {
+      color: accent.text,
+      background: { color: accent.fill, opacity: 0.18 },
+      padding: { horizontal: 8, vertical: 3 },
+      clip: "capsule",
+      fixedSize: true,
+      ...props,
+    });
+
+  // A horizontal bar filled to `share` (0 to 1), with the rest as the track.
+  const bar = (share, { height = 8 } = {}) =>
+    ZStack(
+      { align: "leading", height, maxWidth: "infinity", clip: "capsule" },
+      Rectangle({ fill: track }),
+      Path({
+        d: [["M", 0, 0], ["L", toShare(share), 0], ["L", toShare(share), 1], ["L", 0, 1], ["Z"]],
+        fill: accent.fill,
+        accentable: true,
+        maxWidth: "infinity",
+        maxHeight: "infinity",
+      }),
+    );
+
+  // A labelled bar: name and value on one line, the bar under them.
+  const barRow = (name, value, share) =>
+    VStack(
+      { align: "leading", spacing: 4, ...fullWidth },
+      HStack(
+        { spacing: 8, ...fullWidth },
+        text(name, fontSize.body, "semibold"),
+        Spacer({ minLength: 4 }),
+        secondary(value, fontSize.body, plain),
+      ),
+      bar(share),
+    );
+
+  // Rings inside each other, one per share, from the outside in.
+  const rings = (diameter, shares, center) => {
+    const lineWidth = Math.round(diameter * 0.11);
+    return ZStack(
+      { width: diameter, height: diameter },
+      shares.map((share, index) => ring(diameter - index * 2 * (lineWidth + 2), share)),
+      center ?? null,
+    );
+  };
+
+  // A smooth line over values, with a soft fill under it.
+  const curve = (values, { height } = {}) =>
+    Chart({
+      type: "line",
+      data: values,
+      color: accent.fill,
+      smooth: true,
+      lineWidth: 3,
+      fill: { from: 0.3, to: 0 },
+      ...(height ? { height } : {}),
+      maxWidth: "infinity",
+    });
+
+  // A live clock that the iPhone moves on its own. With `start`, a count from start to end.
+  const timer = (end, { start, size = fontSize.hero } = {}) =>
+    Text(start === undefined ? { date: end, style: "timer" } : { timerInterval: [start, end] }, {
+      font: size,
+      weight: "bold",
+      color: accent.text,
+      accentable: true,
+      ...plain,
+    });
+
+  // A quiet panel for grouped content.
+  const panel = (props, ...children) =>
+    VStack(
+      {
+        align: "leading",
+        spacing: 4,
+        padding: 10,
+        background: { color: palette.label, opacity: 0.06 },
+        cornerRadius: 12,
+        ...fullWidth,
+        ...props,
+      },
+      children,
+    );
+
+  // What to show when there is nothing to show: an icon, a line and an optional note.
+  const empty = (name, title, note) =>
+    VStack(
+      { spacing: 6, ...stretch },
+      Icon(name, { font: fontSize.number, style: "fill", color: palette.tertiaryLabel }),
+      text(title, fontSize.body, "semibold", { textAlign: "center", lineLimit: 2 }),
+      note ? secondary(note, fontSize.caption, { textAlign: "center", lineLimit: 2 }) : null,
+    );
+
+  // A second action: an outlined capsule with a title and an optional icon.
+  const quietButton = (action, { icon: name, title, label, args } = {}) =>
+    Button(
+      { action, ...(args ? { args } : {}) },
+      HStack(
+        { spacing: 6, height: 32, padding: { horizontal: 12 }, border: outline, clip: "capsule" },
+        name ? Icon(name, { font: fontSize.caption, weight: "semibold", label }) : null,
+        title ? text(title, fontSize.caption, "semibold") : null,
+      ),
+    );
+
+  // The same capsule as a link that opens a web address.
+  const linkButton = (url, title, { icon: name } = {}) =>
+    Link(
+      url,
+      HStack(
+        { spacing: 6, height: 32, padding: { horizontal: 12 }, border: outline, clip: "capsule" },
+        name ? Icon(name, { font: fontSize.caption, weight: "semibold" }) : null,
+        text(title, fontSize.caption, "semibold"),
+      ),
+    );
+
+  // Tabs: one capsule per option; the selected one is filled. Each tap calls
+  // `action` with { value }.
+  const tabs = (options, selected, action) =>
+    HStack(
+      { spacing: 4, ...fullWidth },
+      options.map(([value, title]) =>
+        Button(
+          { action, args: { value } },
+          text(title, fontSize.caption, "semibold", {
+            color: value === selected ? palette.background : palette.secondaryLabel,
+            background:
+              value === selected ? palette.label : { color: palette.label, opacity: 0.06 },
+            height: 28,
+            padding: { horizontal: 10 },
+            clip: "capsule",
+          }),
+        ),
+      ),
+    );
+
+  return {
+    accent,
+    track,
+    root,
+    text,
+    secondary,
+    tertiary,
+    hero,
+    ring,
+    columns,
+    primaryButton,
+    iconButton,
+    icon,
+    gap,
+    space,
+    rowsThatFit,
+    header,
+    badge,
+    letter,
+    row,
+    chip,
+    bar,
+    barRow,
+    rings,
+    curve,
+    timer,
+    panel,
+    empty,
+    quietButton,
+    linkButton,
+    tabs,
+  };
+}
+// End of design system.
+
+// Bedtime Routine: tonight's steps to tick, with a ring that fills as they get done.
+
+const STEPS = [
+  ["Bath", "bathtub"],
+  ["Teeth", "tooth"],
+  ["Book", "book-open"],
+  ["Lights", "lightbulb"],
+]; // each step is [name, icon], in order
+const RESET = 15; // hour (24 h) when the ticks start again for the next night
+const NIGHTS_KEPT = 35;
+const HOUR = 3600000;
+const DAY = 86400000;
+
+const ui = designSystem("purple");
+const NAMES = STEPS.map(([name]) => name);
+
+// A "YYYY-MM-DD" key for the calendar day of a moment in a time zone.
+const dateKey = (ms, timeZone) =>
+  new Intl.DateTimeFormat("en-CA", {
+    timeZone,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(ms);
+
+// A night runs from RESET one day to RESET the next, so a tick after midnight still counts.
+const nightKey = (ctx, at = ctx.now) => dateKey(at - RESET * HOUR, ctx.timeZone);
+
+// The key `offset` days before or after a key.
+const shiftKey = (key, offset) =>
+  new Date(Date.parse(`${key}T00:00:00Z`) + offset * DAY).toISOString().slice(0, 10);
+
+const weekdayOf = (ctx, key, width) =>
+  new Date(`${key}T12:00:00Z`).toLocaleDateString(ctx.locale, { weekday: width, timeZone: "UTC" });
+
+const timeOf = (ctx, ms) =>
+  new Date(ms).toLocaleTimeString(ctx.locale, {
+    hour: "numeric",
+    minute: "2-digit",
+    hour12: ctx.units.hours === 12,
+    timeZone: ctx.timeZone,
+  });
+
+const ticksOn = (ctx, key) => ctx.state.log[key] ?? {};
+const doneCount = (ctx, key) => NAMES.filter(name => ticksOn(ctx, key)[name]).length;
+
+function tonight(ctx) {
+  const key = nightKey(ctx);
+  const ticks = ticksOn(ctx, key);
+  const open = NAMES.filter(name => !ticks[name]);
+  return { key, ticks, open, done: NAMES.length - open.length, left: open.length };
+}
+
+const share = night => night.done / NAMES.length;
+const leftText = night => (night.left > 0 ? `${night.left} left` : "All done");
+const nextText = night => (night.left > 0 ? `Next: ${night.open[0]}` : "Lights out");
+
+const moon = (night, size) =>
+  ui.icon(
+    night.left > 0 ? "moon" : "moon-stars",
+    size,
+    night.left > 0 ? "Bedtime" : "Bedtime done",
+  );
+
+const tick = (on, name) =>
+  Icon(on ? "check-circle" : "circle", {
+    font: 20,
+    style: on ? "fill" : "regular",
+    color: on ? ui.accent.text : palette.tertiaryLabel,
+    label: `${on ? "Done" : "Not done"}, ${name}`,
+  });
+
+const stepName = (name, on) =>
+  on
+    ? ui.secondary(name, fontSize.body, fullWidth)
+    : ui.text(name, fontSize.body, "semibold", fullWidth);
+
+const startOver = night =>
+  ui.iconButton("reset", {
+    icon: "arrow-counter-clockwise",
+    label: "Start over",
+    enabled: night.done > 0,
+  });
+
+const pairs = list =>
+  Array.from({ length: Math.ceil(list.length / 2) }, (_, index) =>
+    list.slice(index * 2, index * 2 + 2),
+  );
+
+// Medium: a tick and a name; the whole cell is the button.
+const cell = (night, name) => {
+  const on = Boolean(night.ticks[name]);
+  return Button(
+    { action: "toggle", args: { name } },
+    HStack({ spacing: 8, height: 32, ...fullWidth }, tick(on, name), stepName(name, on)),
+  );
+};
+
+// Large: the step's badge, its name, when it was ticked, and the tick.
+const stepRow = (ctx, night, [name, icon], height) => {
+  const on = Boolean(night.ticks[name]);
+  return Button(
+    { action: "toggle", args: { name } },
+    HStack(
+      { spacing: 12, height, ...fullWidth },
+      ui.badge(icon, name, { done: on }),
+      stepName(name, on),
+      on
+        ? ui.text(timeOf(ctx, night.ticks[name]), fontSize.body, "regular", {
+            color: ui.accent.text,
+            ...plain,
+          })
+        : ui.tertiary("To do", fontSize.body, plain),
+      tick(on, name),
+    ),
+  );
+};
+
+const summary = night =>
+  HStack(
+    { spacing: 16, ...fullWidth },
+    ui.hero(
+      "Bedtime",
+      leftText(night),
+      night.left > 0 ? nextText(night) : `Ticks start again at ${RESET}:00`,
+    ),
+    ui.ring(88, share(night), moon(night, 28)),
+  );
+
+function lastNights(ctx, night) {
+  const keys = Array.from({ length: 7 }, (_, index) => shiftKey(night.key, index - 6));
+  return VStack(
+    { spacing: 8, ...fullWidth },
+    ui.text("Last 7 nights", fontSize.title, "semibold", fullWidth),
+    ui.columns(
+      keys.map(key => doneCount(ctx, key)),
+      {
+        max: NAMES.length,
+        height: 64,
+        current: 6,
+        labels: keys.map(key => weekdayOf(ctx, key, "narrow")),
+        names: keys.map(key => `${weekdayOf(ctx, key, "long")}, steps done`),
+      },
+    ),
+  );
+}
+
+function renderSmall(night) {
+  return VStack(
+    { ...ui.root, align: "leading", spacing: 0 },
+    HStack(
+      { spacing: 8, align: "top", ...fullWidth },
+      VStack(
+        { align: "leading", spacing: 2, ...fullWidth },
+        ui.secondary("Bedtime", fontSize.caption),
+        ui.text(night.left > 0 ? `${night.left} left` : "Done", fontSize.number, "bold", {
+          contentTransition: "numericText",
+          minScale: 0.8,
+          accentable: true,
+        }),
+      ),
+      ui.ring(40, share(night)),
+    ),
+    ui.gap(6),
+    ui.text(nextText(night), fontSize.body, "semibold", { minScale: 0.8, ...fullWidth }),
+    ui.space(8),
+    night.left > 0
+      ? ui.primaryButton("next", { icon: "check", title: "Done", label: `Tick ${night.open[0]}` })
+      : ui.primaryButton("reset", {
+          icon: "arrow-counter-clockwise",
+          title: "Start over",
+          label: "Start over",
+        }),
+  );
+}
+
+function renderMedium(night) {
+  return HStack(
+    { ...ui.root, spacing: 16 },
+    ui.ring(88, share(night), moon(night, 28)),
+    VStack(
+      { spacing: 0, ...stretch },
+      HStack(
+        { spacing: 8, align: "top", ...fullWidth },
+        ui.hero("Bedtime", leftText(night)),
+        startOver(night),
+      ),
+      ui.space(4),
+      Grid(
+        { hSpacing: 8, vSpacing: 0, ...fullWidth },
+        pairs(NAMES).map(pair => GridRow(pair.map(name => cell(night, name)))),
+      ),
+    ),
+  );
+}
+
+function renderLarge(ctx, night) {
+  const extraLarge = ctx.family === "extraLarge";
+  // Room for the step rows: the widget less its margins, the summary, the header and the week.
+  const room = ctx.height - 40 - 88 - 16 - 40 - (extraLarge ? 120 : 0);
+  const rowHeight = Math.max(32, Math.min(48, Math.floor(room / STEPS.length)));
+  return VStack(
+    { ...ui.root, spacing: 0 },
+    summary(night),
+    ui.gap(16),
+    HStack({ spacing: 8, height: 40, ...fullWidth }, ui.header("Tonight"), startOver(night)),
+    STEPS.map(step => stepRow(ctx, night, step, rowHeight)),
+    ui.space(0),
+    extraLarge ? [ui.gap(16), lastNights(ctx, night)] : null,
+  );
+}
+
+// The next few moments a new night starts, so the ticks clear on time.
+function nightStarts(ctx) {
+  const starts = [];
+  let at = Math.ceil(ctx.now / HOUR) * HOUR;
+  let key = nightKey(ctx);
+  for (let step = 0; step < 72 && starts.length < 2; step += 1, at += HOUR) {
+    if (nightKey(ctx, at) !== key) {
+      key = nightKey(ctx, at);
+      starts.push({ at: Math.max(at, ctx.now + 1000), state: {} });
+    }
+  }
+  return starts;
+}
+
+widget = {
+  layout: 2,
+  initialState: { log: {} }, // night key -> { step name: when it was ticked }
+  refreshMinutes: 720,
+
+  timeline: nightStarts,
+
+  actions: {
+    toggle(ctx, args) {
+      const name = args?.name;
+      if (!NAMES.includes(name)) return;
+      const key = nightKey(ctx);
+      const ticks = { ...ticksOn(ctx, key) };
+      if (ticks[name]) delete ticks[name];
+      else ticks[name] = ctx.now;
+      ctx.state.log[key] = ticks;
+      const oldest = shiftKey(key, -NIGHTS_KEPT);
+      for (const kept of Object.keys(ctx.state.log)) {
+        if (kept < oldest) delete ctx.state.log[kept];
+      }
+    },
+    next(ctx) {
+      const night = tonight(ctx);
+      if (night.left > 0) widget.actions.toggle(ctx, { name: night.open[0] });
+    },
+    reset(ctx) {
+      ctx.state.log[nightKey(ctx)] = {};
+    },
+  },
+
+  render(ctx) {
+    const night = tonight(ctx);
+    if (ctx.family === "small") return renderSmall(night);
+    if (ctx.family === "medium") return renderMedium(night);
+    return renderLarge(ctx, night);
+  },
+
+  lockScreen: {
+    circular: ctx => {
+      const night = tonight(ctx);
+      return Gauge({
+        value: night.done,
+        max: NAMES.length,
+        valueLabel: String(night.done),
+        label: "Bedtime",
+        style: "circularCapacity",
+      });
+    },
+    rectangular: ctx => {
+      const night = tonight(ctx);
+      return VStack(
+        { align: "leading", spacing: 0, ...fullWidth },
+        HStack(
+          { spacing: 4 },
+          Icon("moon", { font: 14, style: "fill" }),
+          Text("Bedtime", { font: 15, weight: "semibold" }),
+        ),
+        Text(night.left > 0 ? nextText(night) : "All done", { font: 15, lineLimit: 1 }),
+        Progress({ value: night.done, total: NAMES.length }),
+      );
+    },
+    inline: ctx => {
+      const night = tonight(ctx);
+      return Text(night.left > 0 ? `Bedtime ${night.done} of ${NAMES.length}` : "Bedtime done");
+    },
+  },
+};

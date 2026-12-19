@@ -1,0 +1,28 @@
+{
+  "name": "Dog of the Moment",
+  "prompt": "A random dog photo with its breed and how many breeds you have met. Another dog loads a new one, and the photo opens full size. Extra large lists the earlier dogs. Photos from dog.ceo; one breed only is a constant at the top.",
+  "hosts": ["dog.ceo", "images.dog.ceo"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "A random dog photo and its breed, with a button for another dog.",
+    "tags": ["fun", "photos"],
+    "sizes": {
+      "small": "The photo and breed, with a shuffle button.",
+      "medium": "A square photo, the breed, breeds met and Another dog.",
+      "large": "A wide photo and the dogs seen so far.",
+      "extraLarge": "Adds the earlier dogs, each opening its photo."
+    },
+    "setup": [
+      {
+        "name": "BREED",
+        "default": "any dog",
+        "about": "One breed as dog.ceo spells it, like corgi or pug, or a sub-breed as hound/afghan."
+      },
+      { "name": "KEPT", "default": "12", "about": "Earlier dogs kept for the list." }
+    ],
+    "data": "Asks dog.ceo for a random photo and shows it from images.dog.ceo. No account. The breeds you met stay in the widget."
+  }
+}

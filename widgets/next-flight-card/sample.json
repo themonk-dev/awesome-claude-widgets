@@ -1,0 +1,173 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "search_threads": {
+      "threads": [
+        {
+          "id": "19a0f1c2d3e4f501",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0f1c2d3e4f501",
+          "messages": [
+            {
+              "id": "19a0f1c2d3e4f501",
+              "threadId": "19a0f1c2d3e4f501",
+              "subject": "Check-in is now open for your flight to New York",
+              "sender": "Skyline Air <noreply@skylineair.example.com>",
+              "snippet": "Your flight SK 117 from London Heathrow (LHR) to New York JFK on Tue 22 Dec departs at 08:35 from Terminal 5. Check in online now and choose your seat.",
+              "date": "2026-12-18T07:02:00Z",
+              "labelIds": ["INBOX", "CATEGORY_UPDATES"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Skyline Air",
+                  "emailAddress": "noreply@skylineair.example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0f1c2d3e4f501"
+            }
+          ]
+        },
+        {
+          "id": "19a0e9b8c7d6e502",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0e9b8c7d6e502",
+          "messages": [
+            {
+              "id": "19a0e9b8c7d6e502",
+              "threadId": "19a0e9b8c7d6e502",
+              "subject": "Your booking is confirmed: London to New York",
+              "sender": "Skyline Air <bookings@skylineair.example.com>",
+              "snippet": "Thank you for booking with Skyline Air. Outbound SK 117 LHR to JFK, 22 December, 08:35 to 11:50. Return SK 118 JFK to LHR, 29 December, 19:10.",
+              "date": "2026-11-02T12:40:00Z",
+              "labelIds": ["CATEGORY_UPDATES"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Skyline Air",
+                  "emailAddress": "bookings@skylineair.example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0e9b8c7d6e502"
+            }
+          ]
+        },
+        {
+          "id": "19a0d1a2b3c4d503",
+          "messageCount": 2,
+          "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0d1a2b3c4d503",
+          "messages": [
+            {
+              "id": "19a0d1a2b3c4d503",
+              "threadId": "19a0d1a2b3c4d503",
+              "subject": "Your trip to Lisbon: boarding pass",
+              "sender": "Coastline Airways <hello@coastline.example.net>",
+              "snippet": "Boarding pass for CL 2204 Lisbon (LIS) to London Gatwick (LGW), 3 December 18:20. Have a good flight.",
+              "date": "2026-12-02T16:15:00Z",
+              "labelIds": ["CATEGORY_UPDATES"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Coastline Airways",
+                  "emailAddress": "hello@coastline.example.net"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0d1a2b3c4d503"
+            }
+          ]
+        },
+        {
+          "id": "19a0c4d5e6f7a504",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0c4d5e6f7a504",
+          "messages": [
+            {
+              "id": "19a0c4d5e6f7a504",
+              "threadId": "19a0c4d5e6f7a504",
+              "subject": "Flight deals for the new year",
+              "sender": "Coastline Airways <offers@coastline.example.net>",
+              "snippet": "Sun in January: fares to Madeira and the Canaries from 49. Book by Sunday.",
+              "date": "2026-12-10T09:00:00Z",
+              "labelIds": ["CATEGORY_PROMOTIONS"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Coastline Airways",
+                  "emailAddress": "offers@coastline.example.net"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0c4d5e6f7a504"
+            }
+          ]
+        },
+        {
+          "id": "19a0b7c8d9e0f505",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0b7c8d9e0f505",
+          "messages": [
+            {
+              "id": "19a0b7c8d9e0f505",
+              "threadId": "19a0b7c8d9e0f505",
+              "subject": "Itinerary update: Lisbon",
+              "sender": "Coastline Airways <hello@coastline.example.net>",
+              "snippet": "Your outbound CL 2203 London Gatwick to Lisbon on 28 November now departs at 07:10 instead of 06:55.",
+              "date": "2026-11-20T10:30:00Z",
+              "labelIds": ["CATEGORY_UPDATES"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Coastline Airways",
+                  "emailAddress": "hello@coastline.example.net"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/u/0/#all/19a0b7c8d9e0f505"
+            }
+          ]
+        }
+      ],
+      "resultCountEstimate": 5
+    }
+  },
+  "ask": [
+    "{\"flight\": {\"thread\": \"19a0f1c2d3e4f501\", \"number\": \"SK 117\", \"from\": \"LHR\", \"to\": \"JFK\", \"fromCity\": \"London\", \"toCity\": \"New York\", \"date\": \"2026-12-22\", \"time\": \"08:35\", \"terminal\": \"5\", \"checkin\": \"19a0f1c2d3e4f501\"}}"
+  ],
+  "states": [
+    {
+      "name": "In 4 days",
+      "taps": []
+    },
+    {
+      "name": "Day of the flight",
+      "now": "2026-12-22T05:30:00",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No flight found",
+      "ask": ["{\"flight\": null}"],
+      "taps": []
+    },
+    {
+      "name": "Flight is past",
+      "ask": [
+        "{\"flight\": {\"thread\": \"19a0d1a2b3c4d503\", \"number\": \"CL 2204\", \"from\": \"LIS\", \"to\": \"LGW\", \"date\": \"2026-12-03\", \"time\": \"18:20\"}}"
+      ],
+      "taps": []
+    },
+    {
+      "name": "Claude gives no usable answer",
+      "ask": ["I could not tell."],
+      "taps": []
+    },
+    {
+      "name": "No airline mails",
+      "connector": {
+        "search_threads": {}
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

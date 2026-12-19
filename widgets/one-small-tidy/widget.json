@@ -1,0 +1,31 @@
+{
+  "name": "One Small Tidy",
+  "prompt": "One five-minute home task for today, written by Claude, with the room and a short tip. Done marks it, Skip asks for another, and One more gives another once it is done. The last 7 days show as columns.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 360 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "One five-minute home task for today, picked by Claude, with a ring that fills when it is done.",
+    "tags": ["home", "habit"],
+    "sizes": {
+      "small": "The task with Done and Skip.",
+      "medium": "The task, its room and the ring, with Done and Skip.",
+      "large": "Adds a tip and this week's done tasks as columns.",
+      "extraLarge": "Adds a list of tasks done lately.",
+      "lockScreen": "Done or 5 min, the task, or one line."
+    },
+    "setup": [
+      {
+        "name": "ASKS_A_DAY",
+        "default": "12",
+        "about": "Skip and One more taps that ask Claude each day. After that a built-in task is used."
+      }
+    ],
+    "data": "Asks Claude for a task once a day and on Skip or One more. Nothing about you is sent. Done tasks stay in the widget's own state for 30 days."
+  }
+}

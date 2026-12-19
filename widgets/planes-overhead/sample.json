@@ -1,0 +1,122 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "location": { "latitude": 51.507, "longitude": -0.128 },
+  "replies": {
+    "https://api.adsb.lol/v2/point*": {
+      "ac": [
+        {
+          "hex": "4007f2",
+          "type": "adsb_icao",
+          "flight": "BAW87K  ",
+          "r": "G-EUYM",
+          "t": "A320",
+          "alt_baro": 4200,
+          "gs": 198,
+          "track": 268,
+          "dst": 2.1,
+          "dir": 205
+        },
+        {
+          "hex": "406b1c",
+          "type": "adsb_icao",
+          "flight": "VIR3N   ",
+          "r": "G-VNEW",
+          "t": "B789",
+          "alt_baro": 6800,
+          "gs": 231,
+          "track": 270,
+          "dst": 3.4,
+          "dir": 160
+        },
+        {
+          "hex": "4ca7b5",
+          "type": "adsb_icao",
+          "flight": "EIN162  ",
+          "r": "EI-DVM",
+          "t": "A320",
+          "alt_baro": 3100,
+          "gs": 165,
+          "track": 91,
+          "dst": 4.6,
+          "dir": 98
+        },
+        {
+          "hex": "3c6589",
+          "type": "adsb_icao",
+          "flight": "DLH4XA  ",
+          "r": "D-AIZS",
+          "t": "A320",
+          "alt_baro": 9000,
+          "gs": 262,
+          "track": 265,
+          "dst": 6.8,
+          "dir": 120
+        },
+        {
+          "hex": "43c6f1",
+          "type": "adsb_icao",
+          "flight": "ASCOT21 ",
+          "r": "ZZ336",
+          "t": "A332",
+          "alt_baro": 15500,
+          "gs": 305,
+          "track": 312,
+          "dst": 8.9,
+          "dir": 290
+        },
+        {
+          "hex": "a8c2e4",
+          "type": "adsb_icao",
+          "flight": "UAL14   ",
+          "r": "N2645U",
+          "t": "B77W",
+          "alt_baro": 31000,
+          "gs": 448,
+          "track": 285,
+          "dst": 10.2,
+          "dir": 340
+        },
+        {
+          "hex": "4b1816",
+          "type": "adsb_icao",
+          "flight": "SWR317  ",
+          "r": "HB-JCA",
+          "t": "BCS3",
+          "alt_baro": 24000,
+          "gs": 402,
+          "track": 118,
+          "dst": 12.7,
+          "dir": 255
+        },
+        {
+          "hex": "400a3e",
+          "type": "adsb_icao",
+          "flight": "CFE8DK  ",
+          "r": "G-LCYT",
+          "t": "E190",
+          "alt_baro": "ground",
+          "gs": 12,
+          "track": 270,
+          "dst": 6.3,
+          "dir": 92
+        }
+      ],
+      "ctime": 1797586800000,
+      "msg": "No error",
+      "now": 1797586800000,
+      "ptime": 4,
+      "total": 8
+    }
+  },
+  "states": [
+    { "name": "Overhead", "taps": [] },
+    { "name": "After refresh", "taps": ["refresh"] },
+    {
+      "name": "Clear skies",
+      "replies": { "https://api.adsb.lol/v2/point*": { "ac": [], "msg": "No error", "total": 0 } },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

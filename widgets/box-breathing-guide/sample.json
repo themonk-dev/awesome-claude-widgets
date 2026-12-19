@@ -1,0 +1,9 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Ready", "taps": [] },
+    { "name": "Breathing", "taps": ["start"] },
+    { "name": "Stopped", "taps": ["start", "stop"] }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Nothing packed", "taps": [] },
+    {
+      "name": "Three packed",
+      "taps": [
+        ["tick", { "item": "Passport" }],
+        ["tick", { "item": "Tickets" }],
+        ["tick", { "item": "Wallet" }]
+      ]
+    },
+    {
+      "name": "Unticked by tapping again",
+      "taps": [
+        ["tick", { "item": "Passport" }],
+        ["tick", { "item": "Wallet" }],
+        ["tick", { "item": "Wallet" }]
+      ]
+    },
+    {
+      "name": "Undo the last tick",
+      "taps": [["tick", { "item": "Passport" }], ["tick", { "item": "Tickets" }], "untick"]
+    },
+    {
+      "name": "All packed",
+      "taps": [
+        ["tick", { "item": "Passport" }],
+        ["tick", { "item": "Tickets" }],
+        ["tick", { "item": "Wallet" }],
+        ["tick", { "item": "Phone charger" }],
+        ["tick", { "item": "Headphones" }],
+        ["tick", { "item": "Toothbrush" }],
+        ["tick", { "item": "Clothes" }],
+        ["tick", { "item": "Pyjamas" }],
+        ["tick", { "item": "Shoes" }],
+        ["tick", { "item": "Sunglasses" }]
+      ]
+    },
+    {
+      "name": "New trip",
+      "taps": [
+        ["tick", { "item": "Passport" }],
+        ["tick", { "item": "Tickets" }],
+        ["tick", { "item": "Wallet" }],
+        ["tick", { "item": "Phone charger" }],
+        ["tick", { "item": "Headphones" }],
+        ["tick", { "item": "Toothbrush" }],
+        ["tick", { "item": "Clothes" }],
+        ["tick", { "item": "Pyjamas" }],
+        ["tick", { "item": "Shoes" }],
+        ["tick", { "item": "Sunglasses" }],
+        "reset"
+      ]
+    }
+  ]
+}

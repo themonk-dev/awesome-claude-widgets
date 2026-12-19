@@ -1,0 +1,146 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.coingecko.com/api/v3/coins/markets*": [
+      {
+        "id": "bitcoin",
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png",
+        "current_price": 104250,
+        "market_cap": 2065000000000,
+        "market_cap_rank": 1,
+        "price_change_percentage_24h": 1.83,
+        "last_updated": "2026-12-18T09:35:12.000Z",
+        "sparkline_in_7d": {
+          "price": [
+            100040, 100320, 99810, 100150, 100900, 101420, 101100, 100760, 101300, 101950, 102400,
+            102180, 101700, 102050, 102600, 103100, 102850, 102300, 101900, 102240, 102380, 102100,
+            101950, 102300, 102900, 103400, 103700, 103950, 104250
+          ]
+        },
+        "price_change_percentage_24h_in_currency": 1.8266,
+        "price_change_percentage_7d_in_currency": 4.2075
+      },
+      {
+        "id": "ethereum",
+        "symbol": "eth",
+        "name": "Ethereum",
+        "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png",
+        "current_price": 3890.12,
+        "market_cap": 469000000000,
+        "market_cap_rank": 2,
+        "price_change_percentage_24h": -0.92,
+        "last_updated": "2026-12-18T09:35:10.000Z",
+        "sparkline_in_7d": {
+          "price": [
+            3810.2, 3822.5, 3801.1, 3795.4, 3830.8, 3852.3, 3840.6, 3868.9, 3891.2, 3912.4, 3905.1,
+            3930.7, 3958.1, 3944.6, 3936.2, 3926.3, 3918.8, 3930.1, 3942.5, 3935.9, 3926.2, 3940.4,
+            3951.7, 3938.2, 3922.6, 3910.3, 3901.8, 3896.4, 3890.12
+          ]
+        },
+        "price_change_percentage_24h_in_currency": -0.9184,
+        "price_change_percentage_7d_in_currency": 2.0991
+      },
+      {
+        "id": "solana",
+        "symbol": "sol",
+        "name": "Solana",
+        "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png",
+        "current_price": 218.41,
+        "market_cap": 104000000000,
+        "market_cap_rank": 5,
+        "price_change_percentage_24h": 3.21,
+        "last_updated": "2026-12-18T09:35:08.000Z",
+        "sparkline_in_7d": {
+          "price": [
+            201.48, 202.9, 201.7, 203.6, 205.1, 206.21, 205.4, 204.93, 206.8, 208.6, 211.34, 210.2,
+            212.8, 214.82, 213.1, 211.61, 210.9, 211.6, 212.4, 211.0, 210.3, 211.5, 212.9, 213.7,
+            214.6, 215.8, 216.9, 217.6, 218.41
+          ]
+        },
+        "price_change_percentage_24h_in_currency": 3.2135,
+        "price_change_percentage_7d_in_currency": 8.4027
+      },
+      {
+        "id": "ripple",
+        "symbol": "xrp",
+        "name": "XRP",
+        "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp.png",
+        "current_price": 2.31,
+        "market_cap": 132000000000,
+        "market_cap_rank": 4,
+        "price_change_percentage_24h": -1.42,
+        "last_updated": "2026-12-18T09:35:05.000Z",
+        "sparkline_in_7d": {
+          "price": [
+            2.384, 2.391, 2.402, 2.388, 2.376, 2.369, 2.381, 2.395, 2.388, 2.372, 2.361, 2.355,
+            2.349, 2.358, 2.366, 2.352, 2.341, 2.338, 2.346, 2.351, 2.343, 2.339, 2.333, 2.328,
+            2.322, 2.318, 2.314, 2.312, 2.31
+          ]
+        },
+        "price_change_percentage_24h_in_currency": -1.4206,
+        "price_change_percentage_7d_in_currency": -3.0961
+      },
+      {
+        "id": "cardano",
+        "symbol": "ada",
+        "name": "Cardano",
+        "image": "https://coin-images.coingecko.com/coins/images/975/large/cardano.png",
+        "current_price": 0.9812,
+        "market_cap": 34500000000,
+        "market_cap_rank": 9,
+        "price_change_percentage_24h": 0.55,
+        "last_updated": "2026-12-18T09:35:02.000Z",
+        "sparkline_in_7d": {
+          "price": [
+            1.0053, 1.0071, 1.0022, 0.9984, 0.9961, 0.9993, 1.0012, 0.9978, 0.9946, 0.9921, 0.9893,
+            0.9872, 0.9851, 0.9866, 0.9842, 0.9811, 0.9795, 0.9772, 0.9761, 0.9758, 0.9764, 0.9771,
+            0.9768, 0.9782, 0.9791, 0.9799, 0.9803, 0.9808, 0.9812
+          ]
+        },
+        "price_change_percentage_24h_in_currency": 0.5531,
+        "price_change_percentage_7d_in_currency": -2.3982
+      },
+      {
+        "id": "dogecoin",
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "image": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png",
+        "current_price": 0.3921,
+        "market_cap": 57800000000,
+        "market_cap_rank": 8,
+        "price_change_percentage_24h": -2.1,
+        "last_updated": "2026-12-18T09:35:00.000Z",
+        "sparkline_in_7d": {
+          "price": [
+            0.3709, 0.3722, 0.3741, 0.3735, 0.3758, 0.3779, 0.3801, 0.3792, 0.3815, 0.3838, 0.3861,
+            0.3884, 0.3902, 0.3917, 0.3935, 0.3951, 0.3968, 0.3982, 0.3994, 0.4005, 0.4012, 0.4007,
+            0.3998, 0.3986, 0.3971, 0.3958, 0.3944, 0.3932, 0.3921
+          ]
+        },
+        "price_change_percentage_24h_in_currency": -2.1043,
+        "price_change_percentage_7d_in_currency": 5.7158
+      }
+    ]
+  },
+  "states": [
+    { "name": "24 hours", "taps": [] },
+    { "name": "7 days", "taps": [["period", { "value": "week" }]] },
+    {
+      "name": "Back to 24 hours",
+      "taps": [
+        ["period", { "value": "week" }],
+        ["period", { "value": "day" }]
+      ]
+    },
+    { "name": "Refreshed", "taps": ["refresh"] },
+    {
+      "name": "No coins found",
+      "replies": { "https://api.coingecko.com/api/v3/coins/markets*": [] },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

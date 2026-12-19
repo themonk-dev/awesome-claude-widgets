@@ -1,0 +1,216 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_cycles": [
+      {
+        "id": "c7a10000-0042-4c1a-9a01-000000000042",
+        "number": 42,
+        "name": "",
+        "startsAt": "2026-12-08T00:00:00.000Z",
+        "endsAt": "2026-12-22T00:00:00.000Z",
+        "team": "Web"
+      }
+    ],
+    "list_issues": {
+      "issues": [
+        {
+          "id": "i-01",
+          "identifier": "WEB-120",
+          "title": "Checkout page shows the old price after a coupon is removed",
+          "url": "https://linear.app/example/issue/WEB-120/checkout-old-price",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-02",
+          "identifier": "WEB-121",
+          "title": "Add empty state to the saved items list",
+          "url": "https://linear.app/example/issue/WEB-121/saved-items-empty-state",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-03",
+          "identifier": "WEB-122",
+          "title": "Rate limit headers missing on search",
+          "url": "https://linear.app/example/issue/WEB-122/rate-limit-headers",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-04",
+          "identifier": "WEB-123",
+          "title": "Dark mode chart labels too faint",
+          "url": "https://linear.app/example/issue/WEB-123/dark-mode-labels",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-05",
+          "identifier": "WEB-124",
+          "title": "Update the setup guide for new CLI flags",
+          "url": "https://linear.app/example/issue/WEB-124/setup-guide",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-06",
+          "identifier": "WEB-125",
+          "title": "Remove the unused v1 webhook route",
+          "url": "https://linear.app/example/issue/WEB-125/remove-v1-webhook",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-07",
+          "identifier": "WEB-126",
+          "title": "Cache the product list for 60 seconds",
+          "url": "https://linear.app/example/issue/WEB-126/cache-product-list",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-08",
+          "identifier": "WEB-127",
+          "title": "Fix focus ring on the search field",
+          "url": "https://linear.app/example/issue/WEB-127/focus-ring",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-09",
+          "identifier": "WEB-128",
+          "title": "Show the order number on the receipt page",
+          "url": "https://linear.app/example/issue/WEB-128/order-number",
+          "status": "Done",
+          "statusType": "completed"
+        },
+        {
+          "id": "i-10",
+          "identifier": "WEB-129",
+          "title": "Lazy load images on the home page",
+          "url": "https://linear.app/example/issue/WEB-129/lazy-images",
+          "status": "In Review",
+          "statusType": "started"
+        },
+        {
+          "id": "i-11",
+          "identifier": "WEB-130",
+          "title": "Keyboard shortcut for the command menu",
+          "url": "https://linear.app/example/issue/WEB-130/command-menu-shortcut",
+          "status": "In Review",
+          "statusType": "started"
+        },
+        {
+          "id": "i-12",
+          "identifier": "WEB-131",
+          "title": "Retry failed uploads once",
+          "url": "https://linear.app/example/issue/WEB-131/retry-uploads",
+          "status": "In Progress",
+          "statusType": "started"
+        },
+        {
+          "id": "i-13",
+          "identifier": "WEB-132",
+          "title": "New layout for the account page",
+          "url": "https://linear.app/example/issue/WEB-132/account-layout",
+          "status": "In Progress",
+          "statusType": "started"
+        },
+        {
+          "id": "i-14",
+          "identifier": "WEB-133",
+          "title": "Sort saved items by date added",
+          "url": "https://linear.app/example/issue/WEB-133/sort-saved-items",
+          "status": "In Progress",
+          "statusType": "started"
+        },
+        {
+          "id": "i-15",
+          "identifier": "WEB-134",
+          "title": "Trim long names in the cart summary",
+          "url": "https://linear.app/example/issue/WEB-134/trim-cart-names",
+          "status": "In Progress",
+          "statusType": "started"
+        },
+        {
+          "id": "i-16",
+          "identifier": "WEB-135",
+          "title": "Add alt text to category tiles",
+          "url": "https://linear.app/example/issue/WEB-135/alt-text",
+          "status": "Todo",
+          "statusType": "unstarted"
+        },
+        {
+          "id": "i-17",
+          "identifier": "WEB-136",
+          "title": "Log slow API calls in the browser",
+          "url": "https://linear.app/example/issue/WEB-136/log-slow-calls",
+          "status": "Todo",
+          "statusType": "unstarted"
+        },
+        {
+          "id": "i-18",
+          "identifier": "WEB-137",
+          "title": "Hide the promo banner after closing",
+          "url": "https://linear.app/example/issue/WEB-137/promo-banner",
+          "status": "Todo",
+          "statusType": "unstarted"
+        },
+        {
+          "id": "i-19",
+          "identifier": "WEB-138",
+          "title": "Show stock count on product cards",
+          "url": "https://linear.app/example/issue/WEB-138/stock-count",
+          "status": "Todo",
+          "statusType": "unstarted"
+        },
+        {
+          "id": "i-20",
+          "identifier": "WEB-139",
+          "title": "Spike: offline mode for the cart",
+          "url": "https://linear.app/example/issue/WEB-139/offline-cart",
+          "status": "Backlog",
+          "statusType": "backlog"
+        },
+        {
+          "id": "i-21",
+          "identifier": "WEB-140",
+          "title": "Old banner experiment",
+          "url": "https://linear.app/example/issue/WEB-140/old-banner",
+          "status": "Canceled",
+          "statusType": "canceled"
+        }
+      ],
+      "hasNextPage": false
+    }
+  },
+  "states": [
+    {
+      "name": "Mid cycle",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Last day",
+      "now": "2026-12-21T09:40:00",
+      "taps": []
+    },
+    {
+      "name": "No active cycle",
+      "connector": {
+        "list_cycles": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

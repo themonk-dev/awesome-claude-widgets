@@ -1,0 +1,45 @@
+{
+  "name": "Destination Briefing",
+  "prompt": "Before a trip, the forecast for each trip day, public holidays on those days and one tip for the city, written each morning by a scheduled task from a web search. A tap on the city opens it in Apple Maps. The city and trip dates are constants at the top.",
+  "hosts": ["maps.apple.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each morning",
+      "cron": "48 6 * * *",
+      "when": "every morning at about 7, in your time zone",
+      "reads": [],
+      "most": { "days": 7, "holidays": 2 }
+    },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Before a trip: the forecast for each trip day, public holidays and one tip for the city.",
+    "tags": ["travel", "weather"],
+    "sizes": {
+      "small": "The city, days to go and the first three trip days.",
+      "medium": "Up to five trip days, the holidays and the tip.",
+      "large": "The trip days with highs and lows, the holidays and the tip.",
+      "extraLarge": "Adds the highs as a line and where the tip comes from.",
+      "lockScreen": "Days to go, the first day's forecast, or one line."
+    },
+    "setup": [
+      {
+        "name": "CITY",
+        "default": "Lisbon",
+        "about": "The city you're going to. Set it in the task too."
+      },
+      {
+        "name": "START",
+        "default": "2026-12-23",
+        "about": "First day of the trip, as YYYY-MM-DD."
+      },
+      { "name": "END", "default": "2026-12-27", "about": "Last day of the trip, as YYYY-MM-DD." }
+    ],
+    "data": "A scheduled task searches the web each morning and writes the forecast, holidays and tip for the widget. It reads nothing of yours. The city opens in Apple Maps."
+  }
+}

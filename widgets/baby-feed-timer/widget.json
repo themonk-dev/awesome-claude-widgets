@@ -1,0 +1,33 @@
+{
+  "name": "Baby Feed Timer",
+  "prompt": "A live timer since the last feed, with Left, Right and Bottle buttons to log one and Undo. The side due next is the filled button. Shows the side and time of the last feed and how many feeds today. Lock Screen shows the timer, and Control Center logs the side due next.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "A live timer since the last feed, with buttons to log Left, Right or Bottle and the side due next.",
+    "tags": ["baby", "health"],
+    "sizes": {
+      "small": "The timer, the last feed, Undo and the side due next.",
+      "medium": "Adds Left, Right and Bottle, and a ring that fills over 3 hours with the side due next.",
+      "large": "Adds a log of recent feeds with the time between them.",
+      "extraLarge": "Adds feeds a day for the last 7 days.",
+      "lockScreen": "The timer, the last feed, or one line.",
+      "controlCenter": "Logs the side due next."
+    },
+    "setup": [
+      {
+        "name": "RING_HOURS",
+        "default": "3",
+        "about": "Hours the ring takes to fill after a feed."
+      },
+      { "name": "KEEP_DAYS", "default": "7", "about": "Days of feeds kept." }
+    ],
+    "data": "Nothing leaves your iPhone. Feeds stay in the widget's own state, and only the last 7 days are kept."
+  }
+}

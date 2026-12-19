@@ -1,0 +1,620 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.tvmaze.com/schedule?country=GB*": [
+      {
+        "id": 3100001,
+        "url": "https://www.tvmaze.com/episodes/3100001/regional-news-2026-12-18",
+        "name": "Friday",
+        "season": 2026,
+        "number": 250,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "18:30",
+        "airstamp": "2026-12-18T18:30:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90001,
+          "url": "https://www.tvmaze.com/shows/90001/regional-news",
+          "name": "Regional News",
+          "type": "News",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100002,
+        "url": "https://www.tvmaze.com/episodes/3100002/evening-magazine-2026-12-18",
+        "name": "Christmas Jumper Special",
+        "season": 2026,
+        "number": 251,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:00",
+        "airstamp": "2026-12-18T19:00:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90002,
+          "url": "https://www.tvmaze.com/shows/90002/evening-magazine",
+          "name": "Evening Magazine",
+          "type": "Talk Show",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100003,
+        "url": "https://www.tvmaze.com/episodes/3100003/harbour-lane-8x112",
+        "name": "Episode 112",
+        "season": 8,
+        "number": 112,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:30",
+        "airstamp": "2026-12-18T19:30:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90003,
+          "url": "https://www.tvmaze.com/shows/90003/harbour-lane",
+          "name": "Harbour Lane",
+          "type": "Scripted",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100004,
+        "url": "https://www.tvmaze.com/episodes/3100004/the-great-winter-bake-3x6",
+        "name": "Gingerbread Week",
+        "season": 3,
+        "number": 6,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "20:00",
+        "airstamp": "2026-12-18T20:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90004,
+          "url": "https://www.tvmaze.com/shows/90004/the-great-winter-bake",
+          "name": "The Great Winter Bake",
+          "type": "Reality",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100005,
+        "url": "https://www.tvmaze.com/episodes/3100005/northern-line-2x4",
+        "name": "The Last Train",
+        "season": 2,
+        "number": 4,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "21:00",
+        "airstamp": "2026-12-18T21:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90005,
+          "url": "https://www.tvmaze.com/shows/90005/northern-line",
+          "name": "Northern Line",
+          "type": "Scripted",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100006,
+        "url": "https://www.tvmaze.com/episodes/3100006/news-at-ten-2026-12-18",
+        "name": "Friday",
+        "season": 2026,
+        "number": 251,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "22:00",
+        "airstamp": "2026-12-18T22:00:00+00:00",
+        "runtime": 35,
+        "show": {
+          "id": 90006,
+          "url": "https://www.tvmaze.com/shows/90006/news-at-ten",
+          "name": "News at Ten",
+          "type": "News",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100007,
+        "url": "https://www.tvmaze.com/episodes/3100007/village-green-2026-12-18",
+        "name": "Episode 4410",
+        "season": 2026,
+        "number": 210,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:00",
+        "airstamp": "2026-12-18T19:00:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90007,
+          "url": "https://www.tvmaze.com/shows/90007/village-green",
+          "name": "Village Green",
+          "type": "Scripted",
+          "language": "English",
+          "network": {
+            "id": 35,
+            "name": "ITV1",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100008,
+        "url": "https://www.tvmaze.com/episodes/3100008/price-of-gold-5x12",
+        "name": "Festive Final",
+        "season": 5,
+        "number": 12,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:30",
+        "airstamp": "2026-12-18T19:30:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90008,
+          "url": "https://www.tvmaze.com/shows/90008/price-of-gold",
+          "name": "Price of Gold",
+          "type": "Game Show",
+          "language": "English",
+          "network": {
+            "id": 35,
+            "name": "ITV1",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100009,
+        "url": "https://www.tvmaze.com/episodes/3100009/coastal-rescue-4x8",
+        "name": "Storm Warning",
+        "season": 4,
+        "number": 8,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "20:00",
+        "airstamp": "2026-12-18T20:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90009,
+          "url": "https://www.tvmaze.com/shows/90009/coastal-rescue",
+          "name": "Coastal Rescue",
+          "type": "Documentary",
+          "language": "English",
+          "network": {
+            "id": 35,
+            "name": "ITV1",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100010,
+        "url": "https://www.tvmaze.com/episodes/3100010/the-fenwick-files-1x3",
+        "name": "A Quiet Street",
+        "season": 1,
+        "number": 3,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "21:00",
+        "airstamp": "2026-12-18T21:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90010,
+          "url": "https://www.tvmaze.com/shows/90010/the-fenwick-files",
+          "name": "The Fenwick Files",
+          "type": "Scripted",
+          "language": "English",
+          "network": {
+            "id": 35,
+            "name": "ITV1",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100011,
+        "url": "https://www.tvmaze.com/episodes/3100011/evening-news-2026-12-18",
+        "name": "Friday",
+        "season": 2026,
+        "number": 251,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "22:00",
+        "airstamp": "2026-12-18T22:00:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90011,
+          "url": "https://www.tvmaze.com/shows/90011/evening-news",
+          "name": "Evening News",
+          "type": "News",
+          "language": "English",
+          "network": {
+            "id": 35,
+            "name": "ITV1",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100012,
+        "url": "https://www.tvmaze.com/episodes/3100012/late-kick-2x15",
+        "name": "Round 18",
+        "season": 2,
+        "number": 15,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "22:30",
+        "airstamp": "2026-12-18T22:30:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90012,
+          "url": "https://www.tvmaze.com/shows/90012/late-kick",
+          "name": "Late Kick",
+          "type": "Sports",
+          "language": "English",
+          "network": {
+            "id": 35,
+            "name": "ITV1",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100013,
+        "url": "https://www.tvmaze.com/episodes/3100013/evening-report-2026-12-18",
+        "name": "Friday",
+        "season": 2026,
+        "number": 251,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:00",
+        "airstamp": "2026-12-18T19:00:00+00:00",
+        "runtime": 55,
+        "show": {
+          "id": 90013,
+          "url": "https://www.tvmaze.com/shows/90013/evening-report",
+          "name": "Evening Report",
+          "type": "News",
+          "language": "English",
+          "network": {
+            "id": 45,
+            "name": "Channel 4",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100014,
+        "url": "https://www.tvmaze.com/episodes/3100014/build-it-small-6x5",
+        "name": "The Boathouse",
+        "season": 6,
+        "number": 5,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "20:00",
+        "airstamp": "2026-12-18T20:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90014,
+          "url": "https://www.tvmaze.com/shows/90014/build-it-small",
+          "name": "Build It Small",
+          "type": "Reality",
+          "language": "English",
+          "network": {
+            "id": 45,
+            "name": "Channel 4",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100015,
+        "url": "https://www.tvmaze.com/episodes/3100015/last-orders-2x6",
+        "name": "Lock-In",
+        "season": 2,
+        "number": 6,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "21:00",
+        "airstamp": "2026-12-18T21:00:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90015,
+          "url": "https://www.tvmaze.com/shows/90015/last-orders",
+          "name": "Last Orders",
+          "type": "Scripted",
+          "language": "English",
+          "network": {
+            "id": 45,
+            "name": "Channel 4",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100016,
+        "url": "https://www.tvmaze.com/episodes/3100016/stand-up-friday-3x9",
+        "name": "Episode 9",
+        "season": 3,
+        "number": 9,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "22:00",
+        "airstamp": "2026-12-18T22:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90016,
+          "url": "https://www.tvmaze.com/shows/90016/stand-up-friday",
+          "name": "Stand-Up Friday",
+          "type": "Variety",
+          "language": "English",
+          "network": {
+            "id": 45,
+            "name": "Channel 4",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100017,
+        "url": "https://www.tvmaze.com/episodes/3100017/garden-diaries-9x20",
+        "name": "Winter Pots",
+        "season": 9,
+        "number": 20,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:00",
+        "airstamp": "2026-12-18T19:00:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90017,
+          "url": "https://www.tvmaze.com/shows/90017/garden-diaries",
+          "name": "Garden Diaries",
+          "type": "Documentary",
+          "language": "English",
+          "network": {
+            "id": 37,
+            "name": "BBC Two",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100018,
+        "url": "https://www.tvmaze.com/episodes/3100018/quiz-club-4x18",
+        "name": "Semi-Final 2",
+        "season": 4,
+        "number": 18,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "20:00",
+        "airstamp": "2026-12-18T20:00:00+00:00",
+        "runtime": 30,
+        "show": {
+          "id": 90018,
+          "url": "https://www.tvmaze.com/shows/90018/quiz-club",
+          "name": "Quiz Club",
+          "type": "Game Show",
+          "language": "English",
+          "network": {
+            "id": 37,
+            "name": "BBC Two",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100019,
+        "url": "https://www.tvmaze.com/episodes/3100019/winter-coast-1x2",
+        "name": "The Islands",
+        "season": 1,
+        "number": 2,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "20:30",
+        "airstamp": "2026-12-18T20:30:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90019,
+          "url": "https://www.tvmaze.com/shows/90019/winter-coast",
+          "name": "Winter Coast",
+          "type": "Documentary",
+          "language": "English",
+          "network": {
+            "id": 37,
+            "name": "BBC Two",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100020,
+        "url": "https://www.tvmaze.com/episodes/3100020/late-review-2026-12-18",
+        "name": "Friday",
+        "season": 2026,
+        "number": 40,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "22:00",
+        "airstamp": "2026-12-18T22:00:00+00:00",
+        "runtime": 40,
+        "show": {
+          "id": 90020,
+          "url": "https://www.tvmaze.com/shows/90020/late-review",
+          "name": "Late Review",
+          "type": "Talk Show",
+          "language": "English",
+          "network": {
+            "id": 37,
+            "name": "BBC Two",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100021,
+        "url": "https://www.tvmaze.com/episodes/3100021/rail-journeys-2x7",
+        "name": "The Far North",
+        "season": 2,
+        "number": 7,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "19:00",
+        "airstamp": "2026-12-18T19:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90021,
+          "url": "https://www.tvmaze.com/shows/90021/rail-journeys",
+          "name": "Rail Journeys",
+          "type": "Documentary",
+          "language": "English",
+          "network": {
+            "id": 135,
+            "name": "Channel 5",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100022,
+        "url": "https://www.tvmaze.com/episodes/3100022/castle-secrets-3x3",
+        "name": "The Hidden Stair",
+        "season": 3,
+        "number": 3,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "20:00",
+        "airstamp": "2026-12-18T20:00:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90022,
+          "url": "https://www.tvmaze.com/shows/90022/castle-secrets",
+          "name": "Castle Secrets",
+          "type": "Documentary",
+          "language": "English",
+          "network": {
+            "id": 135,
+            "name": "Channel 5",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100023,
+        "url": "https://www.tvmaze.com/episodes/3100023/friday-film-2026-12-18",
+        "name": "The Long Road Home",
+        "season": 2026,
+        "number": 51,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "21:00",
+        "airstamp": "2026-12-18T21:00:00+00:00",
+        "runtime": 120,
+        "show": {
+          "id": 90023,
+          "url": "https://www.tvmaze.com/shows/90023/friday-film",
+          "name": "Friday Film",
+          "type": "Scripted",
+          "language": "English",
+          "network": {
+            "id": 135,
+            "name": "Channel 5",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      },
+      {
+        "id": 3100024,
+        "url": "https://www.tvmaze.com/episodes/3100024/night-shift-radio-2026-12-18",
+        "name": "Friday",
+        "season": 2026,
+        "number": 99,
+        "type": "regular",
+        "airdate": "2026-12-18",
+        "airtime": "23:30",
+        "airstamp": "2026-12-18T23:30:00+00:00",
+        "runtime": 60,
+        "show": {
+          "id": 90024,
+          "url": "https://www.tvmaze.com/shows/90024/night-shift",
+          "name": "Night Shift",
+          "type": "Talk Show",
+          "language": "English",
+          "network": {
+            "id": 12,
+            "name": "BBC One",
+            "country": { "name": "United Kingdom", "code": "GB", "timezone": "Europe/London" }
+          },
+          "webChannel": null
+        }
+      }
+    ]
+  },
+  "states": [
+    { "name": "Before prime time", "taps": [] },
+    { "name": "During prime time", "now": "2026-12-18T20:15:00", "taps": [] },
+    { "name": "After refresh", "now": "2026-12-18T21:50:00", "taps": ["refresh"] },
+    { "name": "All over", "now": "2026-12-18T23:55:00", "taps": [] },
+    {
+      "name": "Nothing listed",
+      "replies": { "https://api.tvmaze.com/schedule?country=GB*": [] },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

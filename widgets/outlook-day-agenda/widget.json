@@ -1,0 +1,33 @@
+{
+  "name": "Outlook Day Agenda",
+  "prompt": "Today's Outlook events in order, read only, with the one under way marked Now, and Today and Tomorrow buttons. A tap on an event opens it in Outlook.",
+  "hosts": ["outlook.office365.com", "outlook.office.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Microsoft 365", "tools": ["outlook_calendar_search"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 15 }
+  ],
+  "about": {
+    "summary": "What is left of your day in Outlook, each event with its time, and tomorrow a tap away.",
+    "tags": ["calendar", "work"],
+    "sizes": {
+      "small": "Events left today and the next one with its time and place.",
+      "medium": "Today and Tomorrow tabs and the day's events with their start times.",
+      "large": "Each event with a blue bar, its time and its place.",
+      "extraLarge": "Adds the day as a ruler from 8 AM to 8 PM with each event on it.",
+      "lockScreen": "Events left today, the next event, or one line. Titles hide when locked."
+    },
+    "setup": [
+      {
+        "name": "MAX_EVENTS",
+        "default": "30",
+        "about": "How many events one load reads, today and tomorrow together."
+      },
+      { "name": "FROM_HOUR", "default": "8", "about": "Hour the day ruler starts in extra large." },
+      { "name": "TO_HOUR", "default": "20", "about": "Hour the day ruler ends in extra large." }
+    ],
+    "data": "Reads today's and tomorrow's events from Outlook through the Microsoft 365 connector every 30 minutes. It changes nothing. A tap on an event opens it in Outlook."
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "now": "2026-12-18T17:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://www.thecocktaildb.com/api/json/v1/1/filter.php?a=Non_Alcoholic": {
+      "drinks": [
+        { "strDrink": "Afterglow", "strDrinkThumb": null, "idDrink": "12560" },
+        { "strDrink": "Alice Cocktail", "strDrinkThumb": null, "idDrink": "12562" },
+        { "strDrink": "Apello", "strDrinkThumb": null, "idDrink": "12572" },
+        { "strDrink": "Orangeade", "strDrinkThumb": null, "idDrink": "12618" },
+        { "strDrink": "Rail Splitter", "strDrinkThumb": null, "idDrink": "12630" },
+        { "strDrink": "Fruit Cooler", "strDrinkThumb": null, "idDrink": "12710" }
+      ]
+    },
+    "https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12560": {
+      "drinks": [
+        {
+          "idDrink": "12560",
+          "strDrink": "Afterglow",
+          "strCategory": "Cocktail",
+          "strAlcoholic": "Non alcoholic",
+          "strGlass": "Highball glass",
+          "strInstructions": "Mix. Serve over ice.",
+          "strDrinkThumb": null,
+          "strIngredient1": "Grenadine",
+          "strIngredient2": "Orange juice",
+          "strIngredient3": "Pineapple juice",
+          "strIngredient4": null,
+          "strMeasure1": "1 part ",
+          "strMeasure2": "4 parts ",
+          "strMeasure3": "4 parts ",
+          "strMeasure4": null
+        }
+      ]
+    },
+    "https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12562": {
+      "drinks": [
+        {
+          "idDrink": "12562",
+          "strDrink": "Alice Cocktail",
+          "strCategory": "Cocktail",
+          "strAlcoholic": "Non alcoholic",
+          "strGlass": "Cocktail glass",
+          "strInstructions": "Shake well with ice and strain into a cocktail glass.",
+          "strDrinkThumb": null,
+          "strIngredient1": "Grenadine",
+          "strIngredient2": "Orange juice",
+          "strIngredient3": "Pineapple juice",
+          "strIngredient4": "Cream",
+          "strIngredient5": null,
+          "strMeasure1": "1 tsp ",
+          "strMeasure2": "1 oz ",
+          "strMeasure3": "1 oz ",
+          "strMeasure4": "1 oz ",
+          "strMeasure5": null
+        }
+      ]
+    },
+    "https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12572": {
+      "drinks": [
+        {
+          "idDrink": "12572",
+          "strDrink": "Apello",
+          "strCategory": "Other / Unknown",
+          "strAlcoholic": "Non alcoholic",
+          "strGlass": "Collins glass",
+          "strInstructions": "Stir the juices together in a glass with ice. Garnish with a cherry.",
+          "strDrinkThumb": null,
+          "strIngredient1": "Orange juice",
+          "strIngredient2": "Grapefruit juice",
+          "strIngredient3": "Apple juice",
+          "strIngredient4": "Maraschino cherry",
+          "strIngredient5": null,
+          "strMeasure1": "4 cl ",
+          "strMeasure2": "3 cl ",
+          "strMeasure3": "1 cl ",
+          "strMeasure4": "1 ",
+          "strMeasure5": null
+        }
+      ]
+    },
+    "https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12618": {
+      "drinks": [
+        {
+          "idDrink": "12618",
+          "strDrink": "Orangeade",
+          "strCategory": "Cocktail",
+          "strAlcoholic": "Non alcoholic",
+          "strGlass": "Highball glass",
+          "strInstructions": "Put the juices and syrup in a tall glass with ice, top up with soda water and stir gently.",
+          "strDrinkThumb": "https://www.thecocktaildb.com/images/media/drink/sample-orangeade.jpg",
+          "strIngredient1": "Lemon juice",
+          "strIngredient2": "Orange juice",
+          "strIngredient3": "Sugar syrup",
+          "strIngredient4": "Soda water",
+          "strIngredient5": "Ice",
+          "strIngredient6": null,
+          "strMeasure1": "1 part ",
+          "strMeasure2": "2 parts ",
+          "strMeasure3": "1 tsp ",
+          "strMeasure4": "Top up ",
+          "strMeasure5": "",
+          "strMeasure6": null
+        }
+      ]
+    },
+    "https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12630": {
+      "drinks": [
+        {
+          "idDrink": "12630",
+          "strDrink": "Rail Splitter",
+          "strCategory": "Cocktail",
+          "strAlcoholic": "Non alcoholic",
+          "strGlass": "Highball glass",
+          "strInstructions": "Mix the syrup and lemon juice in a glass with ice. Fill with ginger ale.",
+          "strDrinkThumb": null,
+          "strIngredient1": "Sugar syrup",
+          "strIngredient2": "Lemon juice",
+          "strIngredient3": "Ginger ale",
+          "strIngredient4": null,
+          "strMeasure1": "2 oz ",
+          "strMeasure2": "Juice of 1 ",
+          "strMeasure3": "Fill with ",
+          "strMeasure4": null
+        }
+      ]
+    },
+    "https://www.thecocktaildb.com/api/json/v1/1/lookup.php?i=12710": {
+      "drinks": [
+        {
+          "idDrink": "12710",
+          "strDrink": "Fruit Cooler",
+          "strCategory": "Punch / Party Drink",
+          "strAlcoholic": "Non alcoholic",
+          "strGlass": "Highball glass",
+          "strInstructions": "Blend the fruit with the juice and ice until smooth. Top with sparkling water and a mint sprig.",
+          "strDrinkThumb": null,
+          "strIngredient1": "Strawberries",
+          "strIngredient2": "Apple juice",
+          "strIngredient3": "Lime juice",
+          "strIngredient4": "Sparkling water",
+          "strIngredient5": "Mint",
+          "strIngredient6": "Ice",
+          "strIngredient7": null,
+          "strMeasure1": "1 cup ",
+          "strMeasure2": "4 oz ",
+          "strMeasure3": "1 tbsp ",
+          "strMeasure4": "Top up ",
+          "strMeasure5": "1 sprig ",
+          "strMeasure6": "",
+          "strMeasure7": null
+        }
+      ]
+    }
+  },
+  "states": [
+    { "name": "Today's drink", "taps": [] },
+    { "name": "Another", "taps": ["another"] },
+    { "name": "Two more", "taps": ["another", "another"] },
+    { "name": "Next day", "now": "2026-12-19T17:40:00", "taps": [] },
+    {
+      "name": "Empty list",
+      "replies": { "https://www.thecocktaildb.com/api/json/v1/1/*": { "drinks": null } },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

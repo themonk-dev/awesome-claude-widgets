@@ -1,0 +1,44 @@
+{
+  "name": "Crypto Watchlist",
+  "prompt": "Up to 6 coins with their price, a small line and the change, with 24 hours and 7 days buttons. Tap a coin to open its page on CoinGecko. Uses CoinGecko's public prices, no key.",
+  "hosts": ["api.coingecko.com", "www.coingecko.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 15
+    }
+  ],
+  "about": {
+    "summary": "Your coins with their price, a small line and the change over 24 hours or 7 days.",
+    "tags": ["finance", "crypto"],
+    "sizes": {
+      "small": "One coin a page with its price and change.",
+      "medium": "Two coins a page with a line each, the period buttons and refresh.",
+      "large": "All six coins with their lines, the period buttons and refresh.",
+      "extraLarge": "Adds the best coin of the period and a bar for each coin's change.",
+      "lockScreen": "The first coin's price, three coins, or one line."
+    },
+    "setup": [
+      {
+        "name": "COINS",
+        "default": "bitcoin, ethereum, solana, ripple, cardano, dogecoin",
+        "about": "Up to 6 CoinGecko coin ids, the last part of a coin's page address."
+      },
+      {
+        "name": "CURRENCY",
+        "default": "usd",
+        "about": "The currency for prices, like eur or gbp."
+      },
+      {
+        "name": "STALE_MINUTES",
+        "default": "30",
+        "about": "Minutes before the widget shows how old the prices are."
+      }
+    ],
+    "data": "Prices come from CoinGecko's public markets list every 15 minutes, credited on the widget as CoinGecko asks. Nothing about you is sent."
+  }
+}

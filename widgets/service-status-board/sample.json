@@ -1,0 +1,176 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://discordstatus.com/api/v2/status.json": {
+      "page": {
+        "id": "sample01",
+        "name": "Discord",
+        "url": "https://discordstatus.com",
+        "time_zone": "Etc/UTC",
+        "updated_at": "2026-12-18T09:31:12.000Z"
+      },
+      "status": {
+        "indicator": "none",
+        "description": "All Systems Operational"
+      }
+    },
+    "https://www.githubstatus.com/api/v2/status.json": {
+      "page": {
+        "id": "sample02",
+        "name": "GitHub",
+        "url": "https://www.githubstatus.com",
+        "time_zone": "Etc/UTC",
+        "updated_at": "2026-12-18T09:22:40.000Z"
+      },
+      "status": {
+        "indicator": "minor",
+        "description": "Minor Service Outage"
+      }
+    },
+    "https://www.cloudflarestatus.com/api/v2/status.json": {
+      "page": {
+        "id": "sample03",
+        "name": "Cloudflare",
+        "url": "https://www.cloudflarestatus.com",
+        "time_zone": "Etc/UTC",
+        "updated_at": "2026-12-18T09:35:02.000Z"
+      },
+      "status": {
+        "indicator": "none",
+        "description": "All Systems Operational"
+      }
+    },
+    "https://status.npmjs.org/api/v2/status.json": {
+      "page": {
+        "id": "sample04",
+        "name": "npm",
+        "url": "https://status.npmjs.org",
+        "time_zone": "Etc/UTC",
+        "updated_at": "2026-12-18T08:58:19.000Z"
+      },
+      "status": {
+        "indicator": "none",
+        "description": "All Systems Operational"
+      }
+    },
+    "https://www.vercel-status.com/api/v2/status.json": {
+      "page": {
+        "id": "sample05",
+        "name": "Vercel",
+        "url": "https://www.vercel-status.com",
+        "time_zone": "Etc/UTC",
+        "updated_at": "2026-12-18T09:10:44.000Z"
+      },
+      "status": {
+        "indicator": "maintenance",
+        "description": "Service Under Maintenance"
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "One issue",
+      "taps": []
+    },
+    {
+      "name": "After refreshes",
+      "taps": ["refresh", "refresh", "refresh"]
+    },
+    {
+      "name": "All normal",
+      "replies": {
+        "https://discordstatus.com/api/v2/status.json": {
+          "page": {
+            "id": "sample01",
+            "name": "Discord",
+            "url": "https://discordstatus.com",
+            "time_zone": "Etc/UTC",
+            "updated_at": "2026-12-18T09:31:12.000Z"
+          },
+          "status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          }
+        },
+        "https://www.githubstatus.com/api/v2/status.json": {
+          "page": {
+            "id": "sample02",
+            "name": "GitHub",
+            "url": "https://www.githubstatus.com",
+            "time_zone": "Etc/UTC",
+            "updated_at": "2026-12-18T09:22:40.000Z"
+          },
+          "status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          }
+        },
+        "https://www.cloudflarestatus.com/api/v2/status.json": {
+          "page": {
+            "id": "sample03",
+            "name": "Cloudflare",
+            "url": "https://www.cloudflarestatus.com",
+            "time_zone": "Etc/UTC",
+            "updated_at": "2026-12-18T09:35:02.000Z"
+          },
+          "status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          }
+        },
+        "https://status.npmjs.org/api/v2/status.json": {
+          "page": {
+            "id": "sample04",
+            "name": "npm",
+            "url": "https://status.npmjs.org",
+            "time_zone": "Etc/UTC",
+            "updated_at": "2026-12-18T08:58:19.000Z"
+          },
+          "status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          }
+        },
+        "https://www.vercel-status.com/api/v2/status.json": {
+          "page": {
+            "id": "sample05",
+            "name": "Vercel",
+            "url": "https://www.vercel-status.com",
+            "time_zone": "Etc/UTC",
+            "updated_at": "2026-12-18T09:10:44.000Z"
+          },
+          "status": {
+            "indicator": "none",
+            "description": "All Systems Operational"
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Most pages silent",
+      "replies": {
+        "https://www.githubstatus.com/api/v2/status.json": {
+          "page": {
+            "id": "sample02",
+            "name": "GitHub",
+            "url": "https://www.githubstatus.com",
+            "time_zone": "Etc/UTC",
+            "updated_at": "2026-12-18T09:22:40.000Z"
+          },
+          "status": {
+            "indicator": "minor",
+            "description": "Minor Service Outage"
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

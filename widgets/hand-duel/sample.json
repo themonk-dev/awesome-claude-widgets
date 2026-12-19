@@ -1,0 +1,53 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New game", "taps": [] },
+    { "name": "Round played", "taps": [["play", { "hand": "rock" }]] },
+    {
+      "name": "A few rounds",
+      "taps": [
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }]
+      ]
+    },
+    {
+      "name": "Match over",
+      "taps": [
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "rock" }]
+      ]
+    },
+    {
+      "name": "Next match",
+      "taps": [
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "rock" }],
+        ["play", { "hand": "scissors" }],
+        ["play", { "hand": "paper" }],
+        ["play", { "hand": "rock" }],
+        "newMatch",
+        ["play", { "hand": "paper" }]
+      ]
+    }
+  ]
+}

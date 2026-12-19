@@ -1,0 +1,54 @@
+{
+  "name": "Fresh CVEs",
+  "prompt": "The newest CVEs for one product, OpenSSL by default, from CIRCL's open Vulnerability-Lookup: each with its score, level, date and a short summary, and a count of new ones in the last 30 days. A tap opens the CVE's page. The product is a constant at the top.",
+  "hosts": ["cve.circl.lu"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "The newest CVEs for a product you watch, with their scores and how many came out in the last 30 days.",
+    "tags": ["security", "developer"],
+    "sizes": {
+      "small": "New CVEs in the last 30 days and the newest one with its score.",
+      "medium": "The two newest CVEs with score, level and date, and Refresh.",
+      "large": "Adds a short summary to each CVE.",
+      "extraLarge": "Adds the count of new CVEs and how many are critical, high, medium and low.",
+      "lockScreen": "The newest score, the newest CVE, or the count of new ones."
+    },
+    "setup": [
+      {
+        "name": "VENDOR",
+        "default": "openssl",
+        "about": "Vendor as the CVE list writes it."
+      },
+      {
+        "name": "PRODUCT",
+        "default": "openssl",
+        "about": "Product as the CVE list writes it."
+      },
+      {
+        "name": "NAME",
+        "default": "OpenSSL",
+        "about": "Name to show."
+      },
+      {
+        "name": "NEW_DAYS",
+        "default": "30",
+        "about": "Days that count as new."
+      }
+    ],
+    "data": "Reads public CVE records from CIRCL's Vulnerability-Lookup, with no account. A tap opens the CVE there. Nothing else leaves your iPhone."
+  }
+}

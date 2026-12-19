@@ -1,0 +1,29 @@
+{
+  "name": "Sunscreen Timer",
+  "prompt": "The UV index where you are now and today's peak, with a tap that starts a 2 hour sunscreen reapply timer. Uses Open-Meteo with no key.",
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 120 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "How strong the sun is where you are, and a countdown to your next coat of sunscreen.",
+    "tags": ["health", "weather"],
+    "sizes": {
+      "small": "The UV now or the countdown, with Start.",
+      "medium": "The countdown and today's peak beside a ring filled to the UV out of 11, with Start and Stop.",
+      "large": "Adds the UV through the day as a line and the hours that need sunscreen.",
+      "extraLarge": "Adds the UV hour by hour as bars.",
+      "lockScreen": "A UV gauge or the countdown, the UV and peak, or one line.",
+      "controlCenter": "Starts the reapply timer."
+    },
+    "setup": [
+      { "name": "REAPPLY", "default": "120", "about": "Minutes between coats." },
+      { "name": "PROTECT", "default": "3", "about": "UV index from which sunscreen is advised." }
+    ],
+    "data": "Sends your location, rounded to 2 decimals, to Open-Meteo every 2 hours for the UV forecast. The timer stays on your iPhone. The widget cannot ring, so use the Clock app for an alert."
+  }
+}

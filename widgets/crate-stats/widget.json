@@ -1,0 +1,44 @@
+{
+  "name": "Crate Stats",
+  "prompt": "All-time downloads and the latest version of one Rust crate from crates.io, with recent daily downloads as columns. A tap opens the crate page. The crate is a constant at the top.",
+  "hosts": ["crates.io"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 180
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "All-time downloads and the latest version of one Rust crate, with daily downloads as columns.",
+    "tags": ["developer", "stats"],
+    "sizes": {
+      "small": "All-time downloads and the latest version.",
+      "medium": "Adds the last 7 days as columns.",
+      "large": "The last 14 days, downloads in the last 90 days and the number of versions.",
+      "extraLarge": "Adds the last 12 weeks and when the latest version came out.",
+      "lockScreen": "Downloads, the version, or one line."
+    },
+    "setup": [
+      {
+        "name": "CRATE",
+        "default": "serde",
+        "about": "The crate's name on crates.io."
+      },
+      {
+        "name": "USER_AGENT",
+        "default": "claude-widget-crate-stats",
+        "about": "Sent to crates.io with each request. Add your own contact, as crates.io asks."
+      }
+    ],
+    "data": "Reads public numbers from the crates.io API every 3 hours. crates.io asks for a contact in each request and may refuse requests without one, so add yours to USER_AGENT. Nothing else of yours is sent."
+  }
+}

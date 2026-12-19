@@ -1,0 +1,18 @@
+{
+  "now": "2026-12-18T21:52:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Wind-down", "taps": [] },
+    {
+      "name": "Two steps done",
+      "taps": [
+        ["toggle", { "name": "Screens off" }],
+        ["toggle", { "name": "Teeth" }]
+      ]
+    },
+    { "name": "All done", "taps": ["next", "next", "next", "next"] },
+    { "name": "Evening", "now": "2026-12-18T19:10:00", "taps": [] },
+    { "name": "After bedtime", "now": "2026-12-18T22:50:00", "taps": ["next"] },
+    { "name": "Started over", "taps": ["next", "reset"] }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Walk Minutes Log",
+  "prompt": "Tap +10 after a walk to log minutes, with Undo, and see this week's walking minutes against a weekly goal. The goal is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Minutes walked this week against a weekly goal, logged with one tap after each walk.",
+    "tags": ["health", "fitness"],
+    "sizes": {
+      "small": "Minutes this week in a ring, with Undo and Plus.",
+      "medium": "Minutes this week, each day as a column, a bar to the goal and the buttons.",
+      "large": "Adds bigger day columns and what is left to the goal.",
+      "extraLarge": "Adds the last 4 weeks as bars.",
+      "lockScreen": "A gauge, minutes over a bar, or one line.",
+      "controlCenter": "Adds 10 minutes."
+    },
+    "setup": [
+      { "name": "GOAL", "default": "150", "about": "Minutes of walking a week." },
+      { "name": "STEP", "default": "10", "about": "Minutes one tap adds." }
+    ],
+    "data": "Nothing leaves your iPhone. Minutes stay in the widget's own state for 6 weeks."
+  }
+}

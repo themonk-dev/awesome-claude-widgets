@@ -1,0 +1,29 @@
+{
+  "name": "Bedtime Story Seed",
+  "prompt": "Claude starts a two-line bedtime story each day with a hero and a place, using my child's favorite things. A Next twist button adds one more gentle line up to six, and New story starts again.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "A gentle bedtime story Claude starts each day, one twist at a time, with your child's favorite things.",
+    "tags": ["family", "kids"],
+    "sizes": {
+      "small": "The hero and one line at a time. A tap opens the widget in Claude.",
+      "medium": "One numbered line at a time with a round button for Next twist or New story.",
+      "large": "The hero, the place, how far the story is and the newest lines, with New story and Next twist.",
+      "extraLarge": "More lines in bigger type, and the favorite things the story is made with."
+    },
+    "setup": [
+      {
+        "name": "FAVORITES",
+        "default": "a sleepy fox, lighthouses, pancakes, the moon",
+        "about": "Things your child loves. Claude brings one or two into each story."
+      },
+      { "name": "MAX_LINES", "default": "6", "about": "Lines in a story." },
+      { "name": "ASK_MAX", "default": "20", "about": "Asks to Claude a day." }
+    ],
+    "data": "Claude writes the story inside the widget. If Claude has no answer, one of three built-in stories is shown. Nothing else leaves your iPhone."
+  }
+}

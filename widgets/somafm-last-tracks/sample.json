@@ -1,0 +1,137 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://somafm.com/songs/groovesalad.json": {
+      "songs": [
+        {
+          "title": "Low Tide Static",
+          "artist": "Marine Layer",
+          "album": "Fog Season",
+          "albumart": "",
+          "date": "1797586680"
+        },
+        {
+          "title": "Paper Lanterns",
+          "artist": "Kiro Wells",
+          "album": "Night Market",
+          "albumart": "",
+          "date": "1797586440"
+        },
+        {
+          "title": "Slow Orbit",
+          "artist": "The Hollow Fields",
+          "album": "Satellites",
+          "albumart": "",
+          "date": "1797586140"
+        },
+        {
+          "title": "Velvet Hum",
+          "artist": "Ana Sorrel",
+          "album": "Warm Circuits",
+          "albumart": "",
+          "date": "1797585900"
+        },
+        {
+          "title": "Afterglow Drive",
+          "artist": "Northline",
+          "album": "Coastline",
+          "albumart": "",
+          "date": "1797585600"
+        },
+        {
+          "title": "Breathing Room",
+          "artist": "Mosaic Tapes",
+          "album": "Breathing Room",
+          "albumart": "",
+          "date": "1797585240"
+        },
+        {
+          "title": "Cloud Library",
+          "artist": "Fen Atlas",
+          "album": "Archive",
+          "albumart": "",
+          "date": "1797584940"
+        },
+        {
+          "title": "Soft Machines",
+          "artist": "Delta Bloom",
+          "album": "",
+          "albumart": "",
+          "date": "1797584580"
+        },
+        {
+          "title": "Glass Garden",
+          "artist": "Ilo Marsh",
+          "album": "Greenhouse",
+          "albumart": "",
+          "date": "1797584280"
+        },
+        {
+          "title": "Morning Ferry",
+          "artist": "The Quiet Harbour",
+          "album": "Crossings",
+          "albumart": "",
+          "date": "1797583920"
+        }
+      ]
+    },
+    "https://somafm.com/songs/dronezone.json": {
+      "songs": [
+        {
+          "title": "Deep Field",
+          "artist": "Orbital Choir",
+          "album": "Telescope",
+          "albumart": "",
+          "date": "1797586440"
+        },
+        {
+          "title": "Ice Shelf",
+          "artist": "Polar Rooms",
+          "album": "Antarctic Hours",
+          "albumart": "",
+          "date": "1797585600"
+        },
+        {
+          "title": "Long Exposure",
+          "artist": "Lumen Drift",
+          "album": "Night Plates",
+          "albumart": "",
+          "date": "1797584580"
+        },
+        {
+          "title": "Salt Flats",
+          "artist": "Wide Open",
+          "album": "Horizons",
+          "albumart": "",
+          "date": "1797583560"
+        },
+        {
+          "title": "Underground River",
+          "artist": "Cave Echo",
+          "album": "Strata",
+          "albumart": "",
+          "date": "1797582480"
+        },
+        {
+          "title": "Quiet Signal",
+          "artist": "Monolith Radio",
+          "album": "",
+          "albumart": "",
+          "date": "1797581400"
+        }
+      ]
+    }
+  },
+  "states": [
+    { "name": "Groove Salad", "taps": [] },
+    { "name": "Drone Zone", "taps": [["station", { "value": "dronezone" }]] },
+    { "name": "Refreshed", "taps": ["refresh"] },
+    {
+      "name": "No songs yet",
+      "replies": { "https://somafm.com/songs/*": { "songs": [] } },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

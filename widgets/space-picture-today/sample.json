@@ -1,0 +1,137 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.spaceflightnewsapi.net/v4/articles/?limit=10": {
+      "count": 30412,
+      "results": [
+        {
+          "id": 90001,
+          "title": "Weather satellite lifts off on a winter launch from the coast",
+          "url": "https://example.org/news/weather-satellite-launch",
+          "image_url": "https://example.org/img/launch.jpg",
+          "news_site": "Sample Space Wire",
+          "summary": "A made-up story for the catalog sample.",
+          "published_at": "2026-12-18T08:55:00Z"
+        },
+        {
+          "id": 90002,
+          "title": "Telescope shows a spiral galaxy up close",
+          "url": "https://www.nasa.gov/sample/spiral-galaxy-image",
+          "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/sample-spiral.jpg",
+          "news_site": "NASA",
+          "summary": "The picture took many hours of light from a far galaxy. A made-up summary for the sample. It shows dark dust lanes and bright young star clusters.",
+          "published_at": "2026-12-18T07:30:00Z"
+        },
+        {
+          "id": 90003,
+          "title": "Crew finishes a six hour spacewalk to swap station batteries",
+          "url": "https://spacenews.com/sample-spacewalk",
+          "image_url": "https://spacenews.com/wp-content/uploads/sample-spacewalk.jpg",
+          "news_site": "SpaceNews",
+          "summary": "A made-up story.",
+          "published_at": "2026-12-18T05:10:00Z"
+        },
+        {
+          "id": 90004,
+          "title": "Lunar lander team picks a landing site near the south pole",
+          "url": "https://www.esa.int/sample/lunar-site",
+          "image_url": "https://www.esa.int/var/esa/storage/images/sample-moon.jpg",
+          "news_site": "ESA",
+          "summary": "A made-up story.",
+          "published_at": "2026-12-17T22:00:00Z"
+        },
+        {
+          "id": 90005,
+          "title": "Reusable booster flies its twentieth mission and lands again",
+          "url": "https://spaceflightnow.com/sample/booster-twenty",
+          "image_url": "https://spaceflightnow.com/wp-content/uploads/sample-booster.jpg",
+          "news_site": "Spaceflight Now",
+          "summary": "A made-up story.",
+          "published_at": "2026-12-17T19:45:00Z"
+        },
+        {
+          "id": 90006,
+          "title": "Mars rover drives past a field of layered rocks",
+          "url": "https://www.jpl.nasa.gov/sample/rover-rocks",
+          "image_url": "https://www.jpl.nasa.gov/sample/rover.jpg",
+          "news_site": "NASA",
+          "summary": "A made-up story.",
+          "published_at": "2026-12-17T16:20:00Z"
+        },
+        {
+          "id": 90007,
+          "title": "Small satellite maker opens a second factory",
+          "url": "https://europeanspaceflight.com/sample-factory",
+          "image_url": "https://europeanspaceflight.com/wp-content/uploads/sample-factory.jpg",
+          "news_site": "European Spaceflight",
+          "summary": "A made-up story.",
+          "published_at": "2026-12-17T12:00:00Z"
+        },
+        {
+          "id": 90008,
+          "title": "Astronomers spot a comet that may be bright in spring",
+          "url": "https://www.universetoday.com/sample-comet",
+          "image_url": "https://www.universetoday.com/wp-content/uploads/sample-comet.jpg",
+          "news_site": "Universe Today",
+          "summary": "A made-up story.",
+          "published_at": "2026-12-17T09:30:00Z"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Top story",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No known site",
+      "replies": {
+        "https://api.spaceflightnewsapi.net/v4/articles/?limit=10": {
+          "count": 2,
+          "results": [
+            {
+              "id": 90001,
+              "title": "Weather satellite lifts off on a winter launch from the coast",
+              "url": "https://example.org/news/weather-satellite-launch",
+              "image_url": "https://example.org/img/launch.jpg",
+              "news_site": "Sample Space Wire",
+              "summary": "A made-up story for the catalog sample.",
+              "published_at": "2026-12-18T08:55:00Z"
+            },
+            {
+              "id": 90008,
+              "title": "Astronomers spot a comet that may be bright in spring",
+              "url": "https://www.universetoday.com/sample-comet",
+              "image_url": "https://www.universetoday.com/wp-content/uploads/sample-comet.jpg",
+              "news_site": "Universe Today",
+              "summary": "A made-up story.",
+              "published_at": "2026-12-17T09:30:00Z"
+            }
+          ]
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Empty feed",
+      "replies": {
+        "https://api.spaceflightnewsapi.net/v4/articles/?limit=10": {
+          "count": 0,
+          "results": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.tfl.gov.uk/Line/Mode/tube/Status": [
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "bakerloo",
+        "name": "Bakerloo",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "central",
+        "name": "Central",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "lineId": "central",
+            "statusSeverity": 9,
+            "statusSeverityDescription": "Minor Delays",
+            "reason": "Central Line: Minor delays due to train cancellations. ",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "circle",
+        "name": "Circle",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "district",
+        "name": "District",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "hammersmith-city",
+        "name": "Hammersmith & City",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "jubilee",
+        "name": "Jubilee",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "metropolitan",
+        "name": "Metropolitan",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "northern",
+        "name": "Northern",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "piccadilly",
+        "name": "Piccadilly",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "lineId": "piccadilly",
+            "statusSeverity": 6,
+            "statusSeverityDescription": "Severe Delays",
+            "reason": "Piccadilly Line: Severe delays between Acton Town and Heathrow while we fix a signal failure. ",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "victoria",
+        "name": "Victoria",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      },
+      {
+        "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+        "id": "waterloo-city",
+        "name": "Waterloo & City",
+        "modeName": "tube",
+        "disruptions": [],
+        "created": "2026-12-10T14:18:22.62Z",
+        "modified": "2026-12-10T14:18:22.62Z",
+        "lineStatuses": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+            "id": 0,
+            "statusSeverity": 10,
+            "statusSeverityDescription": "Good Service",
+            "created": "0001-01-01T00:00:00",
+            "validityPeriods": []
+          }
+        ],
+        "routeSections": [],
+        "serviceTypes": [],
+        "crowding": {}
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Some delays",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Good service",
+      "replies": {
+        "https://api.tfl.gov.uk/Line/Mode/tube/Status": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "bakerloo",
+            "name": "Bakerloo",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "central",
+            "name": "Central",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "circle",
+            "name": "Circle",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "district",
+            "name": "District",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "hammersmith-city",
+            "name": "Hammersmith & City",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "jubilee",
+            "name": "Jubilee",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "metropolitan",
+            "name": "Metropolitan",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "northern",
+            "name": "Northern",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "piccadilly",
+            "name": "Piccadilly",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "victoria",
+            "name": "Victoria",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "waterloo-city",
+            "name": "Waterloo & City",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 10,
+                "statusSeverityDescription": "Good Service"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          }
+        ]
+      },
+      "taps": []
+    },
+    {
+      "name": "Closed at night",
+      "now": "2026-12-19T01:30:00",
+      "replies": {
+        "https://api.tfl.gov.uk/Line/Mode/tube/Status": [
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "bakerloo",
+            "name": "Bakerloo",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "central",
+            "name": "Central",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "circle",
+            "name": "Circle",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "district",
+            "name": "District",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "hammersmith-city",
+            "name": "Hammersmith & City",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "jubilee",
+            "name": "Jubilee",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "metropolitan",
+            "name": "Metropolitan",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "northern",
+            "name": "Northern",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "piccadilly",
+            "name": "Piccadilly",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "victoria",
+            "name": "Victoria",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          },
+          {
+            "$type": "Tfl.Api.Presentation.Entities.Line, Tfl.Api.Presentation.Entities",
+            "id": "waterloo-city",
+            "name": "Waterloo & City",
+            "modeName": "tube",
+            "disruptions": [],
+            "created": "2026-12-10T14:18:22.62Z",
+            "modified": "2026-12-10T14:18:22.62Z",
+            "lineStatuses": [
+              {
+                "statusSeverity": 20,
+                "statusSeverityDescription": "Service Closed"
+              }
+            ],
+            "routeSections": [],
+            "serviceTypes": [],
+            "crowding": {}
+          }
+        ]
+      },
+      "taps": []
+    },
+    {
+      "name": "No lines",
+      "replies": {
+        "https://api.tfl.gov.uk/Line/Mode/tube/Status": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

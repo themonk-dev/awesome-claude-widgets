@@ -1,0 +1,42 @@
+{
+  "name": "Newsletter Inbox",
+  "prompt": "How many newsletters wait unread in Gmail, found by a label or senders, and the newest subjects with sender and age. A tap on a subject opens it in Gmail, and Mark all read takes the unread mark off the loaded ones.",
+  "hosts": ["mail.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "Gmail",
+    "tools": ["search_threads", "unlabel_thread"]
+  },
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 15
+    }
+  ],
+  "about": {
+    "summary": "How many newsletters wait unread in Gmail, with the newest subjects and Mark all read.",
+    "tags": ["mail", "reading"],
+    "sizes": {
+      "small": "The unread count and the newest issue with its sender and age.",
+      "medium": "Two issues with the sender's initial, and Mark all read.",
+      "large": "The count, Mark all read and the four newest issues.",
+      "extraLarge": "Adds unread by day: today, yesterday and earlier.",
+      "lockScreen": "The count, the count with the newest subject, or one line."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "label:newsletters is:unread",
+        "about": "The Gmail search for your newsletters, by a label or by senders."
+      },
+      {
+        "name": "MAX",
+        "default": "8",
+        "about": "Threads one load reads."
+      }
+    ],
+    "data": "Searches your Gmail through the Gmail connector every 15 minutes. Mark all read takes the unread label off the loaded issues, up to 8. Subjects hide on a locked iPhone."
+  }
+}

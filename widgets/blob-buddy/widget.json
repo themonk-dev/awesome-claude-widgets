@@ -1,0 +1,31 @@
+{
+  "name": "Blob Buddy",
+  "prompt": "A desk pet, a simple blob drawn with shapes, to feed, play with and put to sleep. Its food, fun and energy run down over the hours and its mood shifts through the day. Feed, Play and Sleep buttons.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }],
+  "about": {
+    "summary": "A small blob that lives on your Home Screen. Feed it, play with it and put it to bed.",
+    "tags": ["game", "pet", "fun"],
+    "sizes": {
+      "small": "The blob and its mood, with Feed and Play, or Sleep when it is late.",
+      "medium": "Adds its food, fun and energy as small bars, and all three buttons.",
+      "large": "The blob, its mood and the three needs as bars.",
+      "extraLarge": "Adds its day by mood, then its diary once it has a few entries.",
+      "lockScreen": "A gauge of its lowest need, its mood and needs, or one line.",
+      "controlCenter": "Feeds the blob."
+    },
+    "setup": [
+      { "name": "HOURS_PER_FOOD", "default": "3", "about": "Hours one point of food lasts." },
+      { "name": "HOURS_PER_FUN", "default": "4", "about": "Hours one point of fun lasts." },
+      {
+        "name": "HOURS_PER_ENERGY",
+        "default": "5",
+        "about": "Hours one point of energy lasts while awake. Sleep gives back one an hour."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The blob lives in the widget's own state."
+  }
+}

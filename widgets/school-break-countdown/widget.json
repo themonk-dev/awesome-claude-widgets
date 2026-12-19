@@ -1,0 +1,31 @@
+{
+  "name": "School Break Countdown",
+  "prompt": "Days to the next school holiday for one region, from openholidaysapi.org, with a ring of the term gone. A button switches between this break and the next; larger sizes list the breaks to come and the year ahead. The region is a constant at the top.",
+  "hosts": ["openholidaysapi.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 720 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Days to the next school break for one region, with a ring of the term gone.",
+    "tags": ["family", "kids", "countdown"],
+    "sizes": {
+      "small": "The next break and days to go, with a button for the break after.",
+      "medium": "Adds a ring of the term gone and the break's dates.",
+      "large": "Adds the breaks to come with their dates.",
+      "extraLarge": "Adds the next 12 months with each break marked.",
+      "lockScreen": "Days to go in a gauge, the break and its dates, or one line."
+    },
+    "setup": [
+      {
+        "name": "REGION",
+        "default": "Berlin, DE-BE",
+        "about": "Country code, region code and a short name, for a region openholidaysapi.org covers."
+      }
+    ],
+    "data": "Reads public school holidays for your region from openholidaysapi.org twice a day. Only the region codes and dates are sent."
+  }
+}

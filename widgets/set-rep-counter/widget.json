@@ -1,0 +1,33 @@
+{
+  "name": "Set and Rep Counter",
+  "prompt": "Today's lift, the set you are on and your reps against the target in a ring, then a live rest timer. A plus adds a rep; Set done logs the set and starts a 90 second rest; Next lift moves on; Undo takes back the last tap. The workout plan is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Counts your reps and sets through today's lifts, with a live rest timer between sets.",
+    "tags": ["fitness", "workout"],
+    "sizes": {
+      "small": "The lift, your reps or the rest timer, a dot per set, Set done and a plus.",
+      "medium": "Adds a ring for the reps and Undo.",
+      "large": "Adds the whole plan with a mark per lift.",
+      "extraLarge": "Adds today's sets and reps as bars.",
+      "lockScreen": "A gauge of reps, the set or rest, or one line.",
+      "controlCenter": "Logs a set, then moves to the next lift."
+    },
+    "setup": [
+      {
+        "name": "PLAN",
+        "default": "Squat 4x8, Bench press 4x8, Barbell row 3x10, Overhead press 3x10",
+        "about": "Each lift with its sets and reps per set."
+      },
+      { "name": "REST", "default": "90", "about": "Rest between sets, in seconds." }
+    ],
+    "data": "Nothing leaves your iPhone. Today's sets stay in the widget's own state and start over each day."
+  }
+}

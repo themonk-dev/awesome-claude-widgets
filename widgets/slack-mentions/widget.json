@@ -1,0 +1,33 @@
+{
+  "name": "Slack Mentions",
+  "prompt": "The latest Slack messages that mention me or are sent to me, each with sender, channel or DM, age and a preview. A tap on a row opens it in Slack, and a refresh button reloads.",
+  "hosts": ["example.slack.com", "slack.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Slack", "tools": ["slack_search_public_and_private"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "The latest Slack messages that mention you or are sent to you, newest first.",
+    "tags": ["work", "chat"],
+    "sizes": {
+      "small": "Who wrote the newest message, where and how long ago.",
+      "medium": "The newest message with a three line preview.",
+      "large": "Four messages with a two line preview each.",
+      "extraLarge": "Adds how many are mentions and how many are direct messages.",
+      "lockScreen": "The newest one's age, who and where, or one line."
+    },
+    "setup": [
+      {
+        "name": "WORKSPACE",
+        "default": "example.slack.com",
+        "about": "Your workspace address, as in a message link. Put it in hosts too."
+      },
+      {
+        "name": "QUERY",
+        "default": "to:me",
+        "about": "The Slack search. Narrow it with a channel, as to:me in:#design."
+      }
+    ],
+    "data": "Searches your Slack through the Slack connector every 15 minutes. A tap opens the message in Slack. Names and previews hide on a locked iPhone."
+  }
+}

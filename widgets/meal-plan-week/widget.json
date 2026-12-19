@@ -1,0 +1,47 @@
+{
+  "name": "Meal Plan Week",
+  "prompt": "This week's dinners from my Google Sheet, one row a day with the dinner, a recipe link and who cooks. Today is marked, and a tap on a day opens its recipe.",
+  "hosts": [
+    "docs.google.com",
+    "www.bbcgoodfood.com",
+    "www.allrecipes.com",
+    "cooking.nytimes.com",
+    "www.seriouseats.com"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Sheets", "tools": ["get_values"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "What's for dinner tonight and the rest of the week, from your own Google Sheet.",
+    "tags": ["food", "cooking", "family"],
+    "sizes": {
+      "small": "One day a page from tonight on, with a Recipe button.",
+      "medium": "The days from tonight on, two a page, with who cooks.",
+      "large": "The whole week from Monday, five days a page.",
+      "extraLarge": "Adds tonight's dinner big, nights planned and who cooks how often.",
+      "lockScreen": "Tonight's dinner, with who cooks, or in one line."
+    },
+    "setup": [
+      {
+        "name": "SHEET",
+        "default": "a made-up id",
+        "about": "Your sheet's id, the long part of its address after /d/."
+      },
+      {
+        "name": "RANGE",
+        "default": "'Dinners'!A2:D8",
+        "about": "One row a day: the day, the dinner, a recipe link and who cooks."
+      },
+      {
+        "name": "RECIPE_SITES",
+        "default": "BBC Good Food, Allrecipes, NYT Cooking, Serious Eats",
+        "about": "Sites a recipe link may open. Add a site to hosts too. Other links open the sheet."
+      }
+    ],
+    "data": "Reads the week through the Google Sheets connector once an hour. Only the day, dinner, link and cook are kept. A tap opens the recipe site or your sheet."
+  }
+}

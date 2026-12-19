@@ -1,0 +1,40 @@
+{
+  "name": "Journey Progress",
+  "prompt": "A live bar from departure to arrival for a train, from the stops and times set as constants, with the next stop and a countdown in the last hour. Runs the same times every day, or on one date. Track opens the booking or live tracking page.",
+  "hosts": ["www.nationalrail.co.uk"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 15 }],
+  "about": {
+    "summary": "A live bar from departure to arrival for a train, with the next stop and time to arrival.",
+    "tags": ["travel", "transit", "commute"],
+    "sizes": {
+      "small": "When it leaves or arrives, the bar and both times.",
+      "medium": "Adds the two ends, the next stop and Track.",
+      "large": "Adds every stop with its time, passed ones ticked.",
+      "extraLarge": "Adds when it leaves, when it arrives and how long it takes.",
+      "lockScreen": "A gauge, the next stop over a bar, or one line."
+    },
+    "setup": [
+      {
+        "name": "STOPS",
+        "default": "London King's Cross 09:00 to Edinburgh 13:20",
+        "about": "Each stop with its local time, 24 hour, first to last."
+      },
+      { "name": "FROM", "default": "London", "about": "Short name for the start." },
+      { "name": "TO", "default": "Edinburgh", "about": "Short name for the end." },
+      {
+        "name": "DATE",
+        "default": "Every day",
+        "about": "A date as YYYY-MM-DD for one trip, or empty to run the times daily."
+      },
+      {
+        "name": "LINK",
+        "default": "National Rail",
+        "about": "Your booking or live tracking page. Add its host to widget.json."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The times come from the widget itself, and Track only opens your tracking page."
+  }
+}

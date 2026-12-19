@@ -1,0 +1,33 @@
+{
+  "name": "Box Breathing Guide",
+  "prompt": "A tap starts 4 rounds of box breathing: in 4, hold 4, out 4, hold 4 seconds, with the step word and a live timer for each step, and Stop. A square whose sides are the steps shows where I am. Larger sizes show the steps and sessions over the last 7 days.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Guided box breathing: tap Start for rounds of in, hold, out, hold, with a live timer for each step.",
+    "tags": ["health", "calm"],
+    "sizes": {
+      "small": "The step, its timer and a small box, with Start or Stop.",
+      "medium": "The step in big type, a bar per round, and the box with the seconds left.",
+      "large": "Adds the steps as tiles, the one now tinted.",
+      "extraLarge": "Adds sessions over the last 7 days, or how it works before the first one.",
+      "lockScreen": "The step and seconds left, or sessions today.",
+      "controlCenter": "Starts a session, or stops one."
+    },
+    "setup": [
+      {
+        "name": "STEPS",
+        "default": "Inhale 4, Hold 4, Exhale 4, Hold 4",
+        "about": "Each step and its seconds. For 4-7-8 breathing use Inhale 4, Hold 7, Exhale 8."
+      },
+      { "name": "ROUNDS", "default": "4", "about": "Rounds in a session." }
+    ],
+    "data": "Nothing leaves your iPhone. Sessions are counted in the widget's own state, and only the last 7 days are kept."
+  }
+}

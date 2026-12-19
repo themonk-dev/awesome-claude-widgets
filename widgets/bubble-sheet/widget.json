@@ -1,0 +1,21 @@
+{
+  "name": "Bubble Sheet",
+  "prompt": "A sheet of bubble wrap to pop one tap at a time, with New sheet to start over. Shows the bubbles left, and the all-time pop count in the larger sizes. Each size keeps its own sheet.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A sheet of bubble wrap on your Home Screen. Tap a bubble to pop it.",
+    "tags": ["fun", "toy"],
+    "sizes": {
+      "small": "Six bubbles and how many are left. New sheet shows once they're all popped.",
+      "medium": "Fifteen bubbles, the count left, a bar of how much is popped and New sheet.",
+      "large": "Thirty bubbles with the count left and New sheet.",
+      "extraLarge": "Forty two bubbles, plus all-time pops, sheets done and this sheet's progress."
+    },
+    "setup": [],
+    "data": "Nothing leaves your iPhone. Pops stay in the widget's own state."
+  }
+}

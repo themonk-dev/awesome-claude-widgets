@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First question", "taps": [] },
+    { "name": "Small answers face", "taps": ["answers"] },
+    { "name": "Picked A", "taps": [["pick", { "choice": 0 }]] },
+    { "name": "Picked C", "taps": [["pick", { "choice": 2 }]] },
+    { "name": "Next question", "taps": [["pick", { "choice": 2 }], "next"] },
+    {
+      "name": "A few played",
+      "taps": [
+        ["pick", { "choice": 0 }],
+        "next",
+        ["pick", { "choice": 1 }],
+        "next",
+        ["pick", { "choice": 2 }],
+        "next",
+        "next"
+      ]
+    }
+  ]
+}

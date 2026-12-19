@@ -1,0 +1,50 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First game", "taps": [] },
+    {
+      "name": "In play",
+      "taps": [
+        ["move", { "index": 4 }],
+        ["move", { "index": 0 }]
+      ]
+    },
+    {
+      "name": "Game over",
+      "taps": [
+        ["move", { "index": 0 }],
+        ["move", { "index": 2 }],
+        ["move", { "index": 6 }],
+        ["move", { "index": 4 }],
+        ["move", { "index": 8 }],
+        ["move", { "index": 1 }],
+        ["move", { "index": 3 }],
+        ["move", { "index": 5 }],
+        ["move", { "index": 7 }]
+      ]
+    },
+    {
+      "name": "Bot opens game 2",
+      "taps": [
+        ["move", { "index": 0 }],
+        ["move", { "index": 2 }],
+        ["move", { "index": 6 }],
+        ["move", { "index": 4 }],
+        ["move", { "index": 8 }],
+        ["move", { "index": 1 }],
+        ["move", { "index": 3 }],
+        ["move", { "index": 5 }],
+        ["move", { "index": 7 }],
+        "newGame"
+      ]
+    },
+    {
+      "name": "Taken cell ignored",
+      "taps": [
+        ["move", { "index": 4 }],
+        ["move", { "index": 4 }]
+      ]
+    }
+  ]
+}

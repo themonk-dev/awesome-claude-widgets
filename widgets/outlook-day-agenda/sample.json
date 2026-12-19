@@ -1,0 +1,225 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "outlook_calendar_search": [
+      {
+        "id": "AAMkAGExampleEvent0001",
+        "subject": "Team stand-up",
+        "start": {
+          "dateTime": "2026-12-18T09:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-18T09:45:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "busy",
+        "location": {
+          "displayName": "Teams"
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0001&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0002",
+        "subject": "Quarterly planning with the product and design leads",
+        "start": {
+          "dateTime": "2026-12-18T10:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-18T11:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "busy",
+        "location": {
+          "displayName": "Room 4.12"
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0002&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0003",
+        "subject": "1:1 with Sam",
+        "start": {
+          "dateTime": "2026-12-18T12:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-18T12:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "busy",
+        "location": {
+          "displayName": ""
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0003&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0004",
+        "subject": "Vendor demo: new expense tool",
+        "start": {
+          "dateTime": "2026-12-18T14:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-18T14:45:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "tentative",
+        "location": {
+          "displayName": "Teams"
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0004&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0005",
+        "subject": "Write the release notes",
+        "start": {
+          "dateTime": "2026-12-18T16:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-18T16:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "busy",
+        "location": {
+          "displayName": ""
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0005&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0008",
+        "subject": "Company closed for the holidays",
+        "start": {
+          "dateTime": "2026-12-19T00:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-20T00:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": true,
+        "isCancelled": false,
+        "showAs": "free",
+        "location": {
+          "displayName": ""
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0008&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0007",
+        "subject": "Design review: onboarding flow",
+        "start": {
+          "dateTime": "2026-12-19T10:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-19T11:00:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "busy",
+        "location": {
+          "displayName": "Room 2.03"
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0007&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "id": "AAMkAGExampleEvent0006",
+        "subject": "Office holiday lunch",
+        "start": {
+          "dateTime": "2026-12-19T12:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "end": {
+          "dateTime": "2026-12-19T14:30:00.0000000",
+          "timeZone": "UTC"
+        },
+        "isAllDay": false,
+        "isCancelled": false,
+        "showAs": "busy",
+        "location": {
+          "displayName": "The Canteen, 2nd floor"
+        },
+        "webLink": "https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0006&exvsurl=1&path=/calendar/item"
+      },
+      {
+        "totalResultCount": 8,
+        "moreResults": false
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Tomorrow",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "tomorrow"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Back to today",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "tomorrow"
+          }
+        ],
+        [
+          "show",
+          {
+            "value": "today"
+          }
+        ],
+        "refresh"
+      ]
+    },
+    {
+      "name": "Late in the day",
+      "now": "2026-12-18T17:10:00",
+      "taps": []
+    },
+    {
+      "name": "One line a row",
+      "connector": {
+        "outlook_calendar_search": {
+          "text": "{\"id\": \"AAMkAGExampleEvent0001\", \"subject\": \"Team stand-up\", \"start\": {\"dateTime\": \"2026-12-18T09:30:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-18T09:45:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"busy\", \"location\": {\"displayName\": \"Teams\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0001&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0002\", \"subject\": \"Quarterly planning with the product and design leads\", \"start\": {\"dateTime\": \"2026-12-18T10:30:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-18T11:30:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"busy\", \"location\": {\"displayName\": \"Room 4.12\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0002&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0003\", \"subject\": \"1:1 with Sam\", \"start\": {\"dateTime\": \"2026-12-18T12:00:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-18T12:30:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"busy\", \"location\": {\"displayName\": \"\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0003&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0004\", \"subject\": \"Vendor demo: new expense tool\", \"start\": {\"dateTime\": \"2026-12-18T14:00:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-18T14:45:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"tentative\", \"location\": {\"displayName\": \"Teams\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0004&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0005\", \"subject\": \"Write the release notes\", \"start\": {\"dateTime\": \"2026-12-18T16:00:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-18T16:30:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"busy\", \"location\": {\"displayName\": \"\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0005&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0008\", \"subject\": \"Company closed for the holidays\", \"start\": {\"dateTime\": \"2026-12-19T00:00:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-20T00:00:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": true, \"isCancelled\": false, \"showAs\": \"free\", \"location\": {\"displayName\": \"\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0008&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0007\", \"subject\": \"Design review: onboarding flow\", \"start\": {\"dateTime\": \"2026-12-19T10:00:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-19T11:00:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"busy\", \"location\": {\"displayName\": \"Room 2.03\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0007&exvsurl=1&path=/calendar/item\"}\n{\"id\": \"AAMkAGExampleEvent0006\", \"subject\": \"Office holiday lunch\", \"start\": {\"dateTime\": \"2026-12-19T12:30:00.0000000\", \"timeZone\": \"UTC\"}, \"end\": {\"dateTime\": \"2026-12-19T14:30:00.0000000\", \"timeZone\": \"UTC\"}, \"isAllDay\": false, \"isCancelled\": false, \"showAs\": \"busy\", \"location\": {\"displayName\": \"The Canteen, 2nd floor\"}, \"webLink\": \"https://outlook.office365.com/owa/?itemid=AAMkAGExampleEvent0006&exvsurl=1&path=/calendar/item\"}\n{\"totalResultCount\": 8, \"moreResults\": false}\n{\"moreResults\": false}"
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Nothing in the calendar",
+      "connector": {
+        "outlook_calendar_search": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

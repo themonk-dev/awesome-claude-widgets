@@ -1,0 +1,22 @@
+{
+  "name": "Moon Phase",
+  "prompt": "Tonight's moon drawn true to how much is lit, inside a ring that fills over the lunar month, with the phase name and the days to the next full and new moon. A button toggles to the next 4 phases. Large lists the phases; extra large adds the next 30 nights as dots. Worked out on the iPhone, no network.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 180 }],
+  "about": {
+    "summary": "Tonight's moon and how much of it is lit, with the days to the next full and new moon.",
+    "tags": ["sky", "nature"],
+    "sizes": {
+      "small": "The moon in its ring, the phase and the next full or new moon. A button shows the next phases.",
+      "medium": "Adds how much is lit and both countdowns, or the next 4 phases.",
+      "large": "Adds the next 4 phases with their dates.",
+      "extraLarge": "Adds the next 30 nights as dots, brighter for a fuller moon.",
+      "lockScreen": "The moon and its percent, the countdowns, or one line."
+    },
+    "setup": [],
+    "data": "Worked out on your iPhone from the positions of the sun and moon. Nothing leaves your iPhone."
+  }
+}

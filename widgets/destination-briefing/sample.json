@@ -1,0 +1,95 @@
+{
+  "now": "2026-12-18T07:40:00",
+  "timeZone": "Europe/London",
+  "data": {
+    "at": "2026-12-18T06:49:00Z",
+    "city": "Lisbon",
+    "start": "2026-12-23",
+    "end": "2026-12-27",
+    "days": [
+      {
+        "date": "2026-12-23",
+        "highC": 15,
+        "lowC": 9,
+        "kind": "partly"
+      },
+      {
+        "date": "2026-12-24",
+        "highC": 14,
+        "lowC": 10,
+        "kind": "rain"
+      },
+      {
+        "date": "2026-12-25",
+        "highC": 13,
+        "lowC": 8,
+        "kind": "cloud"
+      },
+      {
+        "date": "2026-12-26",
+        "highC": 16,
+        "lowC": 9,
+        "kind": "clear"
+      },
+      {
+        "date": "2026-12-27",
+        "highC": 15,
+        "lowC": 10,
+        "kind": "partly"
+      }
+    ],
+    "holidays": [
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "tip": {
+      "text": "Ride tram 28 before 9 to skip queues",
+      "source": "City Guide"
+    }
+  },
+  "states": [
+    {
+      "name": "5 days to go",
+      "taps": []
+    },
+    {
+      "name": "On the trip",
+      "taps": [],
+      "now": "2026-12-24T09:00:00"
+    },
+    {
+      "name": "Old briefing",
+      "taps": [],
+      "now": "2026-12-21T09:00:00"
+    },
+    {
+      "name": "No forecast yet",
+      "taps": [],
+      "data": {
+        "at": "2026-12-18T06:49:00Z",
+        "city": "Lisbon",
+        "start": "2026-12-23",
+        "end": "2026-12-27",
+        "days": [],
+        "holidays": []
+      }
+    },
+    {
+      "name": "No briefing yet",
+      "taps": [],
+      "data": {}
+    },
+    {
+      "name": "Trip over",
+      "taps": [],
+      "now": "2026-12-28T09:00:00"
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

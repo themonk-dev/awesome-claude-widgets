@@ -1,0 +1,52 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://lichess.org/api/puzzle/daily": {
+      "game": {
+        "id": "Smpl2026",
+        "perf": { "key": "blitz", "name": "Blitz" },
+        "rated": true,
+        "clock": "5+0",
+        "pgn": "e4 e5 Bc4 Nc6 Qh5 Nf6"
+      },
+      "puzzle": {
+        "id": "Xmpl1",
+        "rating": 1210,
+        "plays": 48213,
+        "solution": ["h5f7"],
+        "themes": ["mateIn1", "opening", "oneMove"],
+        "initialPly": 5
+      }
+    }
+  },
+  "states": [
+    { "name": "Puzzle", "taps": [] },
+    { "name": "Revealed", "taps": ["reveal"] },
+    { "name": "Hidden again", "taps": ["reveal", "reveal"] },
+    { "name": "Refreshed", "taps": ["reveal", "refresh"] },
+    {
+      "name": "Black to move, longer puzzle",
+      "replies": {
+        "https://lichess.org/api/puzzle/daily": {
+          "game": { "pgn": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3" },
+          "puzzle": {
+            "id": "Xmpl2",
+            "rating": 1875,
+            "plays": 9120,
+            "solution": ["f6e4", "g5e7", "d8e7"],
+            "themes": ["middlegame", "advantage"],
+            "initialPly": 9
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Bad reply",
+      "replies": { "https://lichess.org/api/puzzle/daily": {} },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

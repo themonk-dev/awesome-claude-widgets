@@ -1,0 +1,32 @@
+{
+  "name": "Kitchen Timers",
+  "prompt": "Three kitchen timers with presets, Pasta 10 min, Eggs 7 min and Rice 18 min, each with Start and Stop. A ring per timer, a live countdown, and Done at the end. Presets are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Three kitchen timers with presets, each a ring with a live countdown and Start or Stop.",
+    "tags": ["cooking", "timer", "kitchen"],
+    "sizes": {
+      "small": "One timer at a time, with Start or Stop and Next.",
+      "medium": "The timer that ends next, and each timer as a ring to start or stop.",
+      "large": "The timer that ends next, then each timer with its ring and button.",
+      "extraLarge": "Adds how many timers you started each day this week.",
+      "lockScreen": "A gauge of the next timer, a live countdown with a bar, or one line.",
+      "controlCenter": "Starts or stops the first timer."
+    },
+    "setup": [
+      {
+        "name": "TIMERS",
+        "default": "Pasta 10, Eggs 7, Rice 18",
+        "about": "Three presets, each a short name and minutes."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Timers and a count of the last 7 days stay in the widget's own state."
+  }
+}

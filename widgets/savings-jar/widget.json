@@ -1,0 +1,32 @@
+{
+  "name": "Savings Jar",
+  "prompt": "A jar that fills as you tap in amounts toward a savings goal, with plus buttons for set amounts and Undo. The goal, its name, the currency and the amounts are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A jar that fills as you add money toward a goal, with what is left to save.",
+    "tags": ["money", "savings"],
+    "sizes": {
+      "small": "The amount saved beside a small jar, with Undo and one plus button.",
+      "medium": "A bigger jar, what is left and two plus buttons.",
+      "large": "A jar with quarter marks and the four steps to the goal.",
+      "extraLarge": "Adds how many weeks the rest takes at each amount a week.",
+      "lockScreen": "A gauge, the amount over a bar, or one line. Amounts hide on a locked iPhone.",
+      "controlCenter": "Adds the middle amount."
+    },
+    "setup": [
+      { "name": "JAR", "default": "Holiday", "about": "What you save for." },
+      { "name": "GOAL", "default": "1000", "about": "The amount to reach." },
+      { "name": "CURRENCY", "default": "GBP", "about": "The currency, as a three letter code." },
+      {
+        "name": "STEPS",
+        "default": "10, 20, 50",
+        "about": "The plus buttons. Small and the control use the middle one."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The amounts stay in the widget's own state."
+  }
+}

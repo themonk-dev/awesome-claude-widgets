@@ -1,0 +1,38 @@
+{
+  "name": "Radio Station Picker",
+  "prompt": "Three popular internet radio stations for one genre, jazz by default, like radio presets, with country and stream quality. A tap on a station opens it on radio-browser.info to play; Another 3 shows three more from the top 45. Extra large adds play counts as bars. The genre is a constant at the top.",
+  "hosts": ["de1.api.radio-browser.info", "www.radio-browser.info"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 720
+    }
+  ],
+  "about": {
+    "summary": "Three popular internet radio stations for a genre you like, with a shuffle for three more.",
+    "tags": ["music", "radio"],
+    "sizes": {
+      "small": "One station and a shuffle button.",
+      "medium": "Three stations like radio presets, with Another 3.",
+      "large": "Adds the genre and how many stations it picks from.",
+      "extraLarge": "Adds how many plays each station has, as bars."
+    },
+    "setup": [
+      {
+        "name": "GENRE",
+        "default": "jazz",
+        "about": "The radio-browser tag to pick from, like classical, lofi or news."
+      },
+      {
+        "name": "POOL",
+        "default": "45",
+        "about": "How many of the most played stations to shuffle through."
+      }
+    ],
+    "data": "Reads public station lists from radio-browser.info, with no account. A tap opens the station's page there. Nothing else leaves your iPhone."
+  }
+}

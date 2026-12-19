@@ -1,0 +1,27 @@
+{
+  "name": "Find Near Me",
+  "prompt": "Where you are, with Coffee, Pharmacy, ATM and Fuel searches that open Apple Maps near you. Big sizes show the searches as rows and add Food, Groceries, Parking and Hospital.",
+  "hosts": ["maps.apple.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 60
+    }
+  ],
+  "about": {
+    "summary": "Where you are, with one tap to coffee, a pharmacy, an ATM or fuel nearby in Apple Maps.",
+    "tags": ["maps", "travel"],
+    "sizes": {
+      "small": "Where you are and four search tiles.",
+      "medium": "Your place name, a refresh button and four labelled search tiles.",
+      "large": "Your place name and the four searches as rows.",
+      "extraLarge": "Adds Food, Groceries, Parking and Hospital rows."
+    },
+    "setup": [],
+    "data": "Reads your location on the iPhone to show the place name. Nothing is sent until you tap a search, which opens Apple Maps with your position rounded to about 100 m."
+  }
+}

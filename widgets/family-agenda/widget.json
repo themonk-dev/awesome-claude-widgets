@@ -1,0 +1,33 @@
+{
+  "name": "Family Agenda",
+  "prompt": "Today's and tomorrow's events from a shared family calendar in Google Calendar, with Today and Tomorrow buttons. A tap on an event opens it. The calendar is a constant at the top.",
+  "hosts": ["www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Calendar", "tools": ["list_events"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "What the family has on today and tomorrow, each event led by its time.",
+    "tags": ["family", "calendar"],
+    "sizes": {
+      "small": "The next event with its time, and an arrow to switch to tomorrow.",
+      "medium": "The day's events with a button to switch between today and tomorrow.",
+      "large": "Today and Tomorrow tabs, Refresh, and the day's events with how long each runs.",
+      "extraLarge": "Adds the day as a line from 7 AM to 9 PM with each event on it.",
+      "lockScreen": "Events left today, the next event, or one line. Titles hide when locked."
+    },
+    "setup": [
+      {
+        "name": "CALENDAR",
+        "default": "primary",
+        "about": "Your own calendar, or a shared calendar's ID from Google Calendar settings."
+      },
+      { "name": "DAY_START", "default": "7", "about": "Hour the day line starts in extra large." },
+      { "name": "DAY_END", "default": "21", "about": "Hour the day line ends in extra large." }
+    ],
+    "data": "Reads today's and tomorrow's events from Google Calendar every 30 minutes. They stay on your iPhone. A tap on an event opens it in Google Calendar."
+  }
+}

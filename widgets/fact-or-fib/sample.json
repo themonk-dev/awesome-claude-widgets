@@ -1,0 +1,31 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "CLAIM: Sharks are older than trees.\nANSWER: FACT\nWHY: Sharks appeared about 400 million years ago, before trees.",
+    "CLAIM: Humans use only ten percent of their brains.\nANSWER: FIB\nWHY: Brain scans show activity in nearly every part of the brain.",
+    "CLAIM: Wombat droppings are cube shaped.\nANSWER: FACT\nWHY: Their intestines shape them into cubes that stay put."
+  ],
+  "states": [
+    { "name": "First claim", "taps": [] },
+    { "name": "Right", "taps": [["pick", { "value": "fact" }]] },
+    { "name": "Wrong", "taps": [["pick", { "value": "fib" }]] },
+    { "name": "Claude's claim", "taps": [["pick", { "value": "fact" }], "next"] },
+    {
+      "name": "A few rounds",
+      "taps": [
+        ["pick", { "value": "fact" }],
+        "next",
+        ["pick", { "value": "fact" }],
+        "next",
+        ["pick", { "value": "fact" }],
+        "next"
+      ]
+    },
+    {
+      "name": "Claude can't answer",
+      "taps": [["pick", { "value": "fact" }], "next"],
+      "offline": true
+    }
+  ]
+}

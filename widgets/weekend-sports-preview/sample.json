@@ -1,0 +1,67 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "data": {
+    "at": "2026-12-18T07:44:00Z",
+    "games": [
+      {
+        "team": "Riverside FC",
+        "opponent": "Northgate Utd",
+        "home": true,
+        "start": "2026-12-19T12:30:00Z",
+        "comp": "League",
+        "link": "https://www.bbc.co.uk/sport/football/sample-riverside-v-northgate"
+      },
+      {
+        "team": "Harbour Hawks",
+        "opponent": "Westbrook",
+        "home": false,
+        "start": "2026-12-19T15:00:00Z",
+        "comp": "Rugby cup",
+        "link": "https://www.bbc.co.uk/sport/rugby-union/sample-westbrook-v-harbour-hawks"
+      },
+      {
+        "team": "Riverside Women",
+        "opponent": "Ashford Town",
+        "home": true,
+        "start": "2026-12-20T14:00:00Z",
+        "comp": "Women's league",
+        "link": "https://www.espn.com/soccer/sample-riverside-women-v-ashford-town"
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Friday preview",
+      "taps": []
+    },
+    {
+      "name": "Sunday, two played",
+      "now": "2026-12-20T10:00:00",
+      "taps": []
+    },
+    {
+      "name": "Weekend over",
+      "now": "2026-12-21T09:00:00",
+      "taps": []
+    },
+    {
+      "name": "No games",
+      "data": {
+        "at": "2026-12-18T07:44:00Z",
+        "games": []
+      },
+      "taps": []
+    },
+    {
+      "name": "No preview yet",
+      "data": null,
+      "taps": []
+    },
+    {
+      "name": "Old preview",
+      "now": "2027-01-05T09:00:00",
+      "taps": []
+    }
+  ]
+}

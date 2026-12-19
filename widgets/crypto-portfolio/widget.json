@@ -1,0 +1,33 @@
+{
+  "name": "Crypto Portfolio",
+  "prompt": "Total value of my coins with today's change and each coin's value, with Total, By coin and 7 days views and a currency button for USD and EUR. Public CoinGecko prices, no trading. Sample holdings 0.05 BTC, 1.2 ETH and 10 SOL.",
+  "hosts": ["api.coingecko.com", "www.coingecko.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "What your coins are worth now and today's change, with each coin's share and the last 7 days.",
+    "tags": ["money", "crypto"],
+    "sizes": {
+      "small": "The total, today's change and the currency button.",
+      "medium": "The total beside the chosen view, with view tabs and the currency button.",
+      "large": "Each coin's share, each coin's value and change, or a 7 day line.",
+      "extraLarge": "Adds the price of one coin of each kind.",
+      "lockScreen": "Today's change, the total and change, or one line. Amounts hide when locked."
+    },
+    "setup": [
+      {
+        "name": "HOLDINGS",
+        "default": "0.05 BTC, 1.2 ETH, 10 SOL",
+        "about": "Your coins: CoinGecko id, ticker, name and amount held."
+      },
+      {
+        "name": "CURRENCIES",
+        "default": "usd, eur",
+        "about": "The currencies the currency button steps through."
+      }
+    ],
+    "data": "Reads public prices from CoinGecko every 15 minutes. Your holdings stay in widget.js and are never sent. A tap on a coin opens its CoinGecko page."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Poem of the Day",
+  "prompt": "A short poem of 14 lines or fewer, with its title and poet, a new one each day. Another poem picks a new one and the list pages through the lines. Uses PoetryDB's public poems, no key.",
+  "hosts": ["poetrydb.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 240 }],
+  "about": {
+    "summary": "A short poem each day with its title and poet, a few lines at a time.",
+    "tags": ["reading", "poetry"],
+    "sizes": {
+      "small": "The title and one line a page.",
+      "medium": "The title, two lines a page and Another poem.",
+      "large": "The title, the poet, six lines a page and Another poem.",
+      "extraLarge": "A bigger title and up to twelve lines a page, so a sonnet fits whole."
+    },
+    "setup": [
+      {
+        "name": "LINES",
+        "default": "14",
+        "about": "How many lines the poem has. PoetryDB picks one with exactly this many."
+      }
+    ],
+    "data": "Poems come from PoetryDB, once a day and on Another poem. Nothing about you is sent."
+  }
+}

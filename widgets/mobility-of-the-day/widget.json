@@ -1,0 +1,37 @@
+{
+  "name": "Mobility of the Day",
+  "prompt": "A 5 minute stretch routine that Claude picks each day, with its stretches and times. A Done tick keeps a streak of days, and Another asks Claude for a new routine. A constant at the top can aim it at desk stiffness or running.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 120 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "A 5 minute stretch routine picked by Claude each day, with a Done tick that keeps your streak.",
+    "tags": ["health", "fitness"],
+    "sizes": {
+      "small": "The streak, today's routine and Done.",
+      "medium": "The routine with its stretches and times, Another and Done.",
+      "large": "A ring cut into one piece per stretch, and each stretch as a row.",
+      "extraLarge": "Adds the last 7 days of ticks.",
+      "lockScreen": "The streak, today's routine, or one line.",
+      "controlCenter": "Marks today's stretch done."
+    },
+    "setup": [
+      {
+        "name": "FOCUS",
+        "default": "empty",
+        "about": "What the routine aims at, such as desk stiffness or after running."
+      },
+      {
+        "name": "ANOTHERS",
+        "default": "3",
+        "about": "How many new routines you can ask for a day."
+      }
+    ],
+    "data": "Asks Claude for one routine a day inside the widget, with no personal details. Ticks stay on your iPhone for 60 days. If Claude gives no answer, a built-in routine is used."
+  }
+}

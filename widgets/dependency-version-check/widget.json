@@ -1,0 +1,28 @@
+{
+  "name": "Dependency Version Check",
+  "prompt": "The latest npm versions of 4 packages against the versions I pin, which ones are behind by a major, minor or patch step, and a tap on a package opens its npm page. The packages and pinned versions are a constant at the top. Public data from the npm registry.",
+  "hosts": ["registry.npmjs.org", "www.npmjs.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "Which of your pinned npm packages are behind the latest, by a major, minor or patch step.",
+    "tags": ["developer", "npm"],
+    "sizes": {
+      "small": "How many are behind, and the one furthest behind.",
+      "medium": "Each package with its pinned and latest version and a chip.",
+      "large": "Adds a ring of the share that is current.",
+      "extraLarge": "Adds the count by kind of update.",
+      "lockScreen": "The count behind, the count with the furthest one, or one line."
+    },
+    "setup": [
+      {
+        "name": "PACKAGES",
+        "default": "react 19.1.0, typescript 7.1.2, express 4.21.2, zod 4.6.7",
+        "about": "Each package and the version you pin, without the caret or tilde."
+      }
+    ],
+    "data": "Reads the public npm registry every 6 hours. A tap on a package opens its page on npmjs.com. Nothing about you is sent."
+  }
+}

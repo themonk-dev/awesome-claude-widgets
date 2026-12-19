@@ -1,0 +1,34 @@
+{
+  "name": "World Clocks",
+  "prompt": "Up to 4 cities with their local time and whether it is day or night there. Tap a city to make it the big clock. Cities are a constant at the top of the code.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1 }],
+  "about": {
+    "summary": "Local time in up to 4 cities, with day or night and how far ahead or behind each one is.",
+    "tags": ["time", "travel"],
+    "sizes": {
+      "small": "The big city's time and offset, with one other city to tap.",
+      "medium": "The big city with a sun or moon, and the other cities as tiles.",
+      "large": "A bigger clock and a tile per city with its day.",
+      "extraLarge": "Adds each city's work hours across the big city's day.",
+      "lockScreen": "The big city's time in a circle, two cities, or one line."
+    },
+    "setup": [
+      {
+        "name": "CITIES",
+        "default": "London, New York, Tokyo, Sydney",
+        "about": "Up to 4 cities, each a name and a time zone. The first one starts big."
+      },
+      {
+        "name": "WORK_START",
+        "default": "9",
+        "about": "Hour work starts, for the work hours strip."
+      },
+      { "name": "WORK_END", "default": "17", "about": "Hour work ends." }
+    ],
+    "data": "Nothing leaves your iPhone. Times come from its own clock and time zone data."
+  }
+}

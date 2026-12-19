@@ -1,0 +1,138 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://itunes.apple.com/lookup?id=1200361736&entity=podcastEpisode&limit=5": {
+      "resultCount": 6,
+      "results": [
+        {
+          "wrapperType": "track",
+          "kind": "podcast",
+          "artistId": 121664449,
+          "collectionId": 1200361736,
+          "trackId": 1200361736,
+          "artistName": "The New York Times",
+          "collectionName": "The Daily",
+          "trackName": "The Daily",
+          "collectionViewUrl": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736?uo=4",
+          "trackViewUrl": "https://podcasts.apple.com/us/podcast/the-daily/id1200361736?uo=4",
+          "releaseDate": "2026-12-17T10:45:00Z",
+          "trackCount": 2500,
+          "country": "USA",
+          "primaryGenreName": "Daily News",
+          "genres": ["Daily News", "Podcasts", "News"]
+        },
+        {
+          "wrapperType": "podcastEpisode",
+          "kind": "podcast-episode",
+          "collectionId": 1200361736,
+          "collectionName": "The Daily",
+          "trackId": 1000809900101,
+          "trackName": "Why Winter Storms Are Getting Wetter",
+          "releaseDate": "2026-12-17T10:45:00Z",
+          "trackTimeMillis": 1587000,
+          "trackViewUrl": "https://podcasts.apple.com/us/podcast/why-winter-storms-are-getting-wetter/id1200361736?i=1000809900101&uo=4",
+          "shortDescription": "Forecasters say this winter's storms are carrying more water than they used to. We look at what a warmer ocean does to snow, rain and the roads in between.",
+          "description": "Forecasters say this winter's storms are carrying more water than they used to. We look at what a warmer ocean does to snow, rain and the roads in between.",
+          "episodeContentType": "audio",
+          "episodeFileExtension": "mp3",
+          "country": "USA"
+        },
+        {
+          "wrapperType": "podcastEpisode",
+          "kind": "podcast-episode",
+          "collectionId": 1200361736,
+          "collectionName": "The Daily",
+          "trackId": 1000809800102,
+          "trackName": "The Last Bookshop on Main Street",
+          "releaseDate": "2026-12-16T10:45:00Z",
+          "trackTimeMillis": 1934000,
+          "trackViewUrl": "https://podcasts.apple.com/us/podcast/the-last-bookshop-on-main-street/id1200361736?i=1000809800102&uo=4",
+          "shortDescription": "A small town lost its hardware store, then its bank. A visit to the bookshop that is still open, and the people who keep it going.",
+          "description": "A small town lost its hardware store, then its bank. A visit to the bookshop that is still open, and the people who keep it going.",
+          "episodeContentType": "audio",
+          "episodeFileExtension": "mp3",
+          "country": "USA"
+        },
+        {
+          "wrapperType": "podcastEpisode",
+          "kind": "podcast-episode",
+          "collectionId": 1200361736,
+          "collectionName": "The Daily",
+          "trackId": 1000809700103,
+          "trackName": "Inside the Race to Rebuild a Bridge in Six Weeks",
+          "releaseDate": "2026-12-15T10:45:00Z",
+          "trackTimeMillis": 1712000,
+          "trackViewUrl": "https://podcasts.apple.com/us/podcast/inside-the-race-to-rebuild-a-bridge-in-six-weeks/id1200361736?i=1000809700103&uo=4",
+          "shortDescription": "When a river bridge failed in October, engineers promised a new one before the holidays. We follow the crews working through the night.",
+          "description": "When a river bridge failed in October, engineers promised a new one before the holidays. We follow the crews working through the night.",
+          "episodeContentType": "audio",
+          "episodeFileExtension": "mp3",
+          "country": "USA"
+        },
+        {
+          "wrapperType": "podcastEpisode",
+          "kind": "podcast-episode",
+          "collectionId": 1200361736,
+          "collectionName": "The Daily",
+          "trackId": 1000809600104,
+          "trackName": "What Happened to the Price of Eggs",
+          "releaseDate": "2026-12-14T10:45:00Z",
+          "trackTimeMillis": 1495000,
+          "trackViewUrl": "https://podcasts.apple.com/us/podcast/what-happened-to-the-price-of-eggs/id1200361736?i=1000809600104&uo=4",
+          "shortDescription": "Egg prices swung wildly this year. A farmer, a trader and an economist explain why a dozen cost so much, and why it is falling now.",
+          "description": "Egg prices swung wildly this year. A farmer, a trader and an economist explain why a dozen cost so much, and why it is falling now.",
+          "episodeContentType": "audio",
+          "episodeFileExtension": "mp3",
+          "country": "USA"
+        },
+        {
+          "wrapperType": "podcastEpisode",
+          "kind": "podcast-episode",
+          "collectionId": 1200361736,
+          "collectionName": "The Daily",
+          "trackId": 1000809500105,
+          "trackName": "The Year in Space, From Mars to the Moon",
+          "releaseDate": "2026-12-11T10:45:00Z",
+          "trackTimeMillis": 2263000,
+          "trackViewUrl": "https://podcasts.apple.com/us/podcast/the-year-in-space-from-mars-to-the-moon/id1200361736?i=1000809500105&uo=4",
+          "shortDescription": "Landers, launches and a few near misses. A look back at a busy year beyond Earth, and the missions to watch next year.",
+          "description": "Landers, launches and a few near misses. A look back at a busy year beyond Earth, and the missions to watch next year.",
+          "episodeContentType": "audio",
+          "episodeFileExtension": "mp3",
+          "country": "USA"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Newest episode",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "A week later",
+      "now": "2026-12-26T09:40:00",
+      "taps": []
+    },
+    {
+      "name": "No episodes",
+      "replies": {
+        "https://itunes.apple.com/lookup?id=1200361736&entity=podcastEpisode&limit=5": {
+          "resultCount": 0,
+          "results": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

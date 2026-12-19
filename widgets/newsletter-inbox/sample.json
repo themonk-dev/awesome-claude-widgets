@@ -1,0 +1,169 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "search_threads": {
+      "data": {
+        "threads": [
+          {
+            "id": "19a2b0c1d2e3f401",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000401",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f401",
+                "threadId": "19a2b0c1d2e3f401",
+                "subject": "Issue 112: Why small teams ship faster, and three tools we tried this month",
+                "sender": "Field Notes Weekly <hello@fieldnotes.example.com>",
+                "snippet": "This week we look at how small teams keep their release cycle short, plus a reader question on",
+                "date": "2026-12-18T08:05:00Z",
+                "labelIds": ["UNREAD", "Label_12", "CATEGORY_UPDATES"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Field Notes Weekly",
+                    "emailAddress": "hello@fieldnotes.example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000401"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f402",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000402",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f402",
+                "threadId": "19a2b0c1d2e3f402",
+                "subject": "The Sunday Long Read: the quiet return of the night train",
+                "sender": "The Long Read <letters@longread.example.com>",
+                "snippet": "Sleeper routes are coming back across Europe. We rode three of them and",
+                "date": "2026-12-18T06:30:00Z",
+                "labelIds": ["UNREAD", "Label_12"],
+                "addressDisplayNames": [
+                  { "displayName": "The Long Read", "emailAddress": "letters@longread.example.com" }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000402"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f403",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000403",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f403",
+                "threadId": "19a2b0c1d2e3f403",
+                "subject": "Morning Byte: chips, clouds and a new open model",
+                "sender": "Morning Byte <news@morningbyte.example.com>",
+                "snippet": "Good morning. Here is what happened in tech while you slept",
+                "date": "2026-12-18T05:45:00Z",
+                "labelIds": ["UNREAD", "Label_12"],
+                "addressDisplayNames": [
+                  { "displayName": "Morning Byte", "emailAddress": "news@morningbyte.example.com" }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000403"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f404",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000404",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f404",
+                "threadId": "19a2b0c1d2e3f404",
+                "subject": "Garden Post: what to sow in a cold December",
+                "sender": "Garden Post <post@garden.example.com>",
+                "snippet": "Short days, but there is still work in the beds",
+                "date": "2026-12-17T17:20:00Z",
+                "labelIds": ["UNREAD", "Label_12"],
+                "addressDisplayNames": [
+                  { "displayName": "Garden Post", "emailAddress": "post@garden.example.com" }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000404"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f405",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000405",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f405",
+                "threadId": "19a2b0c1d2e3f405",
+                "subject": "Morning Byte: the year in phones",
+                "sender": "Morning Byte <news@morningbyte.example.com>",
+                "snippet": "A look back at twelve months of launches",
+                "date": "2026-12-17T05:45:00Z",
+                "labelIds": ["UNREAD", "Label_12"],
+                "addressDisplayNames": [
+                  { "displayName": "Morning Byte", "emailAddress": "news@morningbyte.example.com" }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000405"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f406",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000406",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f406",
+                "threadId": "19a2b0c1d2e3f406",
+                "subject": "Kitchen Table #48: one-pot winter soups",
+                "sender": "Kitchen Table <recipes@kitchentable.example.com>",
+                "snippet": "Four soups that need one pot and less than an hour",
+                "date": "2026-12-16T12:00:00Z",
+                "labelIds": ["UNREAD", "Label_12"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Kitchen Table",
+                    "emailAddress": "recipes@kitchentable.example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000406"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f407",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000407",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f407",
+                "threadId": "19a2b0c1d2e3f407",
+                "subject": "Field Notes Weekly 111: the case for boring code",
+                "sender": "Field Notes Weekly <hello@fieldnotes.example.com>",
+                "snippet": "Plain code ages well. A few examples from readers",
+                "date": "2026-12-11T08:05:00Z",
+                "labelIds": ["UNREAD", "Label_12"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Field Notes Weekly",
+                    "emailAddress": "hello@fieldnotes.example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=reader@example.com#all/thread-f:1801000000000000407"
+              }
+            ]
+          }
+        ],
+        "resultCountEstimate": 7
+      }
+    },
+    "unlabel_thread": { "data": {} }
+  },
+  "states": [
+    { "name": "Unread waiting", "taps": [] },
+    { "name": "All marked read", "taps": ["markAll"] },
+    { "name": "Nothing unread", "connector": { "search_threads": { "data": {} } }, "taps": [] },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

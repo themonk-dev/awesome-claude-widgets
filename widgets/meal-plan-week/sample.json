@@ -1,0 +1,55 @@
+{
+  "now": "2026-12-18T17:30:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_values": {
+      "range": "Dinners!A2:D8",
+      "majorDimension": "ROWS",
+      "values": [
+        [
+          "Monday",
+          "Mushroom risotto with peas",
+          "https://www.bbcgoodfood.com/recipes/mushroom-risotto",
+          "Sam"
+        ],
+        [
+          "Tuesday",
+          "Chicken tikka traybake",
+          "https://www.allrecipes.com/recipe/228293/chicken-tikka-traybake/",
+          "Alex"
+        ],
+        ["Wednesday", "Leftovers"],
+        [
+          "Thursday",
+          "Salmon, new potatoes and green beans",
+          "https://www.bbcgoodfood.com/recipes/salmon-new-potatoes",
+          "Sam"
+        ],
+        [
+          "Friday",
+          "Fish tacos with lime slaw",
+          "https://www.seriouseats.com/fish-tacos-recipe",
+          "Alex"
+        ],
+        ["Saturday", "Homemade pizza night", "https://example.com/pizza-dough", "Everyone"],
+        [
+          "Sunday",
+          "Roast chicken with all the trimmings",
+          "https://www.bbcgoodfood.com/recipes/roast-chicken",
+          "Sam"
+        ]
+      ]
+    }
+  },
+  "states": [
+    { "name": "Friday evening", "taps": [] },
+    { "name": "Monday", "now": "2026-12-21T12:00:00", "taps": [] },
+    { "name": "Refreshed", "taps": ["refresh"] },
+    {
+      "name": "Empty sheet",
+      "connector": { "get_values": { "range": "Dinners!A2:D8", "majorDimension": "ROWS" } },
+      "taps": []
+    },
+    { "name": "Offline", "offline": true, "taps": [] }
+  ]
+}

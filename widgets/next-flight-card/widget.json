@@ -1,0 +1,31 @@
+{
+  "name": "Next Flight Card",
+  "prompt": "Claude finds my next flight in my Gmail airline mails and shows the flight number, route, date, departure time and terminal. A tap opens the airline mail, and a Check-in mail button opens the mail that says check-in is open.",
+  "hosts": ["mail.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Gmail", "tools": ["search_threads"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Your next flight from your airline mails: where, when and which terminal, with the check-in mail when check-in opens.",
+    "tags": ["travel", "mail"],
+    "sizes": {
+      "small": "The flight number, route, departure time and terminal.",
+      "medium": "The route on a line, the flight and date, and the check-in mail or the flight mail.",
+      "large": "How many days to go, the route with cities, and the facts as tiles.",
+      "extraLarge": "Adds your other recent flight mails.",
+      "lockScreen": "Days to go, the route and time, or one line. Details hide when locked."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "Flight, booking, check in or boarding pass mails from the last 120 days",
+        "about": "The Gmail search for airline mails. Add your airlines' sender domains to narrow it."
+      }
+    ],
+    "data": "Reads up to 10 matching Gmail threads every hour and asks Claude inside the widget to find the next flight in them. Only the subject, sender, date and preview are read. Nothing is sent anywhere else."
+  }
+}

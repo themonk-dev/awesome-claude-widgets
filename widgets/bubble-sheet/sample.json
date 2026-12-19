@@ -1,0 +1,57 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New sheets", "taps": [] },
+    {
+      "name": "Popping",
+      "taps": [
+        ["pop", { "family": "medium", "index": 0 }],
+        ["pop", { "family": "medium", "index": 1 }],
+        ["pop", { "family": "medium", "index": 3 }],
+        ["pop", { "family": "medium", "index": 4 }],
+        ["pop", { "family": "medium", "index": 7 }],
+        ["pop", { "family": "medium", "index": 9 }],
+        ["pop", { "family": "large", "index": 0 }],
+        ["pop", { "family": "large", "index": 2 }],
+        ["pop", { "family": "large", "index": 5 }],
+        ["pop", { "family": "large", "index": 11 }],
+        ["pop", { "family": "large", "index": 17 }],
+        ["pop", { "family": "extraLarge", "index": 1 }],
+        ["pop", { "family": "extraLarge", "index": 2 }],
+        ["pop", { "family": "extraLarge", "index": 3 }],
+        ["pop", { "family": "small", "index": 0 }]
+      ]
+    },
+    {
+      "name": "Popping the same bubble twice",
+      "taps": [
+        ["pop", { "family": "medium", "index": 2 }],
+        ["pop", { "family": "medium", "index": 2 }]
+      ]
+    },
+    {
+      "name": "Small sheet done",
+      "taps": [
+        ["pop", { "family": "small", "index": 0 }],
+        ["pop", { "family": "small", "index": 1 }],
+        ["pop", { "family": "small", "index": 2 }],
+        ["pop", { "family": "small", "index": 3 }],
+        ["pop", { "family": "small", "index": 4 }],
+        ["pop", { "family": "small", "index": 5 }]
+      ]
+    },
+    {
+      "name": "Small sheet done, then a new one",
+      "taps": [
+        ["pop", { "family": "small", "index": 0 }],
+        ["pop", { "family": "small", "index": 1 }],
+        ["pop", { "family": "small", "index": 2 }],
+        ["pop", { "family": "small", "index": 3 }],
+        ["pop", { "family": "small", "index": 4 }],
+        ["pop", { "family": "small", "index": 5 }],
+        ["fresh", { "family": "small" }]
+      ]
+    }
+  ]
+}

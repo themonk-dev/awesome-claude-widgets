@@ -1,0 +1,21 @@
+{
+  "name": "Daily Chess Puzzle",
+  "prompt": "Lichess's puzzle of the day with its rating, the side to move and Mate in N when it mates. A board of plain squares marks the opponent's last move; Reveal shows the best first move, and a tap opens the puzzle on Lichess.",
+  "hosts": ["lichess.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "Lichess's puzzle of the day: its rating, who moves, and the best first move once you reveal it.",
+    "tags": ["game", "chess"],
+    "sizes": {
+      "small": "The rating and side to move, with Reveal. A tap opens the puzzle.",
+      "medium": "Adds a board of squares, Refresh and Open on Lichess.",
+      "large": "Adds file letters and to move, last move and best move.",
+      "extraLarge": "A bigger board and the play count."
+    },
+    "setup": [],
+    "data": "Reads the daily puzzle from Lichess's public API, with no account. Open goes to the puzzle on Lichess. Nothing else leaves your iPhone."
+  }
+}

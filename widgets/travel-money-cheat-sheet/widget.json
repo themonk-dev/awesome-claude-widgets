@@ -1,0 +1,49 @@
+{
+  "name": "Travel Money Cheat Sheet",
+  "prompt": "1, 5, 10 and 50 in the money of a trip, each turned into your own money, as a cheat sheet of price tags. Swap flips which money is yours. Large adds 20, 100 and 500; extra large adds the table the other way round. Rates from open.er-api.com. The two currencies are constants at the top.",
+  "hosts": ["open.er-api.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    }
+  ],
+  "about": {
+    "summary": "What 1, 5, 10 and 50 in the local money come to in yours, with a swap for the other way.",
+    "tags": ["travel", "money"],
+    "sizes": {
+      "small": "The four amounts in your money, with Swap.",
+      "medium": "The four amounts as price tags, with Swap and Refresh.",
+      "large": "Adds the rate's date and 20, 100 and 500.",
+      "extraLarge": "Adds the table the other way round and the exact rate.",
+      "lockScreen": "1 unit, 10 and 50, or 10 in one line."
+    },
+    "setup": [
+      {
+        "name": "LOCAL",
+        "default": "EUR",
+        "about": "The money where you travel, as a three-letter code."
+      },
+      {
+        "name": "HOME",
+        "default": "GBP",
+        "about": "Your own money."
+      },
+      {
+        "name": "AMOUNTS",
+        "default": "1, 5, 10, 50",
+        "about": "The four amounts in the grid."
+      },
+      {
+        "name": "MORE",
+        "default": "20, 100, 500",
+        "about": "The amounts in the table."
+      }
+    ],
+    "data": "Reads the day's rates from open.er-api.com, the free Exchange Rate API, with no account. It asks for credit, shown on the widget. Nothing else leaves your iPhone."
+  }
+}

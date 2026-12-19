@@ -1,0 +1,14 @@
+{
+  "now": "2026-12-18T20:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Ready", "taps": [] },
+    { "name": "Rolled 2 dice", "taps": ["roll"] },
+    { "name": "Rolled 3 dice twice", "taps": [["setCount", { "count": 3 }], "roll", "roll"] },
+    { "name": "One die", "taps": [["setCount", { "count": 1 }], "roll"] },
+    {
+      "name": "Five dice, many rolls",
+      "taps": [["setCount", { "count": 5 }], "roll", "roll", "roll", "roll", "roll", "roll"]
+    }
+  ]
+}

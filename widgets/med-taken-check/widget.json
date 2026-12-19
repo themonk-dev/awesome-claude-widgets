@@ -1,0 +1,40 @@
+{
+  "name": "Med Taken Check",
+  "prompt": "A Morning and an Evening tick so you know you took your meds today, with the time each was ticked. No doses and no medicine names. The dose that needs you leads: Due now in its first hour, then Not logged. Large adds a ring and the last 7 days; extra large adds the last 4 weeks. Times are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }],
+  "about": {
+    "summary": "A tick for each time of day you take your meds, so you know whether you did. No doses or names.",
+    "tags": ["health"],
+    "sizes": {
+      "small": "The dose that needs you and a Took it button, then Undo.",
+      "medium": "A tile per dose with its time; a tap ticks it or takes the tick back.",
+      "large": "Adds a ring for today and the last 7 days, a dot per dose.",
+      "extraLarge": "Adds the last 4 weeks as dots.",
+      "lockScreen": "A gauge, each dose's state, or one line.",
+      "controlCenter": "Logs the dose that is due."
+    },
+    "setup": [
+      {
+        "name": "DOSES",
+        "default": "Morning at 8, Evening at 20",
+        "about": "Names and times as hours, 8.5 for 8:30. Add a row for a third time."
+      },
+      {
+        "name": "DAY_TURNS",
+        "default": "4",
+        "about": "Hour the day turns, so a late evening tick after midnight still counts."
+      },
+      { "name": "DUE_HOURS", "default": "1", "about": "Hours a dose shows as due after its time." },
+      {
+        "name": "EARLY_HOURS",
+        "default": "4",
+        "about": "Hours before its time that the button can log the next dose."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state, and only the last 40 days are kept."
+  }
+}

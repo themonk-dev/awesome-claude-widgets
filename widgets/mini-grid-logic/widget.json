@@ -1,0 +1,27 @@
+{
+  "name": "Mini Grid Logic",
+  "prompt": "A daily 4 by 4 number logic puzzle. Each row, column and 2 by 2 box holds 1 to 4 once. Tap a cell to cycle its number, Check marks wrong cells. A new puzzle each day, and Next gives a bonus puzzle once solved.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "A small daily number puzzle: fill the 4 by 4 grid so each row, column and box holds 1 to 4.",
+    "tags": ["game", "puzzle", "daily"],
+    "sizes": {
+      "small": "The board alone. Once solved, Solved and Next.",
+      "medium": "The board, what is left to fill, a progress bar, Check and Clear.",
+      "large": "The date, a bigger board with the rule beside it, and Check.",
+      "extraLarge": "The biggest board and this week, with a check on each solved day."
+    },
+    "setup": [
+      {
+        "name": "GIVENS",
+        "default": "6",
+        "about": "Numbers filled in at the start. Fewer is harder, and 4 is the least."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Each day's puzzle is made from the date and has one answer."
+  }
+}

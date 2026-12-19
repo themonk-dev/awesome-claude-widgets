@@ -1,0 +1,282 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "New board",
+      "taps": []
+    },
+    {
+      "name": "One tile up",
+      "taps": [
+        [
+          "flip",
+          {
+            "index": 0
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Two pairs found",
+      "taps": [
+        [
+          "flip",
+          {
+            "index": 1
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 3
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 5
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 7
+          }
+        ]
+      ]
+    },
+    {
+      "name": "No match",
+      "taps": [
+        [
+          "flip",
+          {
+            "index": 1
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 3
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 0
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 2
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All found",
+      "taps": [
+        [
+          "flip",
+          {
+            "index": 6
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 14
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 4
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 11
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 2
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 10
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 8
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 13
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 9
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 12
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 1
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 3
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 5
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 7
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 0
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 15
+          }
+        ]
+      ]
+    },
+    {
+      "name": "New game after a win",
+      "taps": [
+        [
+          "flip",
+          {
+            "index": 6
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 14
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 4
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 11
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 2
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 10
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 8
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 13
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 9
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 12
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 1
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 3
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 5
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 7
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 0
+          }
+        ],
+        [
+          "flip",
+          {
+            "index": 15
+          }
+        ],
+        "restart"
+      ]
+    }
+  ]
+}

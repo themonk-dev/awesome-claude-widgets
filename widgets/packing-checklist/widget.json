@@ -1,0 +1,28 @@
+{
+  "name": "Packing Checklist",
+  "prompt": "A packing list with a tick on each item and a count of what is left. Reset clears it for the next trip. The list is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Your packing list with a tick on each item and how many are still left to pack.",
+    "tags": ["travel", "checklist"],
+    "sizes": {
+      "small": "Items left and the next one, with Packed and Undo.",
+      "medium": "Items left with a bar and Reset, beside the list.",
+      "large": "A ring with a suitcase, items left, and the whole list.",
+      "extraLarge": "The same, with more of the list on each page.",
+      "lockScreen": "A gauge, packed so far with the next item, or one line."
+    },
+    "setup": [
+      {
+        "name": "LIST",
+        "default": "Passport, Tickets, Wallet, Phone charger and 6 more",
+        "about": "1 to 12 short names, in the order you pack."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state."
+  }
+}

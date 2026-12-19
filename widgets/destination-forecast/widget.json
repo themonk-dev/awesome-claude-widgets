@@ -1,0 +1,31 @@
+{
+  "name": "Destination Forecast",
+  "prompt": "The weather for the next 5 days where you are going, with the temperature there now. Tap a day to see its hours, and Refresh to fetch it again. Open-Meteo, no key. Sample city: Lisbon.",
+  "hosts": ["geocoding-api.open-meteo.com", "api.open-meteo.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "The next 5 days of weather in the city you are going to, with each day's low to high and its hours.",
+    "tags": ["weather", "travel"],
+    "sizes": {
+      "small": "The city, the temperature there now and today's high and low.",
+      "medium": "Now and 5 day columns. Tap a day to see its hours, Back to return.",
+      "large": "Now, the hours of the picked day and a row per day with its range.",
+      "extraLarge": "Adds what to wear that day and the chance of rain each hour.",
+      "lockScreen": "The sky and temperature, today and tomorrow, or one line."
+    },
+    "setup": [
+      {
+        "name": "DESTINATION",
+        "default": "Lisbon",
+        "about": "The city you are going to, as you would type it in a map search."
+      }
+    ],
+    "data": "Looks up the city once with Open-Meteo, then reads its forecast every hour. Nothing about you is sent. Temperatures follow your iPhone's unit."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Top Podcasts Chart",
+  "prompt": "Apple Podcasts' most popular shows in my country, ranked, with cover, show name and publisher. A tap on a show opens it in Podcasts. Public data from Apple's RSS feed.",
+  "hosts": [
+    "rss.marketingtools.apple.com",
+    "is1-ssl.mzstatic.com",
+    "is2-ssl.mzstatic.com",
+    "is3-ssl.mzstatic.com",
+    "is4-ssl.mzstatic.com",
+    "is5-ssl.mzstatic.com",
+    "podcasts.apple.com"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "The 10 most popular shows on Apple Podcasts in one country, ranked, with their covers.",
+    "tags": ["podcasts", "music"],
+    "sizes": {
+      "small": "Number one with its cover and publisher.",
+      "medium": "The top shows with rank, cover and name, and Refresh.",
+      "large": "The top shows with rank, cover, name and publisher.",
+      "extraLarge": "All 10 shows."
+    },
+    "setup": [
+      {
+        "name": "COUNTRY",
+        "default": "gb",
+        "about": "The 2-letter Apple Podcasts store code in lower case, such as us, de or in."
+      }
+    ],
+    "data": "Reads Apple's public podcast chart every 6 hours, with covers from Apple's image servers. Nothing about you is sent. A tap on a show opens Apple Podcasts."
+  }
+}

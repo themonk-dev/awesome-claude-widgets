@@ -1,0 +1,35 @@
+{
+  "name": "Budget Envelopes",
+  "prompt": "A bar per budget category from my own Google Sheet, spent against budget and what is left, with Month and Week buttons. A tap on a bar opens that row of the sheet.",
+  "hosts": ["docs.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Sheets", "tools": ["get_values"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "What is left in each budget envelope this month or week, from your own Google Sheet.",
+    "tags": ["money", "budget"],
+    "sizes": {
+      "small": "What is left this month, then one envelope a page.",
+      "medium": "What is left with Month and Week, and two envelopes a page.",
+      "large": "The total, Month and Week, and six envelopes a page.",
+      "extraLarge": "Adds Spent, Budget and how many envelopes are over, with eight a page.",
+      "lockScreen": "A gauge of the month spent, what is left over a bar, or one line."
+    },
+    "setup": [
+      {
+        "name": "SHEET",
+        "default": "a made-up id",
+        "about": "Your sheet's id, the long part of its address after /d/."
+      },
+      {
+        "name": "RANGE",
+        "default": "Budget!A1:E21",
+        "about": "A top row of names, then one row a category: name, month budget, month spent, week budget, week spent."
+      },
+      { "name": "TAB_GID", "default": "0", "about": "The tab's gid, after #gid= in its address." },
+      { "name": "CURRENCY", "default": "GBP", "about": "The currency code of your amounts." }
+    ],
+    "data": "Reads the range through the Google Sheets connector once an hour. Only names and amounts are kept, and they are hidden when the iPhone is locked. A tap opens your sheet."
+  }
+}
