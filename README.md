@@ -26,8 +26,8 @@ Skills need code execution, so turn on **Code execution and file creation** in *
 
 Then ask for a widget in the Claude app on your iPhone or iPad, by name or in your own words, like
 "add a water tracker widget". If the catalog has it, Claude copies the finished widget as it is.
-If not, it offers to build a new one in the same style. You
-need iOS 26.4 or later and the latest Claude app.
+If not, it offers to build a new one in the same style. You need iOS 26.4 or later and the latest
+Claude app.
 
 <!-- widgets:start -->
 

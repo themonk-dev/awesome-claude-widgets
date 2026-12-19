@@ -35,18 +35,18 @@ article p {
   opacity: 0.7;
 }
 
-.renders {
+.screenshots {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   gap: 16px;
 }
 
-.renders img {
+.screenshots img {
   height: 180px;
   width: auto;
 }
 
-.renders img.accessory {
+.screenshots img.accessory {
   height: 72px;
 }

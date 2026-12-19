@@ -1,7 +1,7 @@
 {
   "about": "Base components for Claude app widgets on iPhone and iPad, and ready-made widgets built from them",
   "skill": {
-    "version": 3,
+    "version": 4,
     "add": "Add this skill: https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/skills/awesome-widgets/SKILL.md"
   },
   "designSystem": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/design-system/ds.js",

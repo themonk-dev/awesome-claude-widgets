@@ -18,5 +18,10 @@ not in a public issue. You'll get a reply within a week.
   once. Review widget pull requests with that in mind.
 - **Widgets:** run on the iPhone with only the hosts listed in their `widget.json`. Sample data is
   made up. `pnpm check` runs each widget in its own Node process that can only read the repo. Hosts
-  must be plain host names, and a widget that reads a connector or your location may only list
-  hosts in `scripts/reviewed-hosts.json`. Screenshots must be real PNG or JPEG files under 1 MB.
+  must be plain host names. A widget that reads private data (a connector, your location, or a
+  scheduled task's data) may only list hosts in `scripts/reviewed-hosts.json`, and may only fetch
+  from its `fetch` list; `link` hosts are only opened from a tap. Widget code can't print to the
+  check's output, and host rules it breaks fail the check even if the widget catches the error.
+  Screenshots must be real PNG or JPEG files under 1 MB.
+- **Scheduled tasks:** a feed widget's `task.txt` runs with access to the person's apps. It is
+  reviewed by hand, and the skill shows it to the person in full before setting it up.

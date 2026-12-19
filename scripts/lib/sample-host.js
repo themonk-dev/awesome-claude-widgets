@@ -25,13 +25,17 @@ const response = body => {
 
 // A state can set its own now, replies, connector, ask, location or data over the sample's, and
 // `offline: true` makes every fetch, connector, claude and location call fail, to show load errors.
-export const STATE_OVERRIDES = ["now", "replies", "connector", "ask", "location", "data"];
+const STATE_OVERRIDES = ["now", "replies", "connector", "ask", "location", "data"];
 
 const offline = async () => {
   throw new Error("The internet connection appears to be offline.");
 };
 
-export function makeHost(base, manifest, state = {}) {
+// Returns the services the widget sees, and the rules it broke. Breaking a rule (an unlisted host
+// or tool, location when widget.json says false) is thrown and also recorded, so a widget that
+// catches the error still fails the check. `fetchHosts`, when given, is the only hosts the widget
+// may fetch from; the rest of its hosts are for links.
+export function makeHost(base, manifest, state = {}, fetchHosts = null) {
   const sample = { ...base };
   for (const key of STATE_OVERRIDES) if (state[key] !== undefined) sample[key] = state[key];
   const hosts = new Set(manifest.hosts);
@@ -39,26 +43,32 @@ export function makeHost(base, manifest, state = {}) {
   const answers = sample.ask ?? [];
   let asked = 0;
   const stored = new Map(sample.data === undefined ? [] : [["data", structuredClone(sample.data)]]);
+  const violations = new Set();
+  const refuse = message => {
+    violations.add(message);
+    throw new Error(message);
+  };
 
-  const host = {
+  const services = {
     async fetch(url) {
       const { protocol, hostname } = new URL(String(url));
-      if (protocol !== "https:") throw new Error(`fetch must use https: ${url}`);
-      if (!hosts.has(hostname))
-        throw new Error(`fetch to ${hostname}, which widget.json doesn't list`);
+      if (protocol !== "https:") refuse(`fetch must use https: ${url}`);
+      if (!hosts.has(hostname)) refuse(`fetch to ${hostname}, which widget.json doesn't list`);
+      if (fetchHosts && !fetchHosts.has(hostname)) {
+        refuse(`fetch to ${hostname}, which is reviewed for links only`);
+      }
       return response(findReply(sample.replies ?? {}, String(url)));
     },
     location: {
       async current() {
-        if (manifest.location !== true)
-          throw new Error("location used, but widget.json says false");
+        if (manifest.location !== true) refuse("location used, but widget.json says false");
         if (!sample.location) throw new Error("sample.json has no location");
         return structuredClone(sample.location);
       },
     },
     connector: {
       async call(tool, input = {}) {
-        if (!tools.has(tool)) throw new Error(`connector tool ${tool} isn't in widget.json`);
+        if (!tools.has(tool)) refuse(`connector tool ${tool} isn't in widget.json`);
         const replies = sample.connector ?? {};
         const key = `${tool} ${JSON.stringify(input)}`;
         const reply = Object.hasOwn(replies, key) ? replies[key] : replies[tool];
@@ -79,10 +89,10 @@ export function makeHost(base, manifest, state = {}) {
     },
   };
   if (state.offline === true) {
-    host.fetch = offline;
-    host.location = { current: offline };
-    host.connector = { call: offline };
-    host.claude = { ask: offline };
+    services.fetch = offline;
+    services.location = { current: offline };
+    services.connector = { call: offline };
+    services.claude = { ask: offline };
   }
-  return host;
+  return { services, violations };
 }

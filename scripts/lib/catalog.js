@@ -22,7 +22,8 @@ const TABLE_END = "<!-- widgets:end -->";
 const PREVIEW_ORDER = ["medium", "small"];
 
 const previewOf = screenshots =>
-  PREVIEW_ORDER.map(name => screenshots.find(file => file.split(".")[0] === name)).find(Boolean);
+  PREVIEW_ORDER.map(name => screenshots.find(file => file.split(".")[0] === name)).find(Boolean) ??
+  screenshots[0];
 
 const exists = file =>
   access(file).then(

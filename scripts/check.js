@@ -2,6 +2,7 @@
 // it renders every size and Lock Screen accessory in every sample state without errors. Then
 // checks components.json against ds.js, and that index.json and the README table are current.
 import { execFile } from "node:child_process";
+import { randomUUID } from "node:crypto";
 import { access, lstat, readFile, readdir } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import path from "node:path";
@@ -14,6 +15,7 @@ import {
   buildReadme,
   skillVersions,
 } from "./lib/catalog.js";
+import { REVIEWED_FETCH, REVIEWED_LINK, readsPrivateData } from "./lib/hosts.js";
 import {
   DESIGN_SYSTEM,
   ROOT,
@@ -53,24 +55,20 @@ const SIZES = new Set([
   "controlCenter",
 ]);
 
-// Hosts a maintainer has checked. A widget that reads a connector or your location could send
-// that data to any host it lists, so it may only list these.
-const REVIEWED_HOSTS = new Set(
-  await readJson(path.join(import.meta.dirname, "reviewed-hosts.json")),
-);
-
 function checkHosts(manifest) {
   if (!Array.isArray(manifest.hosts)) return ["hosts should be a list"];
   const problems = [];
-  const readsPrivateData = Boolean(manifest.connector) || manifest.location === true;
+  // A widget that reads private data could send it to any host it lists, so it may only list
+  // reviewed hosts. The sample host also stops it fetching from hosts reviewed for links only.
+  const reviewedOnly = readsPrivateData(manifest);
   for (const host of manifest.hosts) {
     if (typeof host !== "string" || !HOST_NAME.test(host)) {
       problems.push(
         `host ${JSON.stringify(host)} should be a plain host name like api.example.com`,
       );
-    } else if (readsPrivateData && !REVIEWED_HOSTS.has(host)) {
+    } else if (reviewedOnly && !REVIEWED_FETCH.has(host) && !REVIEWED_LINK.has(host)) {
       problems.push(
-        `host ${host} needs review, since this widget reads a connector or your location; ` +
+        `host ${host} needs review, since this widget reads private data; ` +
           "add it to scripts/reviewed-hosts.json once checked",
       );
     }
@@ -89,12 +87,34 @@ const MANIFEST_KEYS = new Set([
   "about",
 ]);
 const UPDATE_KINDS = new Set(["clock", "poll", "routine"]);
+const TOOL = /^[\w-]{1,64}$/;
+
+// The installing agent reads updates too, so their words stay plain text.
+function checkUpdates(updates) {
+  if (!Array.isArray(updates) || !updates.every(update => UPDATE_KINDS.has(update?.kind))) {
+    return ["updates should be a list of clock, poll or routine entries"];
+  }
+  const problems = [];
+  for (const update of updates) {
+    for (const [key, value] of Object.entries(update)) {
+      if (typeof value === "string") problems.push(...checkText(`updates ${key}`, value));
+    }
+    if (
+      update.reads !== undefined &&
+      !(Array.isArray(update.reads) && update.reads.every(isText))
+    ) {
+      problems.push("updates reads should be a list of app names");
+    }
+  }
+  return problems;
+}
 
 function checkConnector(connector) {
   if (connector === null) return [];
   const { name, tools } = connector ?? {};
-  const toolsOk = Array.isArray(tools) && tools.length > 0 && tools.every(isText);
-  return isText(name) && toolsOk ? [] : ["connector should be null or { name, tools }"];
+  const toolsOk = Array.isArray(tools) && tools.length > 0 && tools.every(tool => TOOL.test(tool));
+  if (!toolsOk) return ["connector should be null or { name, tools } with plain tool names"];
+  return checkText("connector.name", name);
 }
 
 function checkManifest(manifest) {
@@ -118,9 +138,7 @@ function checkManifest(manifest) {
     problems.push("settings should be an empty list");
   }
   problems.push(...checkConnector(manifest.connector));
-  if (!Array.isArray(manifest.updates) || !manifest.updates.every(u => UPDATE_KINDS.has(u?.kind))) {
-    problems.push("updates should be a list of clock, poll or routine entries");
-  }
+  problems.push(...checkUpdates(manifest.updates));
   return problems;
 }
 
@@ -185,12 +203,14 @@ function checkAbout(about, source) {
 // Widget code is untrusted: run it in its own Node process that can read the repo and nothing
 // more. It can't write files, start processes or workers, or see environment variables.
 async function checkRenders(slug) {
+  const token = randomUUID();
   const args = [
     "--permission",
     `--allow-fs-read=${ROOT}`,
     "--disallow-code-generation-from-strings",
     RENDER_CHECK,
     slug,
+    token,
   ];
   try {
     const { stdout } = await promisify(execFile)(process.execPath, args, {
@@ -199,7 +219,8 @@ async function checkRenders(slug) {
       timeout: RENDER_TIMEOUT,
       maxBuffer: 1024 * 1024,
     });
-    const problems = JSON.parse(stdout.trimEnd().split("\n").at(-1));
+    const line = stdout.split("\n").find(output => output.startsWith(token));
+    const problems = line ? JSON.parse(line.slice(token.length)) : null;
     if (Array.isArray(problems) && problems.every(problem => typeof problem === "string")) {
       return problems;
     }
@@ -263,8 +284,9 @@ async function checkWidget(slug, designSystem) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
   const problems = [...checkManifest(manifest), ...checkAbout(manifest.about, source)];
-  problems.push(...checkSample(await readJson(widgetPath(slug, "sample.json")), manifest));
-  problems.push(...(await checkFeed(slug, manifest)));
+  const sample = await readJson(widgetPath(slug, "sample.json"));
+  problems.push(...checkSample(sample, manifest));
+  problems.push(...(await checkFeed(slug, manifest, sample)));
   problems.push(...(await checkScreenshots(slug)));
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
@@ -283,10 +305,10 @@ function checkComponents(designSystem, { tokens, components } = {}) {
     [...(designSystem.match(block)?.[1] ?? "").matchAll(pattern)].map(match => match[1]);
   const same = (a, b) => [...a].sort().join() === [...b].sort().join();
   const parts = components.map(part => part.name);
-  const returned = lines(
-    /^\s+(\w+),?$/gm,
-    /return \{\n([\s\S]*?)\n\s*\};\n\}\n\/\/ End of design system/,
-  );
+  // The parts are the last return block before the end marker.
+  const end = designSystem.indexOf("// End of design system");
+  const start = designSystem.lastIndexOf("return {\n", end);
+  const returned = [...designSystem.slice(start, end).matchAll(/^\s+(\w+),$/gm)].map(m => m[1]);
   const accents = lines(/^\s+(\w+): \{ fill:/gm, /const accents = \{\n([\s\S]*?)\n\};/);
   const colors = lines(/^\s+(\w+): both\(/gm, /const palette = \{\n([\s\S]*?)\n\};/);
   const sizes = Object.fromEntries(
@@ -310,6 +332,18 @@ function checkComponents(designSystem, { tokens, components } = {}) {
 
 // The states the check renders, and the made-up replies it answers fetch with. Replies may only
 // come from hosts the widget lists, so the sample can't hide a call the widget makes elsewhere.
+const STATE_KEYS = new Set([
+  "name",
+  "taps",
+  "offline",
+  "now",
+  "replies",
+  "connector",
+  "ask",
+  "location",
+  "data",
+]);
+
 function checkSample(sample, manifest) {
   const problems = [];
   if (!Array.isArray(sample.states) || sample.states.length === 0) {
@@ -319,6 +353,13 @@ function checkSample(sample, manifest) {
   }
   if (Number.isNaN(Date.parse(sample.now))) problems.push("sample.json needs a now date");
   const states = Array.isArray(sample.states) ? sample.states : [];
+  for (const state of states) {
+    const unknown = Object.keys(state ?? {}).filter(key => !STATE_KEYS.has(key));
+    if (unknown.length > 0) problems.push(`sample state ${state.name} has unknown ${unknown}`);
+    if (state?.offline !== undefined && typeof state.offline !== "boolean") {
+      problems.push(`sample state ${state.name}: offline should be true or false`);
+    }
+  }
   if (states.some(state => state.now !== undefined && Number.isNaN(Date.parse(state.now)))) {
     problems.push("a sample.json state has a now that isn't a date");
   }
@@ -336,7 +377,9 @@ function checkSample(sample, manifest) {
 // (data.json). Both or neither, and only for a widget whose updates include a routine.
 const TASK_MAX = 4000;
 
-async function checkFeed(slug, manifest) {
+const DATA_MAX = 64 * 1024;
+
+async function checkFeed(slug, manifest, sample) {
   const task = await readFile(widgetPath(slug, "task.txt"), "utf8").catch(() => null);
   const data = await readFile(widgetPath(slug, "data.json"), "utf8").catch(() => null);
   const routine = manifest.updates?.some(update => update?.kind === "routine");
@@ -351,10 +394,16 @@ async function checkFeed(slug, manifest) {
     problems.push(`task.txt should be plain text under ${TASK_MAX} characters, with no em dashes`);
   }
   if (data !== null) {
+    if (data.length > DATA_MAX) problems.push("data.json is over 64 KB");
+    let parsed;
     try {
-      JSON.parse(data);
+      parsed = JSON.parse(data);
     } catch {
       problems.push("data.json isn't valid JSON");
+    }
+    // The check draws sample.data, so it must be what a new install starts with.
+    if (parsed !== undefined && JSON.stringify(parsed) !== JSON.stringify(sample.data)) {
+      problems.push("data.json should match the data in sample.json");
     }
   }
   return problems;
@@ -385,7 +434,9 @@ async function mapPooled(items, task) {
 
 const designSystem = await readFile(DESIGN_SYSTEM, "utf8");
 // `node scripts/check.js <slug> ...` checks only those widgets and skips the index.
-const only = process.argv.slice(2).filter(slug => /^[a-z0-9-]+$/.test(slug));
+const only = process.argv.slice(2);
+const badNames = only.filter(slug => !/^[a-z0-9-]+$/.test(slug));
+if (badNames.length > 0) throw new Error(`not widget names: ${badNames.join(", ")}`);
 const slugs = only.length > 0 ? only : await listWidgets();
 const strays = (await readdir(WIDGETS_DIR, { withFileTypes: true })).filter(entry =>
   entry.isSymbolicLink(),

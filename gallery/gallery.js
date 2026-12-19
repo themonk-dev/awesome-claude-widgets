@@ -17,7 +17,7 @@ function widgetCard({ slug, name, summary, screenshots }) {
   const images = document.createElement("div");
   title.textContent = name;
   text.textContent = summary;
-  images.className = "renders";
+  images.className = "screenshots";
   images.append(...screenshots.map(file => screenshotImage(slug, file)));
   card.append(title, text, images);
   return card;

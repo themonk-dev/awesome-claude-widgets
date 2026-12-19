@@ -64,11 +64,13 @@ function makeNode(type, args) {
 export const HOST_GLOBALS = ["fetch", "location", "connector", "claude", "storage"];
 
 // Runs a widget.js file and returns the `widget` object it defines. `host` holds the services in
-// HOST_GLOBALS; widgets that don't use them can leave it out.
-export function loadWidget(source, filename, host = {}) {
-  const sandbox = { console, ...host };
+// HOST_GLOBALS. The widget gets a console that prints nothing, so it can't write to the check's
+// output, and its own realm can't build code from strings.
+export function loadWidget(source, filename, host) {
+  const sandbox = { ...host };
   for (const type of NODE_TYPES) sandbox[type] = (...args) => makeNode(type, args);
-  vm.createContext(sandbox);
+  vm.createContext(sandbox, { codeGeneration: { strings: false, wasm: false } });
+  vm.runInContext("globalThis.console = { log() {}, info() {}, warn() {}, error() {} };", sandbox);
   vm.runInContext(source, sandbox, { filename, timeout: 1000 });
   return sandbox.widget;
 }

@@ -4,6 +4,7 @@
 // environment variables. Prints the problems as a JSON list on the last line.
 import { readFile } from "node:fs/promises";
 import { isNode, loadWidget } from "./runtime.js";
+import { REVIEWED_FETCH, readsPrivateData } from "./hosts.js";
 import { makeHost } from "./sample-host.js";
 import { readJson, widgetPath } from "./widgets.js";
 
@@ -62,7 +63,9 @@ async function prepare(widget, ctx) {
 }
 
 async function checkState(source, file, manifest, sample, state, device) {
-  const widget = loadWidget(source, file, makeHost(sample, manifest, state));
+  const fetchHosts = readsPrivateData(manifest) ? REVIEWED_FETCH : null;
+  const host = makeHost(sample, manifest, state, fetchHosts);
+  const widget = loadWidget(source, file, host.services);
   const now = Date.parse(state.now ?? sample.now);
   const ctx = {
     ...device,
@@ -90,6 +93,7 @@ async function checkState(source, file, manifest, sample, state, device) {
   const entries = widget.timeline?.(ctx) ?? [];
   if (entries.length > 60) problems.push(`${label}: timeline has over 60 entries`);
   if (entries.some(entry => !(entry.at > now))) problems.push(`${label}: timeline entry not ahead`);
+  problems.push(...[...host.violations].map(violation => `${label}: ${violation}`));
   return problems;
 }
 
@@ -98,7 +102,7 @@ async function checkRenders(slug) {
   const source = await readFile(file, "utf8");
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const sample = await readJson(widgetPath(slug, "sample.json"));
-  const widget = loadWidget(source, file, makeHost(sample, manifest));
+  const widget = loadWidget(source, file, makeHost(sample, manifest).services);
   const problems = [];
   if (widget?.layout !== 2) problems.push("widget.layout should be 2");
   if (typeof widget?.render !== "function") return [...problems, "widget.render is missing"];
@@ -111,5 +115,7 @@ async function checkRenders(slug) {
   return problems;
 }
 
-const problems = await checkRenders(process.argv[2]).catch(error => [error.message]);
-process.stdout.write(`\n${JSON.stringify(problems)}\n`);
+// check.js passes a random token and only reads the line that starts with it.
+const [slug, token] = process.argv.slice(2);
+const problems = await checkRenders(slug).catch(error => [error.message]);
+process.stdout.write(`\n${token}${JSON.stringify(problems)}\n`);
