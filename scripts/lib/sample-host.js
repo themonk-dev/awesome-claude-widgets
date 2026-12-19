@@ -23,14 +23,24 @@ const response = body => {
   };
 };
 
-export function makeHost(sample, manifest) {
+// A state can set its own now, replies, connector, ask, location or data over the sample's, and
+// `offline: true` makes every fetch, connector, claude and location call fail, to show load errors.
+export const STATE_OVERRIDES = ["now", "replies", "connector", "ask", "location", "data"];
+
+const offline = async () => {
+  throw new Error("The internet connection appears to be offline.");
+};
+
+export function makeHost(base, manifest, state = {}) {
+  const sample = { ...base };
+  for (const key of STATE_OVERRIDES) if (state[key] !== undefined) sample[key] = state[key];
   const hosts = new Set(manifest.hosts);
   const tools = new Set(manifest.connector?.tools ?? []);
   const answers = sample.ask ?? [];
   let asked = 0;
   const stored = new Map(sample.data === undefined ? [] : [["data", structuredClone(sample.data)]]);
 
-  return {
+  const host = {
     async fetch(url) {
       const { protocol, hostname } = new URL(String(url));
       if (protocol !== "https:") throw new Error(`fetch must use https: ${url}`);
@@ -68,4 +78,11 @@ export function makeHost(sample, manifest) {
       set: (key, value) => void stored.set(key, structuredClone(value)),
     },
   };
+  if (state.offline === true) {
+    host.fetch = offline;
+    host.location = { current: offline };
+    host.connector = { call: offline };
+    host.claude = { ask: offline };
+  }
+  return host;
 }

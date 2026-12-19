@@ -318,7 +318,12 @@ function checkSample(sample, manifest) {
     problems.push("each sample.json state needs a name and a taps list");
   }
   if (Number.isNaN(Date.parse(sample.now))) problems.push("sample.json needs a now date");
-  for (const url of Object.keys(sample.replies ?? {})) {
+  const states = Array.isArray(sample.states) ? sample.states : [];
+  if (states.some(state => state.now !== undefined && Number.isNaN(Date.parse(state.now)))) {
+    problems.push("a sample.json state has a now that isn't a date");
+  }
+  const replies = [sample, ...states].flatMap(part => Object.keys(part?.replies ?? {}));
+  for (const url of new Set(replies)) {
     const host = URL.canParse(url) ? new URL(url).hostname : null;
     if (!manifest.hosts?.includes(host)) {
       problems.push(`sample.json reply ${url} isn't on a host in widget.json`);

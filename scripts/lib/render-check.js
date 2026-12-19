@@ -62,8 +62,8 @@ async function prepare(widget, ctx) {
 }
 
 async function checkState(source, file, manifest, sample, state, device) {
-  const widget = loadWidget(source, file, makeHost(sample, manifest));
-  const now = Date.parse(sample.now);
+  const widget = loadWidget(source, file, makeHost(sample, manifest, state));
+  const now = Date.parse(state.now ?? sample.now);
   const ctx = {
     ...device,
     state: structuredClone(widget.initialState ?? {}),
