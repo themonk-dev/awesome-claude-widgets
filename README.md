@@ -17,12 +17,17 @@ widget's code and makes it for you. You need iOS 26.4 or later and the latest Cl
 
 <!-- widgets:end -->
 
+Or add the [claude-widgets skill](skills/claude-widgets/SKILL.md) to Claude and just ask, like "add
+a water tracker widget". It looks the widget up in [`index.json`](index.json), shows you a preview
+and builds it.
+
 ## Layout
 
 ```
 index.json      every widget with its links, built from each widget.json
 widgets/<name>/ code, widget.json (settings and what it shows), sample states, renders
 design-system/  shared look: colours, type and parts (ds.js)
+skills/         skill that finds and builds a widget from index.json
 gallery/        static preview page for GitHub Pages
 scripts/        check, design system sync and index build
 ```
