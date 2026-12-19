@@ -1,10 +1,12 @@
 import js from "@eslint/js";
 import globals from "globals";
 
-import { NODE_TYPES } from "./scripts/lib/runtime.js";
+import { HOST_GLOBALS, NODE_TYPES } from "./scripts/lib/runtime.js";
 
 // What the Claude widget host provides to widget.js.
-const widgetHost = Object.fromEntries(NODE_TYPES.map(name => [name, "readonly"]));
+const widgetHost = Object.fromEntries(
+  [...NODE_TYPES, ...HOST_GLOBALS].map(name => [name, "readonly"]),
+);
 
 export default [
   { ignores: ["node_modules/"] },

@@ -78,8 +78,30 @@ function checkHosts(manifest) {
   return problems;
 }
 
+const MANIFEST_KEYS = new Set([
+  "name",
+  "prompt",
+  "hosts",
+  "location",
+  "settings",
+  "connector",
+  "updates",
+  "about",
+]);
+const UPDATE_KINDS = new Set(["clock", "poll", "routine"]);
+
+function checkConnector(connector) {
+  if (connector === null) return [];
+  const { name, tools } = connector ?? {};
+  const toolsOk = Array.isArray(tools) && tools.length > 0 && tools.every(isText);
+  return isText(name) && toolsOk ? [] : ["connector should be null or { name, tools }"];
+}
+
 function checkManifest(manifest) {
   const problems = [];
+  for (const key of Object.keys(manifest)) {
+    if (!MANIFEST_KEYS.has(key)) problems.push(`widget.json has an unknown field: ${key}`);
+  }
   const words = manifest.name?.split(" ").length ?? 0;
   if (words < 2 || words > 4) problems.push("name should be 2 to 4 words");
   problems.push(...checkText("name", manifest.name));
@@ -95,7 +117,10 @@ function checkManifest(manifest) {
   if (!Array.isArray(manifest.settings) || manifest.settings.length > 0) {
     problems.push("settings should be an empty list");
   }
-  if (!Array.isArray(manifest.updates)) problems.push("updates should be a list");
+  problems.push(...checkConnector(manifest.connector));
+  if (!Array.isArray(manifest.updates) || !manifest.updates.every(u => UPDATE_KINDS.has(u?.kind))) {
+    problems.push("updates should be a list of clock, poll or routine entries");
+  }
   return problems;
 }
 
@@ -203,7 +228,6 @@ async function checkScreenshots(slug) {
   const problems = [];
   const seen = new Set();
   for (const file of await readdir(widgetPath(slug, "screenshots"))) {
-    if (file === ".gitkeep") continue;
     const where = `screenshots/${file}`;
     const name = file.match(SCREENSHOT)?.[1];
     if (!SHOT_NAMES.has(name)) {
@@ -239,6 +263,7 @@ async function checkWidget(slug, designSystem) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
   const problems = [...checkManifest(manifest), ...checkAbout(manifest.about, source)];
+  problems.push(...checkSample(await readJson(widgetPath(slug, "sample.json")), manifest));
   problems.push(...(await checkScreenshots(slug)));
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
@@ -282,6 +307,25 @@ function checkComponents(designSystem, { tokens, components } = {}) {
   return problems.map(problem => `design-system/components.json: ${problem}`);
 }
 
+// The states the check renders, and the made-up replies it answers fetch with. Replies may only
+// come from hosts the widget lists, so the sample can't hide a call the widget makes elsewhere.
+function checkSample(sample, manifest) {
+  const problems = [];
+  if (!Array.isArray(sample.states) || sample.states.length === 0) {
+    problems.push("sample.json needs at least one state");
+  } else if (!sample.states.every(state => isText(state?.name) && Array.isArray(state.taps))) {
+    problems.push("each sample.json state needs a name and a taps list");
+  }
+  if (Number.isNaN(Date.parse(sample.now))) problems.push("sample.json needs a now date");
+  for (const url of Object.keys(sample.replies ?? {})) {
+    const host = URL.canParse(url) ? new URL(url).hostname : null;
+    if (!manifest.hosts?.includes(host)) {
+      problems.push(`sample.json reply ${url} isn't on a host in widget.json`);
+    }
+  }
+  return problems;
+}
+
 // index.json and the README table are built from the repo, so they must match it.
 async function checkIndex() {
   const index = await buildIndex();
@@ -306,7 +350,9 @@ async function mapPooled(items, task) {
 }
 
 const designSystem = await readFile(DESIGN_SYSTEM, "utf8");
-const slugs = await listWidgets();
+// `node scripts/check.js <slug> ...` checks only those widgets and skips the index.
+const only = process.argv.slice(2).filter(slug => /^[a-z0-9-]+$/.test(slug));
+const slugs = only.length > 0 ? only : await listWidgets();
 const strays = (await readdir(WIDGETS_DIR, { withFileTypes: true })).filter(entry =>
   entry.isSymbolicLink(),
 );
@@ -323,7 +369,7 @@ if (!versions.metadata || versions.metadata !== versions.body) {
   failures.push("skills/awesome-widgets/SKILL.md: metadata version and text version should match");
 }
 // The index reads every widget.json, so it is only built once they all pass.
-if (failures.length === 0) failures.push(...(await checkIndex()));
+if (failures.length === 0 && only.length === 0) failures.push(...(await checkIndex()));
 
 if (failures.length > 0) {
   console.error(failures.join("\n"));

@@ -4,6 +4,7 @@
 // environment variables. Prints the problems as a JSON list on the last line.
 import { readFile } from "node:fs/promises";
 import { isNode, loadWidget } from "./runtime.js";
+import { makeHost } from "./sample-host.js";
 import { readJson, widgetPath } from "./widgets.js";
 
 const FAMILIES = {
@@ -42,12 +43,26 @@ function checkTree(node, widget, where) {
   return problems;
 }
 
-async function tap(widget, ctx, action) {
+// A tap is an action name, or [name, params] for an action that takes params (a row's id).
+async function tap(widget, ctx, step) {
+  const [action, params] = Array.isArray(step) ? step : [step];
   if (!widget.actions?.[action]) throw new Error(`sample taps unknown action "${action}"`);
-  await widget.actions[action](ctx);
+  await widget.actions[action](ctx, params);
 }
 
-async function checkState(widget, sample, state, device) {
+// Like the iPhone: load first, then the taps. A load that throws leaves ctx.loadError set.
+async function prepare(widget, ctx) {
+  if (typeof widget.load !== "function") return;
+  try {
+    const patch = await widget.load(ctx);
+    if (patch && typeof patch === "object") Object.assign(ctx.state, patch);
+  } catch (error) {
+    ctx.loadError = String(error?.message ?? error);
+  }
+}
+
+async function checkState(source, file, manifest, sample, state, device) {
+  const widget = loadWidget(source, file, makeHost(sample, manifest));
   const now = Date.parse(sample.now);
   const ctx = {
     ...device,
@@ -57,7 +72,8 @@ async function checkState(widget, sample, state, device) {
     process: "widget",
     isPreview: false,
   };
-  for (const action of state.taps) await tap(widget, ctx, action);
+  await prepare(widget, ctx);
+  for (const step of state.taps) await tap(widget, ctx, step);
 
   const problems = [];
   const label = `${state.name}, ${device.locale}`;
@@ -79,15 +95,17 @@ async function checkState(widget, sample, state, device) {
 
 async function checkRenders(slug) {
   const file = widgetPath(slug, "widget.js");
-  const widget = loadWidget(await readFile(file, "utf8"), file);
+  const source = await readFile(file, "utf8");
+  const manifest = await readJson(widgetPath(slug, "widget.json"));
+  const sample = await readJson(widgetPath(slug, "sample.json"));
+  const widget = loadWidget(source, file, makeHost(sample, manifest));
   const problems = [];
   if (widget?.layout !== 2) problems.push("widget.layout should be 2");
   if (typeof widget?.render !== "function") return [...problems, "widget.render is missing"];
 
-  const sample = await readJson(widgetPath(slug, "sample.json"));
   for (const state of sample.states) {
     for (const device of DEVICES) {
-      problems.push(...(await checkState(widget, sample, state, device)));
+      problems.push(...(await checkState(source, file, manifest, sample, state, device)));
     }
   }
   return problems;

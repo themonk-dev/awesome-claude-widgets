@@ -60,9 +60,13 @@ function makeNode(type, args) {
   return node;
 }
 
-// Runs a widget.js file and returns the `widget` object it defines.
-export function loadWidget(source, filename) {
-  const sandbox = { console };
+// What the widget host gives widget code besides nodes. The check fills these from sample.json.
+export const HOST_GLOBALS = ["fetch", "location", "connector", "claude", "storage"];
+
+// Runs a widget.js file and returns the `widget` object it defines. `host` holds the services in
+// HOST_GLOBALS; widgets that don't use them can leave it out.
+export function loadWidget(source, filename, host = {}) {
+  const sandbox = { console, ...host };
   for (const type of NODE_TYPES) sandbox[type] = (...args) => makeNode(type, args);
   vm.createContext(sandbox);
   vm.runInContext(source, sandbox, { filename, timeout: 1000 });

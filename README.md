@@ -59,6 +59,10 @@ pnpm verify   # format check, lint and widget check
 
 - Describe a widget in the `about` block of its `widget.json`: a one-line summary, tags, what each
   size shows, the constants people can change and where its data goes.
+- `sample.json` holds the states the check draws: `now`, `timeZone` and `states` (each a name and
+  its taps), plus made-up `replies` for fetch, `connector` replies, `ask` answers, a `location` and
+  feed `data` when the widget uses them. The check never reaches the network.
+- `node scripts/check.js <name>` checks one widget.
 - Real iPhone screenshots go in `screenshots/`, named for the size: `medium.png`, `small-dark.jpg`,
   `circular.png` and so on (PNG or JPEG, up to 1 MB). The index and gallery show them.
 - When you change the skill, bump its version in both places in `SKILL.md`. `index.json` carries
