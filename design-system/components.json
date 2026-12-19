@@ -39,7 +39,7 @@
     },
     {
       "name": "ring",
-      "call": "ring(diameter, share, center?)",
+      "call": "ring(diameter, share, center?, { lineWidth?, color? })",
       "use": "Progress as a thick ring from 0 to 1, with something in its centre."
     },
     {
@@ -104,23 +104,23 @@
     },
     {
       "name": "bar",
-      "call": "bar(share, { height? })",
+      "call": "bar(share, { height?, color? })",
       "use": "A horizontal bar filled from 0 to 1."
     },
     {
       "name": "barRow",
-      "call": "barRow(name, value, share)",
+      "call": "barRow(name, value, share, { color? })",
       "use": "A name and value over a bar."
     },
     {
       "name": "rings",
-      "call": "rings(diameter, shares, center?)",
-      "use": "Rings inside each other, one per share."
+      "call": "rings(diameter, shares, center?, colors?)",
+      "use": "Rings inside each other, one per share, all the same width and each in its own colour from accentSeries."
     },
     {
       "name": "curve",
       "call": "curve(values, { height? })",
-      "use": "A smooth line chart with a soft fill under it."
+      "use": "A smooth line chart with a soft fill under it and no axis labels."
     },
     {
       "name": "timer",
@@ -161,6 +161,16 @@
       "name": "track",
       "call": "track",
       "use": "The accent at 20%, for the empty part of rings, bars and columns."
+    },
+    {
+      "name": "accentSeries",
+      "call": "accentSeries[index]",
+      "use": "Accent names for parts that sit side by side, the widget accent first. Pass one as color."
+    },
+    {
+      "name": "tone",
+      "call": "tone(name)",
+      "use": "The fill and text colours of an accent by name, for words that match a series colour."
     }
   ]
 }
