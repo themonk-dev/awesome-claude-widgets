@@ -1,7 +1,8 @@
-// Checks every widget: its files, its widget.json, its copy of the design system, and that it
-// renders every size and Lock Screen accessory in every sample state without errors.
+// Checks every widget: its files, widget.json, screenshots, copy of the design system, and that
+// it renders every size and Lock Screen accessory in every sample state without errors. Then
+// checks components.json against ds.js, and that index.json and the README table are current.
 import { execFile } from "node:child_process";
-import { access, readFile, readdir } from "node:fs/promises";
+import { access, lstat, readFile, readdir } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -86,6 +87,7 @@ function checkManifest(manifest) {
   const problems = [];
   const words = manifest.name?.split(" ").length ?? 0;
   if (words < 2 || words > 4) problems.push("name should be 2 to 4 words");
+  problems.push(...checkText("name", manifest.name));
   if (typeof manifest.prompt !== "string") {
     problems.push("prompt should be a string");
   } else {
@@ -104,37 +106,59 @@ function checkManifest(manifest) {
 
 const isText = value => typeof value === "string" && value.trim().length > 0;
 
+// Catalog text lands in the README table and in what agents read, so it stays plain: no
+// Markdown or HTML, no links and no line breaks.
+const UNSAFE_TEXT = /[|`[\]<>\n]|[a-z]+:\/\/|www\./i;
+
+function checkText(where, value) {
+  if (!isText(value)) return [`${where} should be text`];
+  if (UNSAFE_TEXT.test(value)) return [`${where} should be plain text, with no links or markup`];
+  if (value.includes("\u2014")) return [`${where} should not use em dashes`];
+  return [];
+}
+
 // The about block: what the widget shows at each size, the constants you can change and where
 // its data goes. It feeds index.json and the README, so it is checked like code.
 function checkAbout(about, source) {
   if (typeof about !== "object" || about === null) return ["about should be an object"];
   const problems = [];
-  if (!isText(about.summary) || about.summary.length > SUMMARY_MAX) {
-    problems.push(`about.summary should be 1 to ${SUMMARY_MAX} characters`);
+  problems.push(...checkText("about.summary", about.summary));
+  if (about.summary?.length > SUMMARY_MAX) {
+    problems.push(`about.summary is over ${SUMMARY_MAX} characters`);
   }
   const { tags } = about;
-  if (!Array.isArray(tags) || tags.length < 1 || tags.length > 4 || !tags.every(t => TAG.test(t))) {
-    problems.push("about.tags should be 1 to 4 lowercase words, like health or to-do");
+  const goodTag = tag => typeof tag === "string" && TAG.test(tag);
+  if (
+    !Array.isArray(tags) ||
+    tags.length < 1 ||
+    tags.length > 4 ||
+    !tags.every(goodTag) ||
+    new Set(tags).size !== tags.length
+  ) {
+    problems.push("about.tags should be 1 to 4 different lowercase words, like health or to-do");
   }
   const sizes = Object.entries(about.sizes ?? {});
   if (!sizes.some(([size]) => size === "small")) problems.push("about.sizes should have small");
   for (const [size, text] of sizes) {
     if (!SIZES.has(size)) problems.push(`about.sizes.${size} isn't a size`);
-    else if (!isText(text)) problems.push(`about.sizes.${size} should say what it shows`);
+    else problems.push(...checkText(`about.sizes.${size}`, text));
   }
   if (!Array.isArray(about.setup)) {
     problems.push("about.setup should be a list, empty if nothing can be changed");
   } else {
     for (const item of about.setup) {
-      if (!CONSTANT.test(item?.name ?? "") || !isText(item.default) || !isText(item.about)) {
-        problems.push("each about.setup item needs a CONSTANT_NAME, a default and an about");
-      } else if (!new RegExp(`^const ${item.name} = `, "m").test(source)) {
+      if (!CONSTANT.test(item?.name ?? "")) {
+        problems.push("each about.setup item needs a CONSTANT_NAME");
+        continue;
+      }
+      problems.push(...checkText(`about.setup ${item.name} default`, item.default));
+      problems.push(...checkText(`about.setup ${item.name} about`, item.about));
+      if (!new RegExp(`^const ${item.name} = `, "m").test(source)) {
         problems.push(`about.setup names ${item.name}, which widget.js doesn't define`);
       }
     }
   }
-  if (!isText(about.data)) problems.push("about.data should say where the widget's data goes");
-  if (JSON.stringify(about).includes("\u2014")) problems.push("about should not use em dashes");
+  problems.push(...checkText("about.data", about.data));
   return problems;
 }
 
@@ -193,19 +217,31 @@ async function checkSvgs(slug) {
 }
 
 async function checkScreenshots(slug, renders) {
-  const files = await readdir(widgetPath(slug, "screenshots")).catch(() => []);
+  const folder = await lstat(widgetPath(slug, "screenshots")).catch(() => null);
+  if (!folder) return [];
+  if (!folder.isDirectory()) return ["screenshots should be a folder"];
   const problems = [];
-  for (const file of files) {
+  const seen = new Set();
+  for (const file of await readdir(widgetPath(slug, "screenshots"))) {
     if (file === ".gitkeep") continue;
+    const where = `screenshots/${file}`;
     const name = file.match(SCREENSHOT)?.[1];
     if (!name || !renders.includes(name)) {
-      problems.push(`screenshots/${file} should be <size>.png or .jpg, named like a render`);
+      problems.push(`${where} should be named like a render: <render>.png, .jpg or .jpeg`);
       continue;
     }
-    const image = await readFile(widgetPath(slug, `screenshots/${file}`));
-    if (image.length > SCREENSHOT_MAX) problems.push(`screenshots/${file} is over 1 MB`);
-    if (!IMAGE_START.some(start => image.subarray(0, start.length).equals(start))) {
-      problems.push(`screenshots/${file} isn't a PNG or JPEG`);
+    if (seen.has(name)) problems.push(`${where} is a second screenshot of ${name}`);
+    seen.add(name);
+    const info = await lstat(widgetPath(slug, where));
+    if (!info.isFile()) {
+      problems.push(`${where} should be a file`);
+    } else if (info.size > SCREENSHOT_MAX) {
+      problems.push(`${where} is over 1 MB`);
+    } else {
+      const image = await readFile(widgetPath(slug, where));
+      if (!IMAGE_START.some(start => image.subarray(0, start.length).equals(start))) {
+        problems.push(`${where} isn't a PNG or JPEG`);
+      }
     }
   }
   return problems;
@@ -235,33 +271,38 @@ async function checkWidget(slug, designSystem) {
 }
 
 // components.json describes ds.js for agents, so its parts and tokens must match the code.
-function checkComponents(designSystem, { tokens, components }) {
-  const block = name =>
-    designSystem.match(new RegExp(`const ${name} = \\{([\\s\\S]*?)\\n\\};`))?.[1];
-  const keys = (text = "") => [...text.matchAll(/^\s+(\w+)[:,]/gm)].map(match => match[1]);
-  const same = (a, b) => [...a].sort().join() === [...b].sort().join();
-  const returned = designSystem.match(/return \{([^}]*)\};\n\}\n\/\/ End of design system/)?.[1];
-  const problems = [];
-  if (
-    !same(
-      components.map(part => part.name),
-      keys(returned),
-    )
-  ) {
-    problems.push("components.json parts don't match what designSystem() returns");
+// ds.js keeps one entry per line in these blocks, which is what the patterns below rely on.
+function checkComponents(designSystem, { tokens, components } = {}) {
+  if (!Array.isArray(components) || !Array.isArray(tokens?.accents)) {
+    return ["design-system/components.json needs tokens and components lists"];
   }
-  if (!same(tokens.accents, keys(block("accents"))))
-    problems.push("components.json accents differ");
-  if (!same(tokens.colors, keys(block("palette")))) problems.push("components.json colors differ");
-  const sizes = designSystem.match(/const fontSize = (\{[^}]*\});/)?.[1];
-  const parsed = sizes ? JSON.parse(sizes.replace(/(\w+):/g, '"$1":')) : null;
-  if (JSON.stringify(parsed) !== JSON.stringify(tokens.fontSize)) {
-    problems.push("components.json fontSize differs");
+  const lines = (pattern, block) =>
+    [...(designSystem.match(block)?.[1] ?? "").matchAll(pattern)].map(match => match[1]);
+  const same = (a, b) => [...a].sort().join() === [...b].sort().join();
+  const parts = components.map(part => part.name);
+  const returned = lines(
+    /^\s+(\w+),?$/gm,
+    /return \{\n([\s\S]*?)\n\s*\};\n\}\n\/\/ End of design system/,
+  );
+  const accents = lines(/^\s+(\w+): \{ fill:/gm, /const accents = \{\n([\s\S]*?)\n\};/);
+  const colors = lines(/^\s+(\w+): both\(/gm, /const palette = \{\n([\s\S]*?)\n\};/);
+  const sizes = Object.fromEntries(
+    lines(/(\w+: \d+)/g, /const fontSize = \{([^}]*)\};/).map(pair => {
+      const [key, value] = pair.split(": ");
+      return [key, Number(value)];
+    }),
+  );
+  const problems = [];
+  if (!same(parts, returned)) problems.push("parts don't match what designSystem() returns");
+  if (!same(tokens.accents, accents)) problems.push("accents don't match ds.js");
+  if (!same(tokens.colors ?? [], colors)) problems.push("colors don't match ds.js");
+  if (JSON.stringify(sizes) !== JSON.stringify(tokens.fontSize)) {
+    problems.push("fontSize doesn't match ds.js");
   }
   if (!components.every(part => isText(part.call) && isText(part.use))) {
     problems.push("each component needs a call and a use");
   }
-  return problems.map(problem => `design-system/${problem}`);
+  return problems.map(problem => `design-system/components.json: ${problem}`);
 }
 
 // index.json and the README table are built from the repo, so they must match it.

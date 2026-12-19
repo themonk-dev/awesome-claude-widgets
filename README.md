@@ -4,8 +4,7 @@ Base components for building Home Screen and Lock Screen widgets in the Claude a
 iPad, and ready-made widgets built from them.
 
 - **Base components:** [`design-system/`](design-system/) holds the parts (hero numbers, rings,
-  columns, buttons) and the theme tokens (8 accents, type sizes, colours), in the style of Apple's
-  own widgets. [`components.json`](design-system/components.json) lists them for agents.
+  columns, buttons) and the theme tokens (8 accents, type sizes, colours). [`components.json`](design-system/components.json) lists them for agents.
 - **Widgets:** finished examples in [`widgets/`](widgets/), each made from those parts. See the
   [gallery](https://themonk-dev.github.io/awesome-claude-widgets/gallery/).
 
@@ -26,8 +25,8 @@ Skills need code execution, so turn on **Code execution and file creation** in *
 <!-- Screenshot of adding the skill goes here. -->
 
 Then ask for a widget in the Claude app on your iPhone or iPad, by name or in your own words, like
-"add a water tracker widget". If the catalog has it, Claude copies the finished widget as it is,
-with nothing to design or wait for. If not, it offers to build a new one in the same style. You
+"add a water tracker widget". If the catalog has it, Claude copies the finished widget as it is.
+If not, it offers to build a new one in the same style. You
 need iOS 26.4 or later and the latest Claude app.
 
 <!-- widgets:start -->
@@ -60,8 +59,8 @@ pnpm verify   # format check, lint and widget check
 
 - Describe a widget in the `about` block of its `widget.json`: a one-line summary, tags, what each
   size shows, the constants people can change and where its data goes.
-- Real iPhone screenshots go in `screenshots/<size>.png` (or `.jpg`, up to 1 MB), named like the
-  render they replace. The index and gallery show them in place of the render.
+- Real iPhone screenshots go in `screenshots/<render>.png`, `.jpg` or `.jpeg` (up to 1 MB), named
+  like the render they replace, such as `medium.png`. The index and gallery show them in place of the render.
 - `pnpm index` rebuilds `index.json` and the table above. `pnpm check` fails if either is out of
   date.
 - When you add or change a part in `ds.js`, list it in `design-system/components.json`. The check

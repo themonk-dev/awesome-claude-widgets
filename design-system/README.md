@@ -31,6 +31,8 @@ Call `designSystem("blue")` once per widget. It returns:
 | `primaryButton` | The main action, full width                                  |
 | `iconButton`    | A round icon button, such as Undo                            |
 | `icon`          | A filled icon in the accent colour                           |
+| `accent`        | The accent: `fill` for shapes, `text` for words and icons    |
+| `track`         | The accent at 20%, for empty parts of rings and columns      |
 
 [`components.json`](components.json) lists the same parts and tokens for agents, and `index.json`
 carries them. Keep it in step with `ds.js`; the check fails if they differ.

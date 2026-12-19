@@ -3,6 +3,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import prettier from "prettier";
+import packageJson from "../../package.json" with { type: "json" };
 import {
   ROOT,
   listRenders,
@@ -23,8 +24,8 @@ const WEB = `https://github.com/${REPO}/blob/main`;
 const TABLE_START = "<!-- widgets:start -->";
 const TABLE_END = "<!-- widgets:end -->";
 
-// The image to show first: medium fits a chat best, small is there for every widget. A real
-// screenshot wins over a render of the same size.
+// The image to show first: medium fits a chat best, small is the fallback. A real screenshot
+// wins over a render of the same size.
 const PREVIEW_ORDER = ["medium", "small"];
 
 export const previewOf = renders => PREVIEW_ORDER.find(name => renders.includes(name));
@@ -66,8 +67,7 @@ const format = async (text, file) =>
 export async function buildIndex() {
   const widgets = await Promise.all((await listWidgets()).map(widgetEntry));
   const index = {
-    about:
-      "Base components for Claude app widgets on iPhone and iPad, and ready-made widgets built from them.",
+    about: packageJson.description,
     designSystem: `${RAW}/design-system/ds.js`,
     ...(await readJson(COMPONENTS)),
     widgets,

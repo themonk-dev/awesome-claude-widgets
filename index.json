@@ -1,5 +1,5 @@
 {
-  "about": "Base components for Claude app widgets on iPhone and iPad, and ready-made widgets built from them.",
+  "about": "Base components for Claude app widgets on iPhone and iPad, and ready-made widgets built from them",
   "designSystem": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/design-system/ds.js",
   "usage": "Copy ds.js exactly to the top of widget.js, then call designSystem(accent) once and build the widget from the parts it returns.",
   "tokens": {
