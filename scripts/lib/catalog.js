@@ -14,6 +14,7 @@ import {
 
 export const INDEX = path.join(ROOT, "index.json");
 export const README = path.join(ROOT, "README.md");
+export const COMPONENTS = path.join(ROOT, "design-system/components.json");
 
 const REPO = "themonk-dev/awesome-claude-widgets";
 const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
@@ -61,18 +62,22 @@ async function widgetEntry(slug) {
 const format = async (text, file) =>
   prettier.format(text, { ...(await prettier.resolveConfig(file)), filepath: file });
 
+// The design system's parts and tokens come first: widgets are examples built from them.
 export async function buildIndex() {
   const widgets = await Promise.all((await listWidgets()).map(widgetEntry));
   const index = {
-    about: "Widgets for the Claude app on iPhone and iPad. Each one links its code and settings.",
+    about:
+      "Base components for Claude app widgets on iPhone and iPad, and ready-made widgets built from them.",
+    designSystem: `${RAW}/design-system/ds.js`,
+    ...(await readJson(COMPONENTS)),
     widgets,
   };
   return format(JSON.stringify(index), INDEX);
 }
 
-// The prompt asks for a straight copy, so the Claude app installs it in seconds.
-const tableRow = ({ slug, name, summary, code, manifest }) =>
-  `| [${name}](widgets/${slug}/) | ${summary} | \`Add the ${name} widget. Copy its code and widget.json exactly, no redesign: ${code} ${manifest}\` |`;
+// With the skill added, asking by name is enough: the skill holds the install rules.
+const tableRow = ({ slug, name, summary }) =>
+  `| [${name}](widgets/${slug}/) | ${summary} | \`Add the ${name} widget\` |`;
 
 // README.md with the table between the widgets markers rebuilt from index.json.
 export async function buildReadme(indexText) {
@@ -82,7 +87,7 @@ export async function buildReadme(indexText) {
   if (start === -1 || end < start)
     throw new Error(`README.md needs ${TABLE_START} and ${TABLE_END}`);
   const rows = JSON.parse(indexText).widgets.map(tableRow);
-  const table = ["| Widget | What it shows | Paste in Claude |", "| --- | --- | --- |", ...rows];
+  const table = ["| Widget | What it shows | Ask Claude |", "| --- | --- | --- |", ...rows];
   const updated = [
     readme.slice(0, start + TABLE_START.length),
     "",

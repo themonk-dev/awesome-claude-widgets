@@ -5,7 +5,7 @@ import { access, readFile, readdir } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
-import { INDEX, README, buildIndex, buildReadme, previewOf } from "./lib/catalog.js";
+import { COMPONENTS, INDEX, README, buildIndex, buildReadme, previewOf } from "./lib/catalog.js";
 import {
   DESIGN_SYSTEM,
   ROOT,
@@ -234,7 +234,37 @@ async function checkWidget(slug, designSystem) {
   return problems;
 }
 
-// index.json and the README table are built from the widgets, so they must match them.
+// components.json describes ds.js for agents, so its parts and tokens must match the code.
+function checkComponents(designSystem, { tokens, components }) {
+  const block = name =>
+    designSystem.match(new RegExp(`const ${name} = \\{([\\s\\S]*?)\\n\\};`))?.[1];
+  const keys = (text = "") => [...text.matchAll(/^\s+(\w+)[:,]/gm)].map(match => match[1]);
+  const same = (a, b) => [...a].sort().join() === [...b].sort().join();
+  const returned = designSystem.match(/return \{([^}]*)\};\n\}\n\/\/ End of design system/)?.[1];
+  const problems = [];
+  if (
+    !same(
+      components.map(part => part.name),
+      keys(returned),
+    )
+  ) {
+    problems.push("components.json parts don't match what designSystem() returns");
+  }
+  if (!same(tokens.accents, keys(block("accents"))))
+    problems.push("components.json accents differ");
+  if (!same(tokens.colors, keys(block("palette")))) problems.push("components.json colors differ");
+  const sizes = designSystem.match(/const fontSize = (\{[^}]*\});/)?.[1];
+  const parsed = sizes ? JSON.parse(sizes.replace(/(\w+):/g, '"$1":')) : null;
+  if (JSON.stringify(parsed) !== JSON.stringify(tokens.fontSize)) {
+    problems.push("components.json fontSize differs");
+  }
+  if (!components.every(part => isText(part.call) && isText(part.use))) {
+    problems.push("each component needs a call and a use");
+  }
+  return problems.map(problem => `design-system/${problem}`);
+}
+
+// index.json and the README table are built from the repo, so they must match it.
 async function checkIndex() {
   const index = await buildIndex();
   const stale = [];
@@ -269,6 +299,7 @@ const failures = results.flatMap((problems, index) =>
   problems.map(problem => `${slugs[index]}: ${problem}`),
 );
 failures.push(...strays.map(entry => `widgets/${entry.name} is a symlink`));
+failures.push(...checkComponents(designSystem, await readJson(COMPONENTS)));
 // The index reads every widget.json, so it is only built once they all pass.
 if (failures.length === 0) failures.push(...(await checkIndex()));
 

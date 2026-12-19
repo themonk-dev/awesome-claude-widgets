@@ -1,0 +1,70 @@
+{
+  "usage": "Copy ds.js exactly to the top of widget.js, then call designSystem(accent) once and build the widget from the parts it returns.",
+  "tokens": {
+    "accents": ["blue", "green", "orange", "pink", "purple", "red", "teal", "yellow"],
+    "fontSize": { "caption": 13, "body": 15, "title": 17, "number": 28, "hero": 34 },
+    "colors": ["background", "label", "secondaryLabel", "tertiaryLabel"]
+  },
+  "components": [
+    {
+      "name": "root",
+      "call": "root",
+      "use": "Props for the widget's outer stack: background, accent tint and the 20 pt margin."
+    },
+    {
+      "name": "text",
+      "call": "text(value, size?, weight?, props?)",
+      "use": "A line of text in the label colour."
+    },
+    {
+      "name": "secondary",
+      "call": "secondary(value, size?, props?)",
+      "use": "A label or status line, at 70% of the label colour."
+    },
+    {
+      "name": "tertiary",
+      "call": "tertiary(value, size?, props?)",
+      "use": "Small print: times, units, axis labels."
+    },
+    {
+      "name": "hero",
+      "call": "hero(label, value, status?)",
+      "use": "A big bold number under its label, with an optional status line."
+    },
+    {
+      "name": "ring",
+      "call": "ring(diameter, share, center?)",
+      "use": "Progress as a thick ring from 0 to 1, with something in its centre."
+    },
+    {
+      "name": "columns",
+      "call": "columns(values, { max, height, width?, current?, labels, names })",
+      "use": "One capsule per day or hour, with the current one in full colour."
+    },
+    {
+      "name": "primaryButton",
+      "call": "primaryButton(action, { icon, title?, label })",
+      "use": "The main action, a full-width capsule button."
+    },
+    {
+      "name": "iconButton",
+      "call": "iconButton(action, { icon, label, enabled? })",
+      "use": "A round outlined icon button, such as Undo."
+    },
+    {
+      "name": "icon",
+      "call": "icon(name, size, label?)",
+      "use": "A filled icon in the accent colour."
+    },
+    {
+      "name": "accent",
+      "call": "accent",
+      "use": "The widget's accent: fill for shapes, text for words and icons."
+    },
+    {
+      "name": "track",
+      "call": "track",
+      "use": "The accent at 20%, for the empty part of rings, bars and columns."
+    }
+  ]
+}

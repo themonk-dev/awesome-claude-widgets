@@ -32,4 +32,7 @@ Call `designSystem("blue")` once per widget. It returns:
 | `iconButton`    | A round icon button, such as Undo                            |
 | `icon`          | A filled icon in the accent colour                           |
 
+[`components.json`](components.json) lists the same parts and tokens for agents, and `index.json`
+carries them. Keep it in step with `ds.js`; the check fails if they differ.
+
 New parts are added here when a widget needs them, not before.
