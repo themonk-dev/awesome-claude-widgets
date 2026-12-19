@@ -1,0 +1,9 @@
+{
+  "name": "Water Glasses",
+  "prompt": "Glasses of water today against a goal of 8, with Plus and Undo buttons and the last 7 days as columns. Lock Screen and Control Center add a glass.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }]
+}

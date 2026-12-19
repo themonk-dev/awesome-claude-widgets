@@ -1,0 +1,13 @@
+{
+  "now": "2026-12-18T15:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Start of the day", "taps": [] },
+    { "name": "Behind", "taps": ["add", "add"] },
+    { "name": "On track", "taps": ["add", "add", "add", "add", "add", "add"] },
+    {
+      "name": "Goal met",
+      "taps": ["add", "add", "add", "add", "add", "add", "add", "add", "undo", "add"]
+    }
+  ]
+}
