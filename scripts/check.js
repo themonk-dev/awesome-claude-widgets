@@ -6,7 +6,15 @@ import { access, lstat, readFile, readdir } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
-import { COMPONENTS, INDEX, README, buildIndex, buildReadme, previewOf } from "./lib/catalog.js";
+import {
+  COMPONENTS,
+  INDEX,
+  README,
+  buildIndex,
+  buildReadme,
+  previewOf,
+  skillVersions,
+} from "./lib/catalog.js";
 import {
   DESIGN_SYSTEM,
   ROOT,
@@ -341,6 +349,10 @@ const failures = results.flatMap((problems, index) =>
 );
 failures.push(...strays.map(entry => `widgets/${entry.name} is a symlink`));
 failures.push(...checkComponents(designSystem, await readJson(COMPONENTS)));
+const versions = await skillVersions();
+if (!versions.metadata || versions.metadata !== versions.body) {
+  failures.push("skills/awesome-widgets/SKILL.md: metadata version and text version should match");
+}
 // The index reads every widget.json, so it is only built once they all pass.
 if (failures.length === 0) failures.push(...(await checkIndex()));
 

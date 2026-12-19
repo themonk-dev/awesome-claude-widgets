@@ -61,8 +61,10 @@ pnpm verify   # format check, lint and widget check
   size shows, the constants people can change and where its data goes.
 - Real iPhone screenshots go in `screenshots/<render>.png`, `.jpg` or `.jpeg` (up to 1 MB), named
   like the render they replace, such as `medium.png`. The index and gallery show them in place of the render.
+- When you change the skill, bump its version in both places in `SKILL.md`. `index.json` carries
+  it, and the skill tells people with an older copy to add it again.
 - `pnpm index` rebuilds `index.json` and the table above. A pre-commit hook runs it for you when a
-  commit touches a widget or the design system, and `pnpm check` fails if either is out of date.
+  commit touches a widget, the design system or the skill, and `pnpm check` fails if either is out of date.
   `pnpm install` turns the hook on.
 - When you add or change a part in `ds.js`, list it in `design-system/components.json`. The check
   fails if the two differ.

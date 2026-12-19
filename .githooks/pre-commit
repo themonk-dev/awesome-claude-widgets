@@ -2,7 +2,7 @@
 # Rebuilds index.json and the README widget table when a commit touches what they're built from.
 # Turned on by `pnpm install` (the prepare script sets core.hooksPath to .githooks).
 set -e
-if git diff --cached --name-only | grep -qE '^(widgets/|design-system/|README\.md$|package\.json$)'; then
+if git diff --cached --name-only | grep -qE '^(widgets/|design-system/|skills/|README\.md$|package\.json$)'; then
   pnpm --silent index
   git add index.json README.md
 fi

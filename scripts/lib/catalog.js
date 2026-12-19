@@ -16,6 +16,7 @@ import {
 export const INDEX = path.join(ROOT, "index.json");
 export const README = path.join(ROOT, "README.md");
 export const COMPONENTS = path.join(ROOT, "design-system/components.json");
+export const SKILL = path.join(ROOT, "skills/awesome-widgets/SKILL.md");
 
 const REPO = "themonk-dev/awesome-claude-widgets";
 const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
@@ -63,11 +64,25 @@ async function widgetEntry(slug) {
 const format = async (text, file) =>
   prettier.format(text, { ...(await prettier.resolveConfig(file)), filepath: file });
 
+// The skill states its version twice: in its metadata, and in its text in case the app drops
+// metadata. Returns both, so the check can compare them.
+export async function skillVersions() {
+  const text = await readFile(SKILL, "utf8");
+  return {
+    metadata: text.match(/^ {2}version: "(\d+)"$/m)?.[1],
+    body: text.match(/^This is version (\d+) of the skill\./m)?.[1],
+  };
+}
+
 // The design system's parts and tokens come first: widgets are examples built from them.
 export async function buildIndex() {
   const widgets = await Promise.all((await listWidgets()).map(widgetEntry));
   const index = {
     about: packageJson.description,
+    skill: {
+      version: Number((await skillVersions()).metadata),
+      add: `Add this skill: ${RAW}/skills/awesome-widgets/SKILL.md`,
+    },
     designSystem: `${RAW}/design-system/ds.js`,
     ...(await readJson(COMPONENTS)),
     widgets,
