@@ -1,0 +1,35 @@
+{
+  "name": "Notion Reading List",
+  "prompt": "The next unread item from one saved view of my Notion reading list and how many are left. Skip moves on to the next one in the widget, Read opens the item's page in Notion. Connector: Notion.",
+  "hosts": ["www.notion.so"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Notion", "tools": ["notion-query-data-sources"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "What to read next from your Notion reading list, and how many items are waiting.",
+    "tags": ["reading", "notion"],
+    "sizes": {
+      "small": "How many are left, the next title, Read and Skip.",
+      "medium": "The count beside the next title, its type, Skip and Read.",
+      "large": "Adds the items up next, each opening its page.",
+      "extraLarge": "Adds how many of each type wait.",
+      "lockScreen": "How many are left, the next title, or one line."
+    },
+    "setup": [
+      {
+        "name": "VIEW",
+        "default": "a sample view address",
+        "about": "The address of the saved view of your reading list, as Notion gives it. Best filtered to unread."
+      },
+      { "name": "TITLE", "default": "Name", "about": "The property that holds each item's title." },
+      {
+        "name": "KIND",
+        "default": "Type",
+        "about": "A select property such as Article, Book or Video."
+      },
+      { "name": "READ", "default": "Read", "about": "A checkbox. Ticked items are left out." }
+    ],
+    "data": "Reads one saved view through the Notion connector every hour. It only reads: Skip changes nothing in Notion. Read opens the item's page on notion.so."
+  }
+}

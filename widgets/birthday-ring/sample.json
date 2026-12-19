@@ -1,0 +1,34 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Age",
+      "taps": []
+    },
+    {
+      "name": "Days lived",
+      "taps": ["turn"]
+    },
+    {
+      "name": "Days to go",
+      "taps": ["turn", "turn"]
+    },
+    {
+      "name": "Tab picked",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "togo"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "On the birthday",
+      "now": "2027-06-15T08:00:00",
+      "taps": []
+    }
+  ]
+}

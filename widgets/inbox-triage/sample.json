@@ -1,0 +1,304 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "search_threads": {
+      "threads": [
+        {
+          "id": "18f1a0c2d3e4f501",
+          "messageCount": 3,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635649",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f501",
+              "threadId": "18f1a0c2d3e4f501",
+              "subject": "Onboarding flow: two questions before Friday",
+              "sender": "maya@example.com",
+              "snippet": "Hi Sam, I looked at the new onboarding screens. Two things I'd like to settle before the review on Friday: the skip button and",
+              "date": "2026-12-18T09:12:44Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Maya Lin",
+                  "emailAddress": "maya@example.com"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635649"
+            }
+          ]
+        },
+        {
+          "id": "18f1a0c2d3e4f502",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635650",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f502",
+              "threadId": "18f1a0c2d3e4f502",
+              "subject": "Lunch Thursday?",
+              "sender": "lee@example.com",
+              "snippet": "Are you free Thursday around 1? There's a new ramen place near the office I've been meaning to try. Let me know",
+              "date": "2026-12-18T08:47:03Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Lee Park",
+                  "emailAddress": "lee@example.com"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635650"
+            }
+          ]
+        },
+        {
+          "id": "18f1a0c2d3e4f503",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635651",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f503",
+              "threadId": "18f1a0c2d3e4f503",
+              "subject": "Your December invoice is ready",
+              "sender": "billing@northwind.example",
+              "snippet": "Your invoice for December is now available. You can view and download it from your account page. Thanks for",
+              "date": "2026-12-18T07:30:00Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Northwind Billing",
+                  "emailAddress": "billing@northwind.example"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635651"
+            }
+          ]
+        },
+        {
+          "id": "18f1a0c2d3e4f504",
+          "messageCount": 5,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635652",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f504",
+              "threadId": "18f1a0c2d3e4f504",
+              "subject": "Re: Q1 roadmap draft",
+              "sender": "alex@example.com",
+              "snippet": "Thanks, this reads well. I left comments on the second section, mostly about timing for the search work. Can we",
+              "date": "2026-12-17T18:22:10Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Alex Romero",
+                  "emailAddress": "alex@example.com"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635652"
+            }
+          ]
+        },
+        {
+          "id": "18f1a0c2d3e4f505",
+          "messageCount": 2,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635653",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f505",
+              "threadId": "18f1a0c2d3e4f505",
+              "subject": "Photos from the offsite",
+              "sender": "jo@example.com",
+              "snippet": "Here are the photos from last week. The one by the lake came out great, I think we should use it for the team page",
+              "date": "2026-12-17T16:05:51Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Jo Okafor",
+                  "emailAddress": "jo@example.com"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635653"
+            }
+          ]
+        },
+        {
+          "id": "18f1a0c2d3e4f506",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635654",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f506",
+              "threadId": "18f1a0c2d3e4f506",
+              "subject": "Can you review my talk outline?",
+              "sender": "rio@example.com",
+              "snippet": "I'm speaking at the meetup in January and put together a rough outline. Would you have 15 minutes this week to",
+              "date": "2026-12-17T11:40:29Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "Rio Santos",
+                  "emailAddress": "rio@example.com"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635654"
+            }
+          ]
+        },
+        {
+          "id": "18f1a0c2d3e4f507",
+          "messageCount": 1,
+          "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635655",
+          "messages": [
+            {
+              "id": "18f1a0c2d3e4f507",
+              "threadId": "18f1a0c2d3e4f507",
+              "subject": "A book you reserved is ready",
+              "sender": "noreply@library.example",
+              "snippet": "The book you reserved is ready to collect at the Central branch. We'll hold it for you until 28 December.",
+              "date": "2026-12-16T14:02:00Z",
+              "internalDate": "0",
+              "historyId": "1000",
+              "sizeEstimate": 20000,
+              "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+              "toRecipients": ["sam@example.com"],
+              "addressDisplayNames": [
+                {
+                  "displayName": "City Library",
+                  "emailAddress": "noreply@library.example"
+                },
+                {
+                  "displayName": "Sam Taylor",
+                  "emailAddress": "sam@example.com"
+                }
+              ],
+              "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797394484936635655"
+            }
+          ]
+        }
+      ],
+      "resultCountEstimate": "7"
+    },
+    "unlabel_thread": {}
+  },
+  "states": [
+    {
+      "name": "Morning inbox",
+      "taps": []
+    },
+    {
+      "name": "After archiving 2",
+      "taps": [
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f501"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f502"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Inbox zero",
+      "taps": [
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f501"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f502"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f503"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f504"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f505"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f506"
+          }
+        ],
+        [
+          "archive",
+          {
+            "id": "18f1a0c2d3e4f507"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Pickup Scoreboard",
+  "prompt": "A two team scoreboard for any pickup game: both scores, the leader in blue, a bar of each team's share of points, plus and minus for each team, and Reset that keeps the game in the history. Team names are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A two team scoreboard for any pickup game, with plus and minus for each team and past games.",
+    "tags": ["sports", "game"],
+    "sizes": {
+      "small": "Both scores as tiles; tap a tile to add a point. Reset at the bottom.",
+      "medium": "Both scores, a share bar, and plus, minus and Reset.",
+      "large": "Adds the verdict as a title and games won by each team.",
+      "extraLarge": "Adds past games with their scores and dates.",
+      "lockScreen": "The score, the score and verdict, or one line."
+    },
+    "setup": [
+      {
+        "name": "TEAMS",
+        "default": "Foxes, Owls",
+        "about": "The 2 team names, up to 8 letters each."
+      },
+      { "name": "GAME", "default": "Pickup game", "about": "What you play, shown as the title." }
+    ],
+    "data": "Nothing leaves your iPhone. Scores and the last 40 games stay in the widget's own state."
+  }
+}

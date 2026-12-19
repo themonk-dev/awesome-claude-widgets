@@ -1,0 +1,28 @@
+{
+  "name": "GitHub Activity",
+  "prompt": "A GitHub user's public pushes, pull requests and stars this week or this month (sample user octocat). A tap on an item opens it on GitHub; Week and Month switch the span.",
+  "hosts": ["api.github.com", "github.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "A GitHub user's public pushes, pull requests and stars this week or month, each a tap away.",
+    "tags": ["github", "developer"],
+    "sizes": {
+      "small": "One event at a time: repo, what happened and when.",
+      "medium": "Two events at a time, with the push count and a Week or Month button.",
+      "large": "The counts, Week and Month tabs, and the latest events.",
+      "extraLarge": "Adds events per day as columns.",
+      "lockScreen": "The push count, the counts, or one line."
+    },
+    "setup": [
+      {
+        "name": "USER",
+        "default": "octocat",
+        "about": "The GitHub user whose public activity to show."
+      }
+    ],
+    "data": "Reads the user's public events from api.github.com with no key. Links open github.com."
+  }
+}

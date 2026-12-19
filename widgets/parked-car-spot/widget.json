@@ -1,0 +1,29 @@
+{
+  "name": "Parked Car Spot",
+  "prompt": "Tap Save to keep where you parked. Then the widget shows how far the car is and which way, with a dial pointing to it, when you parked and a walking time. Go opens walking directions in Apple Maps.",
+  "hosts": ["maps.apple.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "Save where you parked with one tap, then see how far the car is and which way, with walking directions.",
+    "tags": ["travel", "maps"],
+    "sizes": {
+      "small": "The distance and direction, with Save and Go.",
+      "medium": "Adds a dial with north at the top and an arrow toward the car, and a refresh button.",
+      "large": "Adds when you parked, a walking time and how sharp the saved spot is.",
+      "extraLarge": "A bigger dial.",
+      "lockScreen": "An arrow with the distance, the distance and direction, or one line.",
+      "controlCenter": "Saves the spot."
+    },
+    "setup": [
+      {
+        "name": "WALK_SPEED",
+        "default": "80",
+        "about": "Walking speed in metres a minute, for the walking time."
+      }
+    ],
+    "data": "Your location and the saved spot stay in the widget. Only Go sends the spot to Apple Maps, when you tap it."
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_events": {
+      "accessRole": "owner",
+      "timeZone": "Europe/London",
+      "updated": "2026-12-18T08:10:00Z",
+      "events": [
+        {
+          "id": "t01",
+          "summary": "Dentist",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDAx",
+          "start": {
+            "dateTime": "2026-12-21T09:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-21T09:30:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "t02",
+          "summary": "Christmas Day",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDAy",
+          "start": {
+            "date": "2026-12-25"
+          },
+          "end": {
+            "date": "2026-12-26"
+          }
+        },
+        {
+          "id": "t03",
+          "summary": "Lisbon trip",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDAz",
+          "start": {
+            "date": "2027-01-09"
+          },
+          "end": {
+            "date": "2027-01-16"
+          }
+        },
+        {
+          "id": "t04",
+          "summary": "Flight to Lisbon TP1351",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDA0",
+          "location": "London Heathrow",
+          "start": {
+            "dateTime": "2027-01-09T07:10:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2027-01-09T09:55:00+00:00",
+            "timeZone": "Europe/Lisbon"
+          }
+        },
+        {
+          "id": "t05",
+          "summary": "Team offsite",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDA1",
+          "start": {
+            "date": "2027-01-21"
+          },
+          "end": {
+            "date": "2027-01-22"
+          }
+        },
+        {
+          "id": "t06",
+          "summary": "Design conference, Berlin",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDA2",
+          "start": {
+            "date": "2027-01-28"
+          },
+          "end": {
+            "date": "2027-01-30"
+          }
+        },
+        {
+          "id": "t07",
+          "summary": "Ski week in Chamonix with the whole family",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDA3",
+          "start": {
+            "date": "2027-02-13"
+          },
+          "end": {
+            "date": "2027-02-20"
+          }
+        },
+        {
+          "id": "t08",
+          "summary": "Weekend away in Bath",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDA4",
+          "start": {
+            "date": "2027-03-20"
+          },
+          "end": {
+            "date": "2027-03-22"
+          }
+        },
+        {
+          "id": "t09",
+          "summary": "Holiday: Crete",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=dDA5",
+          "start": {
+            "date": "2027-05-29"
+          },
+          "end": {
+            "date": "2027-06-05"
+          }
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Next trip",
+      "taps": []
+    },
+    {
+      "name": "Flipped to the one after",
+      "taps": ["next"]
+    },
+    {
+      "name": "Third trip",
+      "taps": ["next", "next"]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No trips",
+      "taps": [],
+      "connector": {
+        "list_events": {
+          "accessRole": "owner",
+          "timeZone": "Europe/London",
+          "updated": "2026-12-18T08:10:00Z",
+          "events": []
+        }
+      }
+    },
+    {
+      "name": "On the Lisbon trip",
+      "taps": [],
+      "now": "2027-01-11T09:40:00"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"name\": \"Morning wake-up\", \"moves\": [{\"move\": \"Arm circles\", \"min\": 2}, {\"move\": \"Squats\", \"min\": 3}, {\"move\": \"Incline push-ups\", \"min\": 3}, {\"move\": \"Reverse lunges\", \"min\": 4}, {\"move\": \"Plank hold\", \"min\": 3}]}",
+    "{\"name\": \"Desk break reset\", \"moves\": [{\"move\": \"March in place\", \"min\": 3}, {\"move\": \"Chair squats\", \"min\": 3}, {\"move\": \"Wall push-ups\", \"min\": 3}, {\"move\": \"Glute bridges\", \"min\": 3}, {\"move\": \"Cat cow stretch\", \"min\": 3}]}"
+  ],
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Done today",
+      "taps": ["done"]
+    },
+    {
+      "name": "Swapped",
+      "taps": ["swap"]
+    },
+    {
+      "name": "Done, then undone",
+      "taps": ["done", "undo"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/359": {
+      "team": {
+        "id": "359",
+        "slug": "arsenal",
+        "location": "Arsenal",
+        "name": "Arsenal",
+        "abbreviation": "ARS",
+        "displayName": "Arsenal",
+        "shortDisplayName": "Arsenal",
+        "defaultLeague": {
+          "name": "English Premier League",
+          "abbreviation": "Eng 1"
+        },
+        "nextEvent": [
+          {
+            "id": "401879204",
+            "date": "2026-12-20T16:30Z",
+            "name": "Manchester United at Arsenal",
+            "shortName": "MAN @ ARS",
+            "timeValid": true,
+            "league": {
+              "name": "English Premier League",
+              "abbreviation": "Eng 1"
+            },
+            "links": [
+              {
+                "rel": ["summary", "desktop", "event"],
+                "href": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal",
+                "text": "Gamecast"
+              }
+            ],
+            "competitions": [
+              {
+                "id": "401879204",
+                "date": "2026-12-20T16:30Z",
+                "venue": {
+                  "fullName": "Emirates Stadium",
+                  "address": {
+                    "city": "London",
+                    "country": "England"
+                  }
+                },
+                "competitors": [
+                  {
+                    "id": "359",
+                    "homeAway": "home",
+                    "team": {
+                      "id": "359",
+                      "displayName": "Arsenal",
+                      "shortDisplayName": "Arsenal",
+                      "abbreviation": "ARS"
+                    }
+                  },
+                  {
+                    "id": "360",
+                    "homeAway": "away",
+                    "team": {
+                      "id": "360",
+                      "displayName": "Manchester United",
+                      "shortDisplayName": "Man Utd",
+                      "abbreviation": "MAN"
+                    }
+                  }
+                ],
+                "status": {
+                  "type": {
+                    "id": "1",
+                    "name": "STATUS_SCHEDULED",
+                    "state": "pre",
+                    "completed": false,
+                    "description": "Scheduled",
+                    "detail": "Sun, December 20th at 11:30 AM EST",
+                    "shortDetail": "12/20 - 11:30 AM EST"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "standingSummary": "2nd in English Premier League"
+      }
+    },
+    "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/364": {
+      "team": {
+        "id": "364",
+        "slug": "liverpool",
+        "location": "Liverpool",
+        "name": "Liverpool",
+        "abbreviation": "LIV",
+        "displayName": "Liverpool",
+        "shortDisplayName": "Liverpool",
+        "defaultLeague": {
+          "name": "English Premier League",
+          "abbreviation": "Eng 1"
+        },
+        "nextEvent": [
+          {
+            "id": "401879211",
+            "date": "2026-12-21T20:00Z",
+            "name": "Liverpool at Tottenham Hotspur",
+            "shortName": "LIV @ TOT",
+            "timeValid": true,
+            "league": {
+              "name": "English Premier League",
+              "abbreviation": "Eng 1"
+            },
+            "links": [
+              {
+                "rel": ["summary", "desktop", "event"],
+                "href": "https://www.espn.com/soccer/match/_/gameId/401879211/liverpool-tottenham-hotspur",
+                "text": "Gamecast"
+              }
+            ],
+            "competitions": [
+              {
+                "id": "401879211",
+                "date": "2026-12-21T20:00Z",
+                "venue": {
+                  "fullName": "Tottenham Hotspur Stadium",
+                  "address": {
+                    "city": "London",
+                    "country": "England"
+                  }
+                },
+                "competitors": [
+                  {
+                    "id": "367",
+                    "homeAway": "home",
+                    "team": {
+                      "id": "367",
+                      "displayName": "Tottenham Hotspur",
+                      "shortDisplayName": "Spurs",
+                      "abbreviation": "TOT"
+                    }
+                  },
+                  {
+                    "id": "364",
+                    "homeAway": "away",
+                    "team": {
+                      "id": "364",
+                      "displayName": "Liverpool",
+                      "shortDisplayName": "Liverpool",
+                      "abbreviation": "LIV"
+                    }
+                  }
+                ],
+                "status": {
+                  "type": {
+                    "id": "1",
+                    "name": "STATUS_SCHEDULED",
+                    "state": "pre",
+                    "completed": false,
+                    "description": "Scheduled",
+                    "detail": "Mon, December 21st at 3:00 PM EST",
+                    "shortDetail": "12/21 - 3:00 PM EST"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "standingSummary": "4th in English Premier League"
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Arsenal next",
+      "taps": []
+    },
+    {
+      "name": "Liverpool next",
+      "taps": [
+        [
+          "pickTeam",
+          {
+            "value": 1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No game listed",
+      "taps": [],
+      "replies": {
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/359": {
+          "team": {
+            "id": "359",
+            "slug": "arsenal",
+            "location": "Arsenal",
+            "name": "Arsenal",
+            "abbreviation": "ARS",
+            "displayName": "Arsenal",
+            "shortDisplayName": "Arsenal",
+            "defaultLeague": {
+              "name": "English Premier League",
+              "abbreviation": "Eng 1"
+            },
+            "nextEvent": [],
+            "standingSummary": "2nd in English Premier League"
+          }
+        },
+        "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/teams/364": {
+          "team": {
+            "id": "364",
+            "slug": "liverpool",
+            "location": "Liverpool",
+            "name": "Liverpool",
+            "abbreviation": "LIV",
+            "displayName": "Liverpool",
+            "shortDisplayName": "Liverpool",
+            "defaultLeague": {
+              "name": "English Premier League",
+              "abbreviation": "Eng 1"
+            },
+            "nextEvent": [],
+            "standingSummary": "4th in English Premier League"
+          }
+        }
+      }
+    },
+    {
+      "name": "Kick-off soon",
+      "taps": [],
+      "now": "2026-12-20T16:15:00"
+    }
+  ]
+}

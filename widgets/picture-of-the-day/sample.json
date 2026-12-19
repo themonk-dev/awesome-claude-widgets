@@ -1,0 +1,74 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://en.wikipedia.org/api/rest_v1/feed/featured/*": {
+      "image": {
+        "title": "File:Tower Bridge at blue hour, London.jpg",
+        "thumbnail": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Tower_Bridge_at_blue_hour%2C_London.jpg/640px-Tower_Bridge_at_blue_hour%2C_London.jpg",
+          "width": 640,
+          "height": 427
+        },
+        "image": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Tower_Bridge_at_blue_hour%2C_London.jpg",
+          "width": 6000,
+          "height": 4000
+        },
+        "file_page": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_blue_hour,_London.jpg",
+        "artist": {
+          "html": "<a href=\"//commons.wikimedia.org/wiki/User:Example\">Sample Photographer</a>",
+          "text": "Sample Photographer"
+        },
+        "credit": {
+          "html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+          "text": "Own work"
+        },
+        "license": {
+          "type": "CC BY-SA 4.0",
+          "code": "cc-by-sa-4.0",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        "description": {
+          "html": "Tower Bridge over the River Thames in <a href=\"https://en.wikipedia.org/wiki/London\">London</a>, seen from the south bank at blue hour. The bascule bridge opened in 1894 and is lifted about 800 times a year to let tall ships pass.",
+          "text": "Tower Bridge over the River Thames in London, seen from the south bank at blue hour. The bascule bridge opened in 1894 and is lifted about 800 times a year to let tall ships pass.",
+          "lang": "en"
+        },
+        "wb_entity_id": "M000000",
+        "structured": {
+          "captions": {
+            "en": "Tower Bridge over the Thames at blue hour"
+          }
+        }
+      },
+      "onthisday": []
+    }
+  },
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Next day",
+      "now": "2026-12-19T07:15:00",
+      "taps": []
+    },
+    {
+      "name": "No picture yet",
+      "replies": {
+        "https://en.wikipedia.org/api/rest_v1/feed/featured/*": {}
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Day one", "taps": [] },
+    {
+      "name": "In use",
+      "taps": [
+        ["done", { "key": "dishes" }],
+        ["done", { "key": "bins" }],
+        ["done", { "key": "plants" }]
+      ]
+    },
+    {
+      "name": "After undo",
+      "taps": [["done", { "key": "dishes" }], ["done", { "key": "vacuum" }], "undo"]
+    },
+    {
+      "name": "Third chore on small",
+      "taps": [
+        ["page", { "step": 1 }],
+        ["page", { "step": 1 }]
+      ]
+    },
+    { "name": "Back one from the first", "taps": [["page", { "step": -1 }]] }
+  ]
+}

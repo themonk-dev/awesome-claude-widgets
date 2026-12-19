@@ -1,0 +1,110 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "notion-query-data-sources": {
+      "results": [
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000201",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000201",
+          "Name": "How tides work, and why there are two a day",
+          "Type": "Article",
+          "Read": "__NO__",
+          "userDefined:URL": "https://example.com/tides"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000202",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000202",
+          "Name": "A short history of the paperback",
+          "Type": "Article",
+          "Read": "__NO__",
+          "userDefined:URL": "https://example.com/paperback"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000203",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000203",
+          "Name": "The Design of Everyday Things",
+          "Type": "Book",
+          "Read": "__NO__"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000204",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000204",
+          "Name": "Notes on writing clear error messages",
+          "Type": "Article",
+          "Read": "__NO__",
+          "userDefined:URL": "https://example.com/errors"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000205",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000205",
+          "Name": "Why cities plant the trees they plant",
+          "Type": "Video",
+          "Read": "__NO__",
+          "userDefined:URL": "https://example.com/trees"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000206",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000206",
+          "Name": "A beginner's guide to sourdough starters",
+          "Type": "Article",
+          "Read": "__NO__",
+          "userDefined:URL": "https://example.com/sourdough"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000207",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000207",
+          "Name": "Pride and Prejudice",
+          "Type": "Book",
+          "Read": "__NO__"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000208",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000208",
+          "Name": "The small habits of tidy codebases",
+          "Type": "Article",
+          "Read": "__NO__",
+          "userDefined:URL": "https://example.com/tidy"
+        },
+        {
+          "id": "2b7c0000-0000-4000-8000-000000000209",
+          "url": "https://www.notion.so/2b7c0000000040008000000000000209",
+          "Name": "Maps that changed how we see the world",
+          "Type": "Video",
+          "Read": "__YES__",
+          "userDefined:URL": "https://example.com/maps"
+        }
+      ],
+      "has_more": false
+    }
+  },
+  "states": [
+    {
+      "name": "Next up",
+      "taps": []
+    },
+    {
+      "name": "After two skips",
+      "taps": ["skip", "skip"]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "All read",
+      "taps": [],
+      "connector": {
+        "notion-query-data-sources": {
+          "results": [],
+          "has_more": false
+        }
+      }
+    }
+  ]
+}

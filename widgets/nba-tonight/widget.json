@@ -1,0 +1,28 @@
+{
+  "name": "NBA Tonight",
+  "prompt": "Tonight's NBA games with tip-off times, live scores and finals, live games first. A tap on a game opens it on ESPN, and a refresh button loads the scores again. Public data from ESPN's scoreboard, team names as words only.",
+  "hosts": ["site.api.espn.com", "www.espn.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 15
+    }
+  ],
+  "about": {
+    "summary": "Tonight's NBA games with tip-off times, live scores and finals.",
+    "tags": ["sports", "basketball"],
+    "sizes": {
+      "small": "The first game as a scoreboard, live ones first.",
+      "medium": "Two games with a chip for tip-off, quarter or Final.",
+      "large": "More games, each a link to the game on ESPN.",
+      "extraLarge": "Adds live, later and final counts, and how many points apart each game is.",
+      "lockScreen": "Games live or tonight, the first game, or one line."
+    },
+    "setup": [],
+    "data": "Reads ESPN's public scoreboard every 15 minutes, with no key. Tonight is the US night, counted from 6 AM New York time. A tap opens the game on espn.com. ESPN's scoreboard API is unofficial and may change without notice."
+  }
+}

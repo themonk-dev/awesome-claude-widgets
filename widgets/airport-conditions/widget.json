@@ -1,0 +1,28 @@
+{
+  "name": "Airport Conditions",
+  "prompt": "The latest airport weather report (METAR) in plain words with its flight category (VFR, MVFR, IFR, LIFR) in its colour. Buttons switch between two airports, set in a constant. Data from aviationweather.gov.",
+  "hosts": ["aviationweather.gov"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Can planes fly by sight at your airport now: the flight category, what it means, and the weather report in plain words.",
+    "tags": ["weather", "travel"],
+    "sizes": {
+      "small": "The category and a short line, with a button for the other airport.",
+      "medium": "The category, temperature and a level bar beside the report in words.",
+      "large": "Adds wind, visibility, cloud base, temperature and dew point.",
+      "extraLarge": "Adds the raw report and a line for the other airport.",
+      "lockScreen": "The category, the airport with its category and sky, or one line."
+    },
+    "setup": [
+      {
+        "name": "AIRPORTS",
+        "default": "Heathrow and Gatwick",
+        "about": "Two airports, each with its ICAO code, its short code and a name."
+      }
+    ],
+    "data": "Reads public reports from aviationweather.gov every 30 minutes, with no key. Nothing about you is sent."
+  }
+}

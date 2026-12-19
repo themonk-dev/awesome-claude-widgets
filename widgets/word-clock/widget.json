@@ -1,0 +1,21 @@
+{
+  "name": "Word Clock",
+  "prompt": "The time spelled out in words, changing every five minutes (twenty past ten). A tap switches between the words and the digits.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 5 }],
+  "about": {
+    "summary": "The time in plain words, in five minute steps, with the hour in colour. A tap shows the digits.",
+    "tags": ["clock", "time"],
+    "sizes": {
+      "small": "The time in words, with a button for digits.",
+      "medium": "Adds the hour as twelve dots of five minutes.",
+      "large": "The words big, one word a line, with today's date.",
+      "extraLarge": "Adds the day as 24 dots, one an hour."
+    },
+    "setup": [],
+    "data": "Nothing leaves your iPhone. It works from the clock alone."
+  }
+}

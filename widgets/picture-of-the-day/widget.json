@@ -1,0 +1,27 @@
+{
+  "name": "Picture of the Day",
+  "prompt": "Wikimedia Commons' picture of the day with its caption, who made it and its description. A tap on the picture or its caption opens the picture's page. Public data from English Wikipedia's featured feed.",
+  "hosts": ["en.wikipedia.org", "upload.wikimedia.org", "commons.wikimedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 120 }],
+  "about": {
+    "summary": "Wikimedia's picture of the day, with its caption and who made it.",
+    "tags": ["photos", "art"],
+    "sizes": {
+      "small": "The picture across the top and its caption.",
+      "medium": "The picture beside its caption and who made it.",
+      "large": "The picture as a banner, the caption, who made it and some of the description.",
+      "extraLarge": "A bigger picture, more description, the licence and the day it was chosen."
+    },
+    "setup": [
+      {
+        "name": "IMAGE_WIDTH",
+        "default": "960",
+        "about": "Width in pixels of the picture it loads."
+      }
+    ],
+    "data": "Reads the day's featured picture from Wikipedia, with no key, and the picture itself from upload.wikimedia.org. A tap opens commons.wikimedia.org."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "On This Day",
+  "prompt": "Events from this date in history on English Wikipedia. The year leads, big and bold, with how long ago and what happened. Another event steps through the day's list, and a tap on the year opens the event's article.",
+  "hosts": ["en.wikipedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "An event from this date in history, led by the year, from English Wikipedia.",
+    "tags": ["history", "learning"],
+    "sizes": {
+      "small": "The year, how long ago, and what happened, with a shuffle button.",
+      "medium": "The year and a time line at left, what happened at right.",
+      "large": "Adds the date and a time line from the day's oldest event to now.",
+      "extraLarge": "Adds the event that comes next."
+    },
+    "setup": [{ "name": "KEEP", "default": "20", "about": "Most events kept for the day." }],
+    "data": "Reads the day's selected events from Wikipedia every 3 hours, with no key. The date is today in your own time zone."
+  }
+}

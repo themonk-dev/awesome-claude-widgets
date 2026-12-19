@@ -1,0 +1,44 @@
+{
+  "name": "League Fixtures Today",
+  "prompt": "Today's matches in one football league (sample: Premier League) with kick-off times, live scores and full-time results at each refresh. A tap on a match opens it; a refresh button loads again. Public data from ESPN, team names as words only, no crests.",
+  "hosts": ["site.api.espn.com", "www.espn.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 15
+    },
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ],
+  "about": {
+    "summary": "Today's matches in one football league, with kick-off times, live scores and results.",
+    "tags": ["sports", "football"],
+    "sizes": {
+      "small": "One match at a time as a scoreboard.",
+      "medium": "The matches as rows with score or kick-off chips, and Refresh.",
+      "large": "More rows.",
+      "extraLarge": "Adds counts of live, coming and finished matches, and goals per match.",
+      "lockScreen": "The first match's score or kick-off, or one line."
+    },
+    "setup": [
+      {
+        "name": "LEAGUE",
+        "default": "eng.1",
+        "about": "ESPN's code for the league, like esp.1 for LaLiga or usa.1 for MLS."
+      },
+      {
+        "name": "LEAGUE_NAME",
+        "default": "Premier League",
+        "about": "What the widget calls the league."
+      }
+    ],
+    "data": "Reads today's scoreboard from ESPN's public site API with no key. Links open the match on ESPN's site. ESPN's site API is unofficial and may change without notice."
+  }
+}

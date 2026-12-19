@@ -1,0 +1,24 @@
+{
+  "name": "Trending on Wikipedia",
+  "prompt": "Yesterday's most read English Wikipedia articles, top 10, with their views. Tap a title to open it.",
+  "hosts": ["en.wikipedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 720 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "What people read most on English Wikipedia yesterday, top 10 with their views.",
+    "tags": ["news", "reading"],
+    "sizes": {
+      "small": "One article a page, with its rank and views.",
+      "medium": "Two articles a page.",
+      "large": "Five articles a page, with Refresh.",
+      "extraLarge": "The most read article big, with its views over the last days, then the rest."
+    },
+    "setup": [],
+    "data": "Reads Wikipedia's public featured feed twice a day, with no key. Nothing about you is sent."
+  }
+}

@@ -1,0 +1,933 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "search_pull_requests": {
+      "total_count": 5000,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 61200,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61200",
+          "created_at": "2026-12-18T00:37:10Z",
+          "pull_request": {
+            "merged_at": "2026-12-18T05:24:33Z"
+          }
+        },
+        {
+          "number": 61197,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61197",
+          "created_at": "2026-12-11T04:29:33Z",
+          "pull_request": {
+            "merged_at": "2026-12-18T04:01:22Z"
+          }
+        },
+        {
+          "number": 61194,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61194",
+          "created_at": "2026-12-13T03:11:47Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T22:21:38Z"
+          }
+        },
+        {
+          "number": 61191,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61191",
+          "created_at": "2026-12-16T01:37:12Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T20:40:23Z"
+          }
+        },
+        {
+          "number": 61188,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61188",
+          "created_at": "2026-12-16T00:07:04Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T18:56:50Z"
+          }
+        },
+        {
+          "number": 61185,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61185",
+          "created_at": "2026-12-16T22:41:32Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T13:25:25Z"
+          }
+        },
+        {
+          "number": 61182,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61182",
+          "created_at": "2026-12-17T06:56:06Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T07:45:35Z"
+          }
+        },
+        {
+          "number": 61179,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61179",
+          "created_at": "2026-12-16T16:07:31Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T03:35:11Z"
+          }
+        },
+        {
+          "number": 61176,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61176",
+          "created_at": "2026-12-16T00:21:55Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T19:43:07Z"
+          }
+        },
+        {
+          "number": 61173,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61173",
+          "created_at": "2026-12-03T03:12:20Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T14:23:35Z"
+          }
+        },
+        {
+          "number": 61170,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61170",
+          "created_at": "2026-12-16T00:58:32Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T06:51:50Z"
+          }
+        },
+        {
+          "number": 61167,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61167",
+          "created_at": "2026-12-15T14:51:21Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T01:17:40Z"
+          }
+        },
+        {
+          "number": 61164,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61164",
+          "created_at": "2026-12-15T17:51:39Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T19:54:45Z"
+          }
+        },
+        {
+          "number": 61161,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61161",
+          "created_at": "2026-12-11T07:01:59Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T13:57:37Z"
+          }
+        },
+        {
+          "number": 61158,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61158",
+          "created_at": "2026-12-14T07:53:51Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T09:32:23Z"
+          }
+        },
+        {
+          "number": 61155,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61155",
+          "created_at": "2026-12-13T21:33:18Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T01:09:08Z"
+          }
+        },
+        {
+          "number": 61152,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61152",
+          "created_at": "2026-12-14T06:08:19Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T17:47:49Z"
+          }
+        },
+        {
+          "number": 61149,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61149",
+          "created_at": "2026-12-09T23:59:23Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T14:23:42Z"
+          }
+        },
+        {
+          "number": 61146,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61146",
+          "created_at": "2026-12-13T10:41:16Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T07:33:34Z"
+          }
+        },
+        {
+          "number": 61143,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61143",
+          "created_at": "2026-12-09T00:13:53Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T05:58:26Z"
+          }
+        }
+      ]
+    },
+    "search_pull_requests {\"query\":\"repo:nodejs/node is:pr is:merged\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":50,\"fields\":[\"number\",\"title\",\"html_url\",\"created_at\",\"pull_request\"]}": {
+      "total_count": 5000,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 61200,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61200",
+          "created_at": "2026-12-17T20:04:34Z",
+          "pull_request": {
+            "merged_at": "2026-12-18T01:56:34Z"
+          }
+        },
+        {
+          "number": 61197,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61197",
+          "created_at": "2026-12-17T19:21:27Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T21:34:09Z"
+          }
+        },
+        {
+          "number": 61194,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61194",
+          "created_at": "2026-12-16T15:38:52Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T15:59:06Z"
+          }
+        },
+        {
+          "number": 61191,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61191",
+          "created_at": "2026-12-13T09:06:56Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T12:11:01Z"
+          }
+        },
+        {
+          "number": 61188,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61188",
+          "created_at": "2026-12-17T05:10:41Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T07:32:02Z"
+          }
+        },
+        {
+          "number": 61185,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61185",
+          "created_at": "2026-12-17T01:05:33Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T02:44:28Z"
+          }
+        },
+        {
+          "number": 61182,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61182",
+          "created_at": "2026-11-29T09:05:45Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T20:07:45Z"
+          }
+        },
+        {
+          "number": 61179,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61179",
+          "created_at": "2026-12-15T14:49:15Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T12:33:13Z"
+          }
+        },
+        {
+          "number": 61176,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61176",
+          "created_at": "2026-12-15T04:11:12Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T04:27:27Z"
+          }
+        },
+        {
+          "number": 61173,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61173",
+          "created_at": "2026-12-15T16:27:12Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T23:45:50Z"
+          }
+        },
+        {
+          "number": 61170,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61170",
+          "created_at": "2026-12-15T06:38:03Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T18:48:52Z"
+          }
+        },
+        {
+          "number": 61167,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61167",
+          "created_at": "2026-12-15T03:21:05Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T16:46:47Z"
+          }
+        },
+        {
+          "number": 61164,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61164",
+          "created_at": "2026-12-12T00:33:03Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T08:26:42Z"
+          }
+        },
+        {
+          "number": 61161,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61161",
+          "created_at": "2026-12-07T13:37:28Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T03:51:06Z"
+          }
+        },
+        {
+          "number": 61158,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61158",
+          "created_at": "2026-12-12T14:11:07Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T01:45:22Z"
+          }
+        },
+        {
+          "number": 61155,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61155",
+          "created_at": "2026-12-12T08:24:37Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T22:31:44Z"
+          }
+        },
+        {
+          "number": 61152,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61152",
+          "created_at": "2026-12-12T16:44:36Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T16:04:01Z"
+          }
+        },
+        {
+          "number": 61149,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61149",
+          "created_at": "2026-12-14T07:50:10Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T13:51:35Z"
+          }
+        },
+        {
+          "number": 61146,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61146",
+          "created_at": "2026-12-14T07:05:40Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T07:35:29Z"
+          }
+        },
+        {
+          "number": 61143,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61143",
+          "created_at": "2026-12-13T09:26:55Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T01:52:43Z"
+          }
+        },
+        {
+          "number": 61140,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61140",
+          "created_at": "2026-12-06T02:10:22Z",
+          "pull_request": {
+            "merged_at": "2026-12-13T23:42:47Z"
+          }
+        },
+        {
+          "number": 61137,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61137",
+          "created_at": "2026-12-13T12:48:05Z",
+          "pull_request": {
+            "merged_at": "2026-12-13T18:10:57Z"
+          }
+        },
+        {
+          "number": 61134,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61134",
+          "created_at": "2026-12-13T12:16:20Z",
+          "pull_request": {
+            "merged_at": "2026-12-13T13:03:30Z"
+          }
+        },
+        {
+          "number": 61131,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61131",
+          "created_at": "2026-12-05T05:42:01Z",
+          "pull_request": {
+            "merged_at": "2026-12-13T05:05:26Z"
+          }
+        },
+        {
+          "number": 61128,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61128",
+          "created_at": "2026-12-12T21:55:15Z",
+          "pull_request": {
+            "merged_at": "2026-12-13T00:53:56Z"
+          }
+        },
+        {
+          "number": 61125,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61125",
+          "created_at": "2026-12-12T11:35:56Z",
+          "pull_request": {
+            "merged_at": "2026-12-12T20:41:43Z"
+          }
+        },
+        {
+          "number": 61122,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61122",
+          "created_at": "2026-12-12T12:07:02Z",
+          "pull_request": {
+            "merged_at": "2026-12-12T18:01:30Z"
+          }
+        },
+        {
+          "number": 61119,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61119",
+          "created_at": "2026-12-12T09:49:09Z",
+          "pull_request": {
+            "merged_at": "2026-12-12T12:13:10Z"
+          }
+        },
+        {
+          "number": 61116,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61116",
+          "created_at": "2026-12-12T06:28:14Z",
+          "pull_request": {
+            "merged_at": "2026-12-12T10:00:33Z"
+          }
+        },
+        {
+          "number": 61113,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61113",
+          "created_at": "2026-12-12T01:47:59Z",
+          "pull_request": {
+            "merged_at": "2026-12-12T04:05:57Z"
+          }
+        },
+        {
+          "number": 61110,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61110",
+          "created_at": "2026-12-11T16:55:05Z",
+          "pull_request": {
+            "merged_at": "2026-12-11T22:11:12Z"
+          }
+        },
+        {
+          "number": 61107,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61107",
+          "created_at": "2026-12-10T07:51:11Z",
+          "pull_request": {
+            "merged_at": "2026-12-11T13:32:35Z"
+          }
+        },
+        {
+          "number": 61104,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61104",
+          "created_at": "2026-12-06T16:41:06Z",
+          "pull_request": {
+            "merged_at": "2026-12-11T11:37:13Z"
+          }
+        },
+        {
+          "number": 61101,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61101",
+          "created_at": "2026-12-07T14:07:02Z",
+          "pull_request": {
+            "merged_at": "2026-12-11T06:53:32Z"
+          }
+        },
+        {
+          "number": 61098,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61098",
+          "created_at": "2026-12-10T00:14:23Z",
+          "pull_request": {
+            "merged_at": "2026-12-11T04:44:22Z"
+          }
+        },
+        {
+          "number": 61095,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61095",
+          "created_at": "2026-12-10T16:51:53Z",
+          "pull_request": {
+            "merged_at": "2026-12-10T23:54:37Z"
+          }
+        },
+        {
+          "number": 61092,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61092",
+          "created_at": "2026-12-05T18:27:27Z",
+          "pull_request": {
+            "merged_at": "2026-12-10T21:16:07Z"
+          }
+        },
+        {
+          "number": 61089,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61089",
+          "created_at": "2026-12-10T14:11:47Z",
+          "pull_request": {
+            "merged_at": "2026-12-10T14:44:53Z"
+          }
+        },
+        {
+          "number": 61086,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61086",
+          "created_at": "2026-12-10T09:12:23Z",
+          "pull_request": {
+            "merged_at": "2026-12-10T11:21:48Z"
+          }
+        },
+        {
+          "number": 61083,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61083",
+          "created_at": "2026-12-08T21:22:31Z",
+          "pull_request": {
+            "merged_at": "2026-12-10T08:16:28Z"
+          }
+        },
+        {
+          "number": 61080,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/nodejs/node/pull/61080",
+          "created_at": "2026-12-09T14:14:47Z",
+          "pull_request": {
+            "merged_at": "2026-12-10T04:25:44Z"
+          }
+        },
+        {
+          "number": 61077,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/nodejs/node/pull/61077",
+          "created_at": "2026-12-08T17:46:39Z",
+          "pull_request": {
+            "merged_at": "2026-12-09T21:11:47Z"
+          }
+        },
+        {
+          "number": 61074,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/nodejs/node/pull/61074",
+          "created_at": "2026-12-09T02:56:38Z",
+          "pull_request": {
+            "merged_at": "2026-12-09T15:17:26Z"
+          }
+        },
+        {
+          "number": 61071,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/nodejs/node/pull/61071",
+          "created_at": "2026-12-08T19:25:28Z",
+          "pull_request": {
+            "merged_at": "2026-12-09T07:44:38Z"
+          }
+        },
+        {
+          "number": 61068,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/nodejs/node/pull/61068",
+          "created_at": "2026-12-09T02:12:14Z",
+          "pull_request": {
+            "merged_at": "2026-12-09T02:48:06Z"
+          }
+        },
+        {
+          "number": 61065,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/nodejs/node/pull/61065",
+          "created_at": "2026-12-05T04:43:43Z",
+          "pull_request": {
+            "merged_at": "2026-12-08T19:28:51Z"
+          }
+        },
+        {
+          "number": 61062,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/nodejs/node/pull/61062",
+          "created_at": "2026-12-07T07:34:26Z",
+          "pull_request": {
+            "merged_at": "2026-12-08T12:56:26Z"
+          }
+        },
+        {
+          "number": 61059,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/nodejs/node/pull/61059",
+          "created_at": "2026-12-06T16:59:04Z",
+          "pull_request": {
+            "merged_at": "2026-12-08T04:26:40Z"
+          }
+        },
+        {
+          "number": 61056,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/nodejs/node/pull/61056",
+          "created_at": "2026-12-07T12:45:19Z",
+          "pull_request": {
+            "merged_at": "2026-12-08T00:31:38Z"
+          }
+        },
+        {
+          "number": 61053,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/nodejs/node/pull/61053",
+          "created_at": "2026-12-06T20:50:28Z",
+          "pull_request": {
+            "merged_at": "2026-12-07T19:46:00Z"
+          }
+        }
+      ]
+    },
+    "search_pull_requests {\"query\":\"repo:denoland/deno is:pr is:merged\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"number\",\"title\",\"html_url\",\"created_at\",\"pull_request\"]}": {
+      "total_count": 5000,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 31400,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/denoland/deno/pull/31400",
+          "created_at": "2026-12-18T02:30:41Z",
+          "pull_request": {
+            "merged_at": "2026-12-18T03:00:26Z"
+          }
+        },
+        {
+          "number": 31397,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/denoland/deno/pull/31397",
+          "created_at": "2026-12-17T18:30:57Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T20:47:01Z"
+          }
+        },
+        {
+          "number": 31394,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/denoland/deno/pull/31394",
+          "created_at": "2026-12-15T22:18:27Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T18:49:27Z"
+          }
+        },
+        {
+          "number": 31391,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/denoland/deno/pull/31391",
+          "created_at": "2026-12-12T20:53:06Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T11:49:23Z"
+          }
+        },
+        {
+          "number": 31388,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/denoland/deno/pull/31388",
+          "created_at": "2026-12-16T09:38:58Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T07:21:06Z"
+          }
+        },
+        {
+          "number": 31385,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/denoland/deno/pull/31385",
+          "created_at": "2026-12-15T07:22:19Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T22:46:57Z"
+          }
+        },
+        {
+          "number": 31382,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/denoland/deno/pull/31382",
+          "created_at": "2026-12-16T13:39:21Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T15:50:08Z"
+          }
+        },
+        {
+          "number": 31379,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/denoland/deno/pull/31379",
+          "created_at": "2026-12-16T09:25:14Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T13:28:32Z"
+          }
+        },
+        {
+          "number": 31376,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/denoland/deno/pull/31376",
+          "created_at": "2026-12-13T01:10:01Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T07:44:57Z"
+          }
+        },
+        {
+          "number": 31373,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/denoland/deno/pull/31373",
+          "created_at": "2026-12-11T23:32:26Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T05:34:47Z"
+          }
+        },
+        {
+          "number": 31370,
+          "title": "deps: update a vendored library",
+          "html_url": "https://github.com/denoland/deno/pull/31370",
+          "created_at": "2026-12-07T13:54:49Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T01:46:35Z"
+          }
+        },
+        {
+          "number": 31367,
+          "title": "doc: fix a typo in the stream guide",
+          "html_url": "https://github.com/denoland/deno/pull/31367",
+          "created_at": "2026-12-15T21:34:24Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T00:36:19Z"
+          }
+        },
+        {
+          "number": 31364,
+          "title": "test: make a flaky timer test stable",
+          "html_url": "https://github.com/denoland/deno/pull/31364",
+          "created_at": "2026-12-13T02:00:58Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T16:08:11Z"
+          }
+        },
+        {
+          "number": 31361,
+          "title": "lib: tidy error messages",
+          "html_url": "https://github.com/denoland/deno/pull/31361",
+          "created_at": "2026-12-15T04:39:17Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T13:34:40Z"
+          }
+        },
+        {
+          "number": 31358,
+          "title": "build: speed up the CI cache",
+          "html_url": "https://github.com/denoland/deno/pull/31358",
+          "created_at": "2026-12-10T14:22:03Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T10:52:32Z"
+          }
+        },
+        {
+          "number": 31355,
+          "title": "src: fix a leak in the worker pool",
+          "html_url": "https://github.com/denoland/deno/pull/31355",
+          "created_at": "2026-12-14T10:51:53Z",
+          "pull_request": {
+            "merged_at": "2026-12-15T05:11:03Z"
+          }
+        },
+        {
+          "number": 31352,
+          "title": "fs: add an option to the copy API",
+          "html_url": "https://github.com/denoland/deno/pull/31352",
+          "created_at": "2026-12-14T20:34:46Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T21:30:38Z"
+          }
+        },
+        {
+          "number": 31349,
+          "title": "http: handle an empty header value",
+          "html_url": "https://github.com/denoland/deno/pull/31349",
+          "created_at": "2026-12-11T15:07:51Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T17:40:49Z"
+          }
+        },
+        {
+          "number": 31346,
+          "title": "tools: update the lint config",
+          "html_url": "https://github.com/denoland/deno/pull/31346",
+          "created_at": "2026-12-09T04:17:14Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T10:09:36Z"
+          }
+        },
+        {
+          "number": 31343,
+          "title": "doc: add an example to the url guide",
+          "html_url": "https://github.com/denoland/deno/pull/31343",
+          "created_at": "2026-12-09T11:01:06Z",
+          "pull_request": {
+            "merged_at": "2026-12-14T01:49:05Z"
+          }
+        }
+      ]
+    },
+    "search_pull_requests {\"query\":\"repo:denoland/deno is:pr is:merged\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20}": {
+      "total_count": 3000,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 31950,
+          "title": "fix(lsp): handle an empty workspace",
+          "html_url": "https://github.com/denoland/deno/pull/31950",
+          "created_at": "2026-12-17T21:05:00Z",
+          "pull_request": {
+            "merged_at": "2026-12-18T07:40:00Z"
+          }
+        },
+        {
+          "number": 31947,
+          "title": "chore: update a vendored crate",
+          "html_url": "https://github.com/denoland/deno/pull/31947",
+          "created_at": "2026-12-17T09:12:00Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T10:02:00Z"
+          }
+        },
+        {
+          "number": 31941,
+          "title": "docs: fix a link in the runtime guide",
+          "html_url": "https://github.com/denoland/deno/pull/31941",
+          "created_at": "2026-12-15T14:30:00Z",
+          "pull_request": {
+            "merged_at": "2026-12-17T08:15:00Z"
+          }
+        },
+        {
+          "number": 31936,
+          "title": "feat(fmt): add an option for line width",
+          "html_url": "https://github.com/denoland/deno/pull/31936",
+          "created_at": "2026-12-10T11:00:00Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T16:45:00Z"
+          }
+        },
+        {
+          "number": 31930,
+          "title": "test: make a slow test faster",
+          "html_url": "https://github.com/denoland/deno/pull/31930",
+          "created_at": "2026-12-16T08:20:00Z",
+          "pull_request": {
+            "merged_at": "2026-12-16T12:10:00Z"
+          }
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "node, last 20",
+      "taps": []
+    },
+    {
+      "name": "deno",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": "denoland/deno"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "node, last 50",
+      "taps": [
+        [
+          "count",
+          {
+            "value": 50
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No merges",
+      "taps": [],
+      "connector": {
+        "search_pull_requests": {
+          "total_count": 0,
+          "incomplete_results": false,
+          "items": []
+        }
+      }
+    }
+  ]
+}

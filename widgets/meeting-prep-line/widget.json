@@ -1,0 +1,36 @@
+{
+  "name": "Meeting Prep Line",
+  "prompt": "My next meeting from Google Calendar with who is coming and one line from Claude on what to raise. A tap opens the event; an Another angle button asks for a different line. Connector: Google Calendar.",
+  "hosts": ["www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Calendar", "tools": ["list_events"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 15 }
+  ],
+  "about": {
+    "summary": "Your next meeting, who is coming, and one line from Claude on what to raise there.",
+    "tags": ["calendar", "productivity"],
+    "sizes": {
+      "small": "When the meeting starts, its title and the line to raise.",
+      "medium": "A ring filling over the last hour, the title and the line, with Another angle.",
+      "large": "Adds who is coming and the line on its own panel.",
+      "extraLarge": "Adds the guest list with each guest's reply.",
+      "lockScreen": "The start time, the meeting with its guests, or one line."
+    },
+    "setup": [
+      {
+        "name": "OWN_DOMAIN",
+        "default": "example.com",
+        "about": "Your own mail domain. Guests from other domains count as outside guests."
+      },
+      {
+        "name": "OUTSIDE_ONLY",
+        "default": "false",
+        "about": "True lists only outside guests and sends only them to Claude."
+      }
+    ],
+    "data": "Reads the next 7 days through the Google Calendar connector. Claude gets the meeting title, its length and guest names made from their mail addresses."
+  }
+}

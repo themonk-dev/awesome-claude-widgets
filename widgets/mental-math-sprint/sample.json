@@ -1,0 +1,17 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "First sum", "taps": [] },
+    { "name": "After a tap", "taps": [["answer", { "index": 0, "keys": 3 }]] },
+    {
+      "name": "A few answers",
+      "taps": [
+        ["answer", { "index": 0, "keys": 3 }],
+        ["answer", { "index": 1, "keys": 3 }],
+        ["answer", { "index": 2, "keys": 3 }],
+        ["answer", { "index": 0, "keys": 2 }]
+      ]
+    }
+  ]
+}

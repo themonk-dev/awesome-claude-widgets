@@ -1,0 +1,120 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.github.com/repos/nodejs/node": {
+      "id": 27193779,
+      "name": "node",
+      "full_name": "nodejs/node",
+      "private": false,
+      "html_url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime",
+      "fork": false,
+      "language": "JavaScript",
+      "created_at": "2014-11-26T19:57:11Z",
+      "updated_at": "2026-12-18T07:20:31Z",
+      "pushed_at": "2026-12-18T07:05:12Z",
+      "stargazers_count": 113284,
+      "watchers_count": 113284,
+      "forks_count": 31402,
+      "open_issues_count": 2214,
+      "default_branch": "main",
+      "subscribers_count": 2950
+    },
+    "https://api.github.com/repos/nodejs/node/commits?per_page=1": [
+      {
+        "sha": "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+        "html_url": "https://github.com/nodejs/node/commit/a1b2c3d4e5f60718293a4b5c6d7e8f9012345678",
+        "commit": {
+          "author": {
+            "name": "Sample Author",
+            "email": "sample@example.com",
+            "date": "2026-12-18T06:51:40Z"
+          },
+          "committer": {
+            "name": "Sample Bot",
+            "email": "bot@example.com",
+            "date": "2026-12-18T07:05:12Z"
+          },
+          "message": "fs: add a recursive option to watch on all systems\n\nPR-URL: https://github.com/nodejs/node/pull/60102"
+        },
+        "author": {
+          "login": "sample-author"
+        },
+        "committer": {
+          "login": "sample-bot"
+        }
+      }
+    ],
+    "https://api.github.com/repos/denoland/deno": {
+      "id": 133442384,
+      "name": "deno",
+      "full_name": "denoland/deno",
+      "private": false,
+      "html_url": "https://github.com/denoland/deno",
+      "description": "A modern runtime for JavaScript and TypeScript.",
+      "fork": false,
+      "language": "Rust",
+      "created_at": "2018-05-15T01:34:26Z",
+      "updated_at": "2026-12-18T12:02:10Z",
+      "pushed_at": "2026-12-17T21:40:03Z",
+      "stargazers_count": 104936,
+      "watchers_count": 104936,
+      "forks_count": 5812,
+      "open_issues_count": 2307,
+      "default_branch": "main",
+      "subscribers_count": 1530
+    },
+    "https://api.github.com/repos/denoland/deno/commits?per_page=1": [
+      {
+        "sha": "0f1e2d3c4b5a69788796a5b4c3d2e1f0a9b8c7d6",
+        "html_url": "https://github.com/denoland/deno/commit/0f1e2d3c4b5a69788796a5b4c3d2e1f0a9b8c7d6",
+        "commit": {
+          "author": {
+            "name": "Sample Dev",
+            "email": "dev@example.com",
+            "date": "2026-12-17T21:40:03Z"
+          },
+          "committer": {
+            "name": "GitHub",
+            "email": "noreply@github.com",
+            "date": "2026-12-17T21:40:03Z"
+          },
+          "message": "fix(lsp): keep imports sorted after a quick fix (#31234)"
+        },
+        "author": {
+          "login": "sample-dev"
+        },
+        "committer": {
+          "login": "web-flow"
+        }
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "node",
+      "taps": []
+    },
+    {
+      "name": "deno",
+      "taps": [
+        [
+          "show",
+          {
+            "value": 1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

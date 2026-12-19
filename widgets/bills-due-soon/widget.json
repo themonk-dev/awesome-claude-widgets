@@ -1,0 +1,32 @@
+{
+  "name": "Bills Due Soon",
+  "prompt": "Google Calendar events tagged as bills in the next 30 days, each with its due day, red within 3 days or when late. A Paid tick hides a bill until next month's one comes; a tap on a bill opens the event. Connector: Google Calendar.",
+  "hosts": ["www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Calendar", "tools": ["list_events"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Bills from your calendar in the next 30 days, soonest first, with the close ones in red and a Paid tick on each.",
+    "tags": ["money", "calendar"],
+    "sizes": {
+      "small": "The next bill and when it is due, with Paid.",
+      "medium": "Two bills a page, each with its due day and Paid.",
+      "large": "How many are due and how many are close, then four bills a page.",
+      "extraLarge": "Adds the next five weeks as dots, filled where a bill is due.",
+      "lockScreen": "The count, the next bill and when, or one line."
+    },
+    "setup": [
+      {
+        "name": "TAG",
+        "default": "bill, bills or #bill",
+        "about": "An event is a bill when its title has this word."
+      },
+      { "name": "SOON", "default": "3", "about": "Bills due within this many days turn red." }
+    ],
+    "data": "Reads your calendar through the Google Calendar connector each hour. Paid marks stay in the widget and nothing is written to the calendar."
+  }
+}

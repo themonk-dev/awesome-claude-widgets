@@ -1,0 +1,11 @@
+{
+  "now": "2026-12-18T21:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Nothing logged yet", "taps": [] },
+    { "name": "No spend tonight", "taps": ["yes"] },
+    { "name": "Spent tonight", "taps": ["no"] },
+    { "name": "Cleared", "taps": ["yes", "yes"] },
+    { "name": "From Control Center", "taps": ["logNoSpend", "logNoSpend"] }
+  ]
+}

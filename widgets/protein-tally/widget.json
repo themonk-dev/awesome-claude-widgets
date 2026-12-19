@@ -1,0 +1,32 @@
+{
+  "name": "Protein Tally",
+  "prompt": "Grams of protein so far today toward a daily goal of 120 g, with buttons that add 10, 20 or 30 g and Undo, and the last 7 days as columns. Lock Screen and Control Center add 20 g.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Grams of protein today toward your daily goal, with a ring that fills and quick add buttons.",
+    "tags": ["health", "food"],
+    "sizes": {
+      "small": "Grams today and a small ring, with Undo and +20 g.",
+      "medium": "A ring with the grams, what is left, the week as columns and +10, +20 and +30.",
+      "large": "Adds the last 7 days with the average.",
+      "extraLarge": "Adds the last 4 weeks as dots, days at goal and the total.",
+      "lockScreen": "A gauge, the grams over a bar, or one line.",
+      "controlCenter": "Adds 20 g."
+    },
+    "setup": [
+      { "name": "GOAL", "default": "120", "about": "Grams a day." },
+      { "name": "UNIT", "default": "g", "about": "The unit, such as portions for veg." },
+      { "name": "WHAT", "default": "Protein", "about": "What you count." },
+      {
+        "name": "ADDS",
+        "default": "10, 20, 30",
+        "about": "The add buttons. The middle one is the main button."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Taps stay in the widget's own state, and about 5 weeks are kept."
+  }
+}

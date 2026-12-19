@@ -1,0 +1,28 @@
+{
+  "name": "Bitcoin Price Card",
+  "prompt": "The Bitcoin price now with its change and a line of the price, with buttons to switch between 24 hours and 7 days. Price from mempool.space, the line from CoinGecko. A tap on the price opens mempool.space.",
+  "hosts": ["mempool.space", "api.coingecko.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "The Bitcoin price now, its change in green or red, and a line over 24 hours or 7 days.",
+    "tags": ["money", "crypto"],
+    "sizes": {
+      "small": "The price, its change, a short line and a button to switch the range.",
+      "medium": "The price, change and range buttons, with the line beside them.",
+      "large": "Adds the high and low of the range and the change over the other range.",
+      "extraLarge": "Adds the price in six other currencies.",
+      "lockScreen": "The 24 hour change, the price and change, or one line."
+    },
+    "setup": [
+      {
+        "name": "CURRENCY",
+        "default": "USD",
+        "about": "USD, EUR, GBP, CAD, CHF, AUD or JPY."
+      }
+    ],
+    "data": "Reads public prices from mempool.space and a 7 day price line from CoinGecko every 15 minutes. Nothing about you is sent."
+  }
+}

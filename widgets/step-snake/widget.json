@@ -1,0 +1,27 @@
+{
+  "name": "Step Snake",
+  "prompt": "A snake game on a 10 by 10 board that moves one step per tap of the arrow buttons. Eat the dot to grow; the edge and your own tail end the game, and New game starts again. Walls on or off is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A snake game on a 10 by 10 board, one step per tap. Eat the dot to grow and keep clear of your tail.",
+    "tags": ["game"],
+    "sizes": {
+      "small": "A small board, the score, and turn left, ahead and turn right.",
+      "medium": "The board, score and best, and four arrow keys.",
+      "large": "A bigger board with score, best and a status line.",
+      "extraLarge": "Adds the length, with the board across the widget."
+    },
+    "setup": [
+      {
+        "name": "WALLS",
+        "default": "true",
+        "about": "true ends the game at the edge. false lets the snake wrap round."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The board, score and best stay in the widget's own state."
+  }
+}

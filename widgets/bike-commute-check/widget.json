@@ -1,0 +1,44 @@
+{
+  "name": "Bike Commute Check",
+  "prompt": "Yes or no for cycling at your morning and evening ride, from the rain chance, rain amount, wind and gusts in the forecast, with the reason. Morning and Evening buttons switch the ride. Ride times and limits are constants at the top. Forecast from Open-Meteo, your place from the iPhone.",
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "Yes or no for cycling at your next morning or evening ride, with the reason, from the rain and wind in the forecast.",
+    "tags": ["weather", "commute"],
+    "sizes": {
+      "small": "Yes or no for the next ride, its time and the reason, with a button for the other ride.",
+      "medium": "Adds rain and wind bars, and Morning and Evening tabs.",
+      "large": "Adds gusts, the limits on each bar and a line on the other ride.",
+      "extraLarge": "Lists the next four rides with a yes or no each.",
+      "lockScreen": "Yes or no with a bike, the ride with its reason, or one line."
+    },
+    "setup": [
+      {
+        "name": "TIMES",
+        "default": "08:00 and 17:30",
+        "about": "When your morning and evening rides start, in 24-hour time."
+      },
+      { "name": "RIDE", "default": "45", "about": "Minutes a ride takes." },
+      {
+        "name": "RAIN_CHANCE",
+        "default": "40",
+        "about": "Rain chance in percent that makes it a no."
+      },
+      {
+        "name": "RAIN_MM",
+        "default": "0.3",
+        "about": "Rain in millimetres an hour that makes it a no."
+      },
+      { "name": "WIND", "default": "30", "about": "Wind in km/h that makes it a no." },
+      { "name": "GUST", "default": "45", "about": "Gusts in km/h that make it a no." }
+    ],
+    "data": "Your location, rounded to about 1 km, goes to Open-Meteo for the forecast. The forecast stays in the widget."
+  }
+}

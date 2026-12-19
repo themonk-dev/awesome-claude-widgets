@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-18T22:38:00Z",
+  "day": "2026-12-18",
+  "note": "ACME up on outlook, QUILL down on CEO exit",
+  "lines": [
+    { "symbol": "ACME", "percent": 4.12, "why": "Raised full-year outlook" },
+    { "symbol": "QUILL", "percent": -3.24, "why": "CEO stepped down" },
+    { "symbol": "NIMBL", "percent": 1.83, "why": "Won a big cloud contract" },
+    { "symbol": "ZEPHR", "percent": -0.92, "why": "Sector fell on rate fears" },
+    { "symbol": "KESTR", "percent": 0.02, "why": "Quiet day, no news" }
+  ]
+}

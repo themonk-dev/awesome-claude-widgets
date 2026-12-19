@@ -1,0 +1,35 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Morning, none fed",
+      "taps": []
+    },
+    {
+      "name": "Biscuit fed",
+      "taps": [
+        [
+          "feed",
+          {
+            "pet": "Biscuit",
+            "meal": "am"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All fed this meal",
+      "taps": ["feedNext", "feedNext"]
+    },
+    {
+      "name": "Undone",
+      "taps": ["feedNext", "undo"]
+    },
+    {
+      "name": "Evening meal due",
+      "taps": ["feedNext"],
+      "now": "2026-12-18T18:30:00"
+    }
+  ]
+}

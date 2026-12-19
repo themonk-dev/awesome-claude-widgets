@@ -1,0 +1,27 @@
+{
+  "name": "Stack Four",
+  "prompt": "Drop discs to get four in a row against a bot on a 7 by 6 board. A drop button over each column, New game, and a running score. The bot answers at once and opens every second game.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Four in a row against a quick bot, with the running score.",
+    "tags": ["games"],
+    "sizes": {
+      "small": "The board with arrows to pick a column and a drop button.",
+      "medium": "Adds the game's status and the score.",
+      "large": "A drop button over each column, the board, the status and New game.",
+      "extraLarge": "Adds big You, Bot and Draw scores and the last games."
+    },
+    "setup": [
+      {
+        "name": "SLIP",
+        "default": "0.15",
+        "about": "How often the bot plays a random column instead of its best one, from 0 to 1."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The board and scores stay in the widget's own state."
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_events": {
+      "accessRole": "owner",
+      "summary": "sam@example.com",
+      "timeZone": "Europe/London",
+      "updated": "2026-12-18T08:10:00Z",
+      "events": [
+        {
+          "id": "b01",
+          "summary": "Phone bill",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjAx",
+          "recurringEventId": "b01r",
+          "start": {
+            "date": "2026-12-16"
+          },
+          "end": {
+            "date": "2026-12-17"
+          }
+        },
+        {
+          "id": "b02",
+          "summary": "Gym class",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjAy",
+          "start": {
+            "dateTime": "2026-12-18T18:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T19:00:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "b03",
+          "summary": "Council tax bill",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjAz",
+          "recurringEventId": "b03r",
+          "start": {
+            "date": "2026-12-19"
+          },
+          "end": {
+            "date": "2026-12-20"
+          }
+        },
+        {
+          "id": "b04",
+          "summary": "Electricity bill, pay online before noon",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjA0",
+          "start": {
+            "dateTime": "2026-12-21T09:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-21T09:15:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "b05",
+          "summary": "Billy's birthday",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjA1",
+          "start": {
+            "date": "2026-12-27"
+          },
+          "end": {
+            "date": "2026-12-28"
+          }
+        },
+        {
+          "id": "b06",
+          "summary": "Rent #bill",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjA2",
+          "recurringEventId": "b06r",
+          "start": {
+            "date": "2027-01-01"
+          },
+          "end": {
+            "date": "2027-01-02"
+          }
+        },
+        {
+          "id": "b07",
+          "summary": "Water bill",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjA3",
+          "start": {
+            "date": "2027-01-06"
+          },
+          "end": {
+            "date": "2027-01-07"
+          }
+        },
+        {
+          "id": "b08",
+          "summary": "Credit card bill",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjA4",
+          "recurringEventId": "b08r",
+          "start": {
+            "date": "2027-01-12"
+          },
+          "end": {
+            "date": "2027-01-13"
+          }
+        },
+        {
+          "id": "b09",
+          "summary": "Music streaming bill",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=YjA5",
+          "recurringEventId": "b09r",
+          "start": {
+            "date": "2027-01-15"
+          },
+          "end": {
+            "date": "2027-01-16"
+          }
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Due list",
+      "taps": []
+    },
+    {
+      "name": "After paying 2",
+      "taps": [
+        [
+          "pay",
+          {
+            "id": "b01"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b03"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Undo the last",
+      "taps": [
+        [
+          "pay",
+          {
+            "id": "b01"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b03"
+          }
+        ],
+        "undo"
+      ]
+    },
+    {
+      "name": "All paid",
+      "taps": [
+        [
+          "pay",
+          {
+            "id": "b01"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b03"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b04"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b06"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b07"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b08"
+          }
+        ],
+        [
+          "pay",
+          {
+            "id": "b09"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No bills",
+      "taps": [],
+      "connector": {
+        "list_events": {
+          "accessRole": "owner",
+          "summary": "sam@example.com",
+          "timeZone": "Europe/London",
+          "updated": "2026-12-18T08:10:00Z",
+          "events": []
+        }
+      }
+    },
+    {
+      "name": "Three days on",
+      "taps": [],
+      "now": "2026-12-21T09:40:00"
+    }
+  ]
+}

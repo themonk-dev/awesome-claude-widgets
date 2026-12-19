@@ -1,0 +1,30 @@
+{
+  "name": "Unread Mail Digest",
+  "prompt": "My unread Gmail, with newsletters, offers and social mail left out, summed up by Claude in three lines, naming the one mail to answer first. A tap on a mail opens it in Gmail; Refresh reads the inbox and asks Claude again.",
+  "hosts": ["mail.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Gmail", "tools": ["search_threads"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "Your unread mail summed up by Claude in three lines, and the one to answer first.",
+    "tags": ["mail", "productivity"],
+    "sizes": {
+      "small": "How many are new and the mail to answer first.",
+      "medium": "The count and two mails, the one to answer first on top.",
+      "large": "The count, Claude's three lines, then the mails on one line each.",
+      "extraLarge": "Adds unread mail by day: today, yesterday and earlier.",
+      "lockScreen": "The count, the mail to answer first, or one line."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "unread in the inbox, without Promotions, Social and Forums",
+        "about": "The Gmail search the widget reads."
+      },
+      { "name": "MAX", "default": "8", "about": "How many mails one load reads." },
+      { "name": "DAILY_ASKS", "default": "24", "about": "Asks of Claude a day at most." }
+    ],
+    "data": "Searches your unread Gmail through the Gmail connector every hour. Claude sees each mail's sender, subject and first words to write the lines; the widget keeps no mail text."
+  }
+}

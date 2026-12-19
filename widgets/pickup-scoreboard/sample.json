@@ -1,0 +1,31 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Fresh game", "taps": [] },
+    {
+      "name": "Mid game",
+      "taps": [
+        ["add", { "team": 0 }],
+        ["add", { "team": 0 }],
+        ["add", { "team": 1 }],
+        ["add", { "team": 0 }],
+        ["add", { "team": 0 }],
+        ["add", { "team": 1 }],
+        ["add", { "team": 0 }],
+        ["take", { "team": 0 }]
+      ]
+    },
+    {
+      "name": "After a reset",
+      "taps": [
+        ["add", { "team": 0 }],
+        ["add", { "team": 1 }],
+        ["add", { "team": 1 }],
+        ["add", { "team": 1 }],
+        "reset",
+        ["add", { "team": 0 }]
+      ]
+    }
+  ]
+}

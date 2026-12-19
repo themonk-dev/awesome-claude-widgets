@@ -1,0 +1,39 @@
+{
+  "name": "Site Uptime Ping",
+  "prompt": "Is my own site up, and how fast it answered. Tap the site name to open it; Check now pings it at once. The site's address is a constant at the top, and the last 24 checks show as columns.",
+  "hosts": ["example.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 15
+    }
+  ],
+  "about": {
+    "summary": "Whether your site is up, as a big Up or Down, with its response time and the last checks.",
+    "tags": ["web", "code"],
+    "sizes": {
+      "small": "The site, Up or Down, the response time and Check now.",
+      "medium": "Adds the last 12 checks as columns.",
+      "large": "The last 24 checks as columns, and recent checks with the next times.",
+      "extraLarge": "Adds uptime, average and slowest.",
+      "lockScreen": "Up or Down, with the time and when it was checked, or one line."
+    },
+    "setup": [
+      {
+        "name": "SITE",
+        "default": "example.com over https",
+        "about": "Your own https page. Change the matching host in widget.json too, from example.com to your site's host."
+      },
+      {
+        "name": "KEEP",
+        "default": "24",
+        "about": "How many checks to keep."
+      }
+    ],
+    "data": "Sends one plain GET to your own site at each reload or tap, about every 15 minutes, and times it on your iPhone. Checks stay in the widget's own state."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "ELI5 Daily Concept",
+  "prompt": "One idea a day from a field I pick (astronomy), explained by Claude in three plain sentences, with Simpler and Deeper buttons that ask Claude for another take and the level shown.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "One idea a day from your field, explained by Claude in three plain sentences, simpler or deeper on a tap.",
+    "tags": ["learning"],
+    "sizes": {
+      "small": "Today's idea and the level it is explained at.",
+      "medium": "One sentence at a time, with Simpler and Deeper.",
+      "large": "All three sentences, the level and the buttons.",
+      "extraLarge": "The same, with bigger type.",
+      "lockScreen": "The idea's name, or one line."
+    },
+    "setup": [
+      { "name": "FIELD", "default": "astronomy", "about": "The field Claude picks ideas from." },
+      {
+        "name": "ASK_MAX",
+        "default": "8",
+        "about": "Simpler and Deeper taps a day that ask Claude."
+      }
+    ],
+    "data": "Claude writes the idea inside the widget, once a day and on Simpler or Deeper. Nothing else leaves your iPhone."
+  }
+}

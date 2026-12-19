@@ -1,0 +1,34 @@
+{
+  "name": "Deal Pipeline",
+  "prompt": "My open HubSpot deals: the total open value, the value in each stage as a bar, and what closes this month or this quarter, with buttons to switch the period. A tap on a stage opens the deals board in HubSpot. Connector: HubSpot.",
+  "hosts": ["app.hubspot.com", "app-eu1.hubspot.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "HubSpot",
+    "tools": ["get_user_details", "get_properties", "search_crm_objects"]
+  },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Your open HubSpot deals: total value, value by stage, and what closes this month or quarter.",
+    "tags": ["sales", "work"],
+    "sizes": {
+      "small": "The open value, the deal count and what closes in the period.",
+      "medium": "The first stages as bars, with the open value and Month and Quarter buttons.",
+      "large": "The open value, what closes in the period, and every stage as a bar.",
+      "extraLarge": "Adds the value closing in each of the next 6 months.",
+      "lockScreen": "The open value, and how many deals close in the period."
+    },
+    "setup": [
+      {
+        "name": "MAX_DEALS",
+        "default": "100",
+        "about": "Open deals read per load. With more, totals show a plus."
+      }
+    ],
+    "data": "Reads your account id, deal stages and open deals through the HubSpot connector about every 30 minutes. Nothing is sent anywhere else. The tool shapes follow HubSpot's API docs and need a check against the real connector."
+  }
+}

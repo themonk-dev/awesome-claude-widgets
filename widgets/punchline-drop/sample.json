@@ -1,0 +1,31 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://official-joke-api.appspot.com/random_joke": {
+      "type": "general",
+      "setup": "Why did the scarecrow win a prize?",
+      "punchline": "Because he was outstanding in his field.",
+      "id": 101
+    }
+  },
+  "states": [
+    {
+      "name": "Setup",
+      "taps": []
+    },
+    {
+      "name": "Punchline",
+      "taps": ["reveal"]
+    },
+    {
+      "name": "Another joke",
+      "taps": ["reveal", "another"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

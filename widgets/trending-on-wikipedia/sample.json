@@ -1,0 +1,671 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://en.wikipedia.org/api/rest_v1/feed/featured/*": {
+      "mostread": {
+        "date": "2026-12-17Z",
+        "articles": [
+          {
+            "views": 812440,
+            "rank": 3,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 201330
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 254100
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 388912
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 590215
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 812440
+              }
+            ],
+            "type": "standard",
+            "title": "Winter_solstice",
+            "displaytitle": "Winter solstice",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Winter_solstice",
+              "normalized": "Winter solstice",
+              "display": "Winter solstice"
+            },
+            "pageid": 33865,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Astronomical phenomenon marking the day with the shortest daylight",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Winter_solstice"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Winter_solstice"
+              }
+            },
+            "extract": "The winter solstice is the day with the shortest period of daylight and longest night of the year.",
+            "normalizedtitle": "Winter solstice"
+          },
+          {
+            "views": 640102,
+            "rank": 4,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 480110
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 702345
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 655010
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 610400
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 640102
+              }
+            ],
+            "type": "standard",
+            "title": "Geminids",
+            "displaytitle": "Geminids",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Geminids",
+              "normalized": "Geminids",
+              "display": "Geminids"
+            },
+            "pageid": 146822,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Meteor shower peaking in mid December",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Geminids"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Geminids"
+              }
+            },
+            "extract": "The Geminids are a prolific meteor shower caused by the object 3200 Phaethon.",
+            "normalizedtitle": "Geminids"
+          },
+          {
+            "views": 498730,
+            "rank": 5,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 310200
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 342880
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 401265
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 455932
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 498730
+              }
+            ],
+            "type": "standard",
+            "title": "Christmas_market",
+            "displaytitle": "Christmas market",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Christmas_market",
+              "normalized": "Christmas market",
+              "display": "Christmas market"
+            },
+            "pageid": 1030870,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Street market held during Advent",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Christmas_market"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Christmas_market"
+              }
+            },
+            "extract": "A Christmas market is a street market associated with the celebration of Christmas during the four weeks of Advent.",
+            "normalizedtitle": "Christmas market"
+          },
+          {
+            "views": 421506,
+            "rank": 6,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 120400
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 135800
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 260300
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 398004
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 421506
+              }
+            ],
+            "type": "standard",
+            "title": "Aurora",
+            "displaytitle": "Aurora",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Aurora",
+              "normalized": "Aurora",
+              "display": "Aurora"
+            },
+            "pageid": 37422,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Natural light display in Earth's sky",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Aurora"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Aurora"
+              }
+            },
+            "extract": "An aurora is a natural light display in Earth's sky, mostly seen in high latitude regions.",
+            "normalizedtitle": "Aurora"
+          },
+          {
+            "views": 377215,
+            "rank": 7,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 290115
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 301744
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 322508
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 350981
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 377215
+              }
+            ],
+            "type": "standard",
+            "title": "Advent_calendar",
+            "displaytitle": "Advent calendar",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Advent_calendar",
+              "normalized": "Advent calendar",
+              "display": "Advent calendar"
+            },
+            "pageid": 302411,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Calendar used to count the days of Advent",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Advent_calendar"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Advent_calendar"
+              }
+            },
+            "extract": "An Advent calendar is a special calendar used to count the days of Advent in anticipation of Christmas.",
+            "normalizedtitle": "Advent calendar"
+          },
+          {
+            "views": 301877,
+            "rank": 8,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 188020
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 205611
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 240977
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 276430
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 301877
+              }
+            ],
+            "type": "standard",
+            "title": "Gingerbread_house",
+            "displaytitle": "Gingerbread house",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Gingerbread_house",
+              "normalized": "Gingerbread house",
+              "display": "Gingerbread house"
+            },
+            "pageid": 2245180,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Model building made of gingerbread",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Gingerbread_house"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Gingerbread_house"
+              }
+            },
+            "extract": "A gingerbread house is a model building made of cookie dough cut and baked into components such as walls and roof.",
+            "normalizedtitle": "Gingerbread house"
+          },
+          {
+            "views": 288340,
+            "rank": 9,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 401200
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 366410
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 330019
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 305870
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 288340
+              }
+            ],
+            "type": "standard",
+            "title": "Hanukkah",
+            "displaytitle": "Hanukkah",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Hanukkah",
+              "normalized": "Hanukkah",
+              "display": "Hanukkah"
+            },
+            "pageid": 13616,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Jewish festival of lights",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Hanukkah"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Hanukkah"
+              }
+            },
+            "extract": "Hanukkah is a Jewish festival commemorating the recovery of Jerusalem and rededication of the Second Temple.",
+            "normalizedtitle": "Hanukkah"
+          },
+          {
+            "views": 254019,
+            "rank": 10,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 160220
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 172310
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 199870
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 230145
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 254019
+              }
+            ],
+            "type": "standard",
+            "title": "Mulled_wine",
+            "displaytitle": "Mulled wine",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Mulled_wine",
+              "normalized": "Mulled wine",
+              "display": "Mulled wine"
+            },
+            "pageid": 1153621,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Wine heated with spices",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Mulled_wine"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Mulled_wine"
+              }
+            },
+            "extract": "Mulled wine is a beverage usually made with red wine along with mulling spices and sometimes raisins.",
+            "normalizedtitle": "Mulled wine"
+          },
+          {
+            "views": 231660,
+            "rank": 11,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 98300
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 120554
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 160900
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 211007
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 231660
+              }
+            ],
+            "type": "standard",
+            "title": "Saint_Lucy's_Day",
+            "displaytitle": "Saint Lucy's Day",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Saint_Lucy's_Day",
+              "normalized": "Saint Lucy's Day",
+              "display": "Saint Lucy's Day"
+            },
+            "pageid": 1032334,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Christian feast day on 13 December",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Saint_Lucy%27s_Day"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Saint_Lucy%27s_Day"
+              }
+            },
+            "extract": "Saint Lucy's Day is a Christian feast day observed on 13 December.",
+            "normalizedtitle": "Saint Lucy's Day"
+          },
+          {
+            "views": 215004,
+            "rank": 12,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 140330
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 150021
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 171230
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 199410
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 215004
+              }
+            ],
+            "type": "standard",
+            "title": "Panettone",
+            "displaytitle": "Panettone",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Panettone",
+              "normalized": "Panettone",
+              "display": "Panettone"
+            },
+            "pageid": 498631,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Italian type of sweet bread loaf",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Panettone"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Panettone"
+              }
+            },
+            "extract": "Panettone is an Italian type of sweet bread and fruitcake, originally from Milan.",
+            "normalizedtitle": "Panettone"
+          },
+          {
+            "views": 198722,
+            "rank": 13,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 170002
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 175600
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 181240
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 190015
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 198722
+              }
+            ],
+            "type": "standard",
+            "title": "List_of_Christmas_films",
+            "displaytitle": "List of Christmas films",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "List_of_Christmas_films",
+              "normalized": "List of Christmas films",
+              "display": "List of Christmas films"
+            },
+            "pageid": 3407320,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Wikimedia list article",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/List_of_Christmas_films"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/List_of_Christmas_films"
+              }
+            },
+            "extract": "This is a list of Christmas films, including theatrical films, television films and specials.",
+            "normalizedtitle": "List of Christmas films"
+          },
+          {
+            "views": 180113,
+            "rank": 14,
+            "view_history": [
+              {
+                "date": "2026-12-13Z",
+                "views": 90400
+              },
+              {
+                "date": "2026-12-14Z",
+                "views": 101280
+              },
+              {
+                "date": "2026-12-15Z",
+                "views": 130770
+              },
+              {
+                "date": "2026-12-16Z",
+                "views": 160502
+              },
+              {
+                "date": "2026-12-17Z",
+                "views": 180113
+              }
+            ],
+            "type": "standard",
+            "title": "Snowflake",
+            "displaytitle": "Snowflake",
+            "namespace": {
+              "id": 0,
+              "text": ""
+            },
+            "titles": {
+              "canonical": "Snowflake",
+              "normalized": "Snowflake",
+              "display": "Snowflake"
+            },
+            "pageid": 191130,
+            "lang": "en",
+            "dir": "ltr",
+            "description": "Ice crystal that falls through Earth's atmosphere",
+            "description_source": "local",
+            "content_urls": {
+              "desktop": {
+                "page": "https://en.wikipedia.org/wiki/Snowflake"
+              },
+              "mobile": {
+                "page": "https://en.m.wikipedia.org/wiki/Snowflake"
+              }
+            },
+            "extract": "A snowflake is a single ice crystal that is large enough to fall through the Earth's atmosphere as snow.",
+            "normalizedtitle": "Snowflake"
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Top of the list",
+      "taps": []
+    },
+    {
+      "name": "After a refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "List not out yet",
+      "taps": [],
+      "replies": {
+        "https://en.wikipedia.org/api/rest_v1/feed/featured/*": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Move Near Me",
+  "prompt": "Where you are, with Gym, Park, Pool and Track buttons that open Apple Maps searches near you. Big sizes show the places as rows, and extra large adds Climbing, Yoga, Tennis and Cycling.",
+  "hosts": ["maps.apple.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "Where you are, with one tap to a gym, park, pool or running track nearby in Apple Maps.",
+    "tags": ["fitness", "maps"],
+    "sizes": {
+      "small": "Your place name and four place tiles.",
+      "medium": "Your place name, a refresh button and four labelled place tiles.",
+      "large": "Your place name and the four places as rows.",
+      "extraLarge": "Adds a second column with climbing, yoga, tennis and cycling."
+    },
+    "setup": [
+      {
+        "name": "PLACES",
+        "default": "Gym, Park, Pool and Track",
+        "about": "Each place's word, icon and what Apple Maps searches for."
+      },
+      {
+        "name": "MORE_PLACES",
+        "default": "Climbing, Yoga, Tennis and Cycling",
+        "about": "Extra places in extra large."
+      }
+    ],
+    "data": "Reads your location on the iPhone to show the place name. Nothing is sent until you tap a place, which opens Apple Maps with your position rounded to about 100 m."
+  }
+}

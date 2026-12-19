@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "location": {
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "accuracy": 12
+  },
+  "states": [
+    {
+      "name": "No spot saved",
+      "taps": []
+    },
+    {
+      "name": "Spot saved here",
+      "taps": ["save"]
+    },
+    {
+      "name": "Saved, then refreshed",
+      "taps": ["save", "refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

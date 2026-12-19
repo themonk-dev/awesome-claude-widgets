@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-18T07:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Nothing rated", "taps": [] },
+    { "name": "Sleep rated", "taps": [["rate", { "key": "sleep", "value": 3 }]] },
+    {
+      "name": "Train hard",
+      "taps": [
+        ["rate", { "key": "sleep", "value": 3 }],
+        ["rate", { "key": "sore", "value": 1 }],
+        ["rate", { "key": "energy", "value": 2 }]
+      ]
+    },
+    {
+      "name": "Rest day",
+      "taps": [
+        ["rate", { "key": "sleep", "value": 1 }],
+        ["rate", { "key": "sore", "value": 3 }],
+        ["rate", { "key": "energy", "value": 2 }]
+      ]
+    },
+    {
+      "name": "Cleared",
+      "taps": [["rate", { "key": "sleep", "value": 2 }], "clear"]
+    }
+  ]
+}

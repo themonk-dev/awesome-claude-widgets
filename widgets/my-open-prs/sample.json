@@ -1,0 +1,209 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "search_pull_requests {\"query\":\"is:pr is:open archived:false author:@me\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"number\",\"title\",\"html_url\",\"draft\",\"updated_at\"]}": {
+      "text": "",
+      "data": {
+        "total_count": 6,
+        "incomplete_results": false,
+        "items": [
+          {
+            "number": 412,
+            "title": "Fix coupon total rounding in checkout when a gift card is also applied",
+            "html_url": "https://github.com/example-org/storefront/pull/412",
+            "draft": false,
+            "updated_at": "2026-12-18T08:55:00Z"
+          },
+          {
+            "number": 88,
+            "title": "Add rate limit headers to the search endpoint",
+            "html_url": "https://github.com/example-org/api/pull/88",
+            "draft": false,
+            "updated_at": "2026-12-18T07:30:00Z"
+          },
+          {
+            "number": 405,
+            "title": "Move cart state to a single store",
+            "html_url": "https://github.com/example-org/storefront/pull/405",
+            "draft": false,
+            "updated_at": "2026-12-17T16:10:00Z"
+          },
+          {
+            "number": 31,
+            "title": "Document the new CLI flags in the setup guide",
+            "html_url": "https://github.com/example-org/docs/pull/31",
+            "draft": false,
+            "updated_at": "2026-12-17T11:00:00Z"
+          },
+          {
+            "number": 84,
+            "title": "Remove the unused v1 webhook route",
+            "html_url": "https://github.com/example-org/api/pull/84",
+            "draft": true,
+            "updated_at": "2026-12-16T09:20:00Z"
+          },
+          {
+            "number": 398,
+            "title": "Dark mode tokens for chart labels",
+            "html_url": "https://github.com/example-org/storefront/pull/398",
+            "draft": false,
+            "updated_at": "2026-12-15T14:45:00Z"
+          }
+        ]
+      }
+    },
+    "search_pull_requests {\"query\":\"is:pr is:open archived:false author:@me status:failure\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"html_url\"]}": {
+      "text": "",
+      "data": {
+        "total_count": 2,
+        "incomplete_results": false,
+        "items": [
+          {
+            "html_url": "https://github.com/example-org/storefront/pull/412"
+          },
+          {
+            "html_url": "https://github.com/example-org/storefront/pull/398"
+          }
+        ]
+      }
+    },
+    "search_pull_requests {\"query\":\"is:pr is:open archived:false author:@me status:pending\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"html_url\"]}": {
+      "text": "",
+      "data": {
+        "total_count": 1,
+        "incomplete_results": false,
+        "items": [
+          {
+            "html_url": "https://github.com/example-org/api/pull/88"
+          }
+        ]
+      }
+    },
+    "search_pull_requests {\"query\":\"is:pr is:open archived:false author:@me status:success\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"html_url\"]}": {
+      "text": "",
+      "data": {
+        "total_count": 2,
+        "incomplete_results": false,
+        "items": [
+          {
+            "html_url": "https://github.com/example-org/storefront/pull/405"
+          },
+          {
+            "html_url": "https://github.com/example-org/docs/pull/31"
+          }
+        ]
+      }
+    },
+    "search_pull_requests {\"query\":\"is:pr is:open archived:false author:@me review:approved\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"html_url\"]}": {
+      "text": "",
+      "data": {
+        "total_count": 2,
+        "incomplete_results": false,
+        "items": [
+          {
+            "html_url": "https://github.com/example-org/storefront/pull/412"
+          },
+          {
+            "html_url": "https://github.com/example-org/storefront/pull/405"
+          }
+        ]
+      }
+    },
+    "search_pull_requests {\"query\":\"is:pr is:open archived:false author:@me review:changes_requested\",\"sort\":\"updated\",\"order\":\"desc\",\"perPage\":20,\"fields\":[\"html_url\"]}": {
+      "text": "",
+      "data": {
+        "total_count": 2,
+        "incomplete_results": false,
+        "items": [
+          {
+            "html_url": "https://github.com/example-org/docs/pull/31"
+          },
+          {
+            "html_url": "https://github.com/example-org/storefront/pull/398"
+          }
+        ]
+      }
+    },
+    "search_pull_requests": {
+      "text": "",
+      "data": {
+        "total_count": 6,
+        "incomplete_results": false,
+        "items": [
+          {
+            "number": 412,
+            "title": "Fix coupon total rounding in checkout when a gift card is also applied",
+            "html_url": "https://github.com/example-org/storefront/pull/412",
+            "draft": false,
+            "updated_at": "2026-12-18T08:55:00Z"
+          },
+          {
+            "number": 88,
+            "title": "Add rate limit headers to the search endpoint",
+            "html_url": "https://github.com/example-org/api/pull/88",
+            "draft": false,
+            "updated_at": "2026-12-18T07:30:00Z"
+          },
+          {
+            "number": 405,
+            "title": "Move cart state to a single store",
+            "html_url": "https://github.com/example-org/storefront/pull/405",
+            "draft": false,
+            "updated_at": "2026-12-17T16:10:00Z"
+          },
+          {
+            "number": 31,
+            "title": "Document the new CLI flags in the setup guide",
+            "html_url": "https://github.com/example-org/docs/pull/31",
+            "draft": false,
+            "updated_at": "2026-12-17T11:00:00Z"
+          },
+          {
+            "number": 84,
+            "title": "Remove the unused v1 webhook route",
+            "html_url": "https://github.com/example-org/api/pull/84",
+            "draft": true,
+            "updated_at": "2026-12-16T09:20:00Z"
+          },
+          {
+            "number": 398,
+            "title": "Dark mode tokens for chart labels",
+            "html_url": "https://github.com/example-org/storefront/pull/398",
+            "draft": false,
+            "updated_at": "2026-12-15T14:45:00Z"
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Open PRs",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No open PRs",
+      "connector": {
+        "search_pull_requests": {
+          "text": "",
+          "data": {
+            "total_count": 0,
+            "incomplete_results": false,
+            "items": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

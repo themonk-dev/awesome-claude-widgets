@@ -1,0 +1,21 @@
+{
+  "name": "Featured Article",
+  "prompt": "Today's featured article on English Wikipedia with its picture, short description and summary. A tap opens the article.",
+  "hosts": ["en.wikipedia.org", "upload.wikimedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 120 }],
+  "about": {
+    "summary": "Today's featured article on English Wikipedia: its picture, title and the gist in a few sentences.",
+    "tags": ["reading", "learning"],
+    "sizes": {
+      "small": "The picture and the title.",
+      "medium": "The picture beside the title, description and a short summary.",
+      "large": "A wide picture over the title, description and a longer summary.",
+      "extraLarge": "A bigger picture and title, with more of the summary."
+    },
+    "setup": [],
+    "data": "Reads Wikipedia's public featured feed every 2 hours, with no key. The picture comes from Wikimedia. Nothing about you is sent."
+  }
+}

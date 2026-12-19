@@ -1,0 +1,63 @@
+{
+  "now": "2026-12-18T22:50:00",
+  "timeZone": "Europe/London",
+  "data": {
+    "at": "2026-12-18T22:38:00Z",
+    "day": "2026-12-18",
+    "note": "ACME up on outlook, QUILL down on CEO exit",
+    "lines": [
+      {
+        "symbol": "ACME",
+        "percent": 4.12,
+        "why": "Raised full-year outlook"
+      },
+      {
+        "symbol": "QUILL",
+        "percent": -3.24,
+        "why": "CEO stepped down"
+      },
+      {
+        "symbol": "NIMBL",
+        "percent": 1.83,
+        "why": "Won a big cloud contract"
+      },
+      {
+        "symbol": "ZEPHR",
+        "percent": -0.92,
+        "why": "Sector fell on rate fears"
+      },
+      {
+        "symbol": "KESTR",
+        "percent": 0.02,
+        "why": "Quiet day, no news"
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Tonight's note",
+      "taps": []
+    },
+    {
+      "name": "No note yet",
+      "taps": [],
+      "data": null
+    },
+    {
+      "name": "Five days on, no new note",
+      "taps": [],
+      "now": "2026-12-23T22:50:00"
+    },
+    {
+      "name": "No trading today",
+      "taps": [],
+      "now": "2026-12-19T22:50:00",
+      "data": {
+        "at": "2026-12-19T22:38:00Z",
+        "day": "2026-12-19",
+        "note": "Markets were closed",
+        "lines": []
+      }
+    }
+  ]
+}

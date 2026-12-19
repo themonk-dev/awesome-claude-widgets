@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-18T06:47:00Z",
+  "day": "2026-12-18",
+  "parcels": [
+    {
+      "id": "19a1a2b3c4d5e601",
+      "item": "Trail running shoes x2",
+      "carrier": "Royal Mail",
+      "window": "By 1pm",
+      "link": "https://mail.google.com/mail/u/0/#all/19a1a2b3c4d5e601"
+    },
+    {
+      "id": "19a1a2b3c4d5e602",
+      "item": "Desk lamp",
+      "carrier": "DPD",
+      "window": "11:20-12:20",
+      "link": "https://mail.google.com/mail/u/0/#all/19a1a2b3c4d5e602"
+    },
+    {
+      "id": "19a1a2b3c4d5e603",
+      "item": "Phone case and charger",
+      "carrier": "Evri",
+      "window": "By 9pm",
+      "link": "https://mail.google.com/mail/u/0/#all/19a1a2b3c4d5e603"
+    }
+  ]
+}

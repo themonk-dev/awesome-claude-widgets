@@ -1,0 +1,29 @@
+{
+  "name": "Inbox Triage",
+  "prompt": "The newest unread mails in the Gmail Primary inbox, newest first, each with sender, subject and age. Archive on each row takes the mail out of the inbox; a tap on a row opens the thread in Gmail. Connector: Gmail.",
+  "hosts": ["mail.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Gmail", "tools": ["search_threads", "unlabel_thread"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "How many unread mails wait in your Primary inbox and from whom, with Archive on each one.",
+    "tags": ["mail", "productivity"],
+    "sizes": {
+      "small": "The newest mail, its sender and subject, with Archive.",
+      "medium": "Two mails a page under the unread count, each with Archive.",
+      "large": "The unread count, then four mails a page.",
+      "extraLarge": "Adds unread mails by day: today, yesterday and earlier.",
+      "lockScreen": "The unread count, the newest sender, or one line."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "in:inbox category:primary is:unread",
+        "about": "The Gmail search for the mails to show."
+      },
+      { "name": "MAX", "default": "8", "about": "How many threads one load reads." }
+    ],
+    "data": "Reads your inbox through the Gmail connector every 15 minutes. Archive only takes the Inbox label off a thread. Links open Gmail."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Fridge Countdown",
+  "prompt": "Leftovers and opened items in the fridge with the days left until each goes off, soonest first. Add buttons for the usual items, a Used tick on each row and Undo. Nothing leaves the iPhone.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "What's in the fridge and how many days each thing has left, so you eat the right one first.",
+    "tags": ["food", "home"],
+    "sizes": {
+      "small": "The item to use first and its days left, with Undo and Used.",
+      "medium": "Adds a ring of how fresh it still is and three add buttons.",
+      "large": "Every item, soonest first, with a tick to mark it used, over six add buttons.",
+      "extraLarge": "Adds how many things were used up each day this week.",
+      "lockScreen": "The item to use first, its days left, or one line.",
+      "controlCenter": "Adds the first usual item."
+    },
+    "setup": [
+      {
+        "name": "USUAL",
+        "default": "Leftovers 3, Milk 5, Rice 1, Soup 3, Salad 2, Sauce 5",
+        "about": "Your usual items and how many days each keeps once cooked or opened."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Items stay in the widget's own state. Days left are a simple count, not food safety advice."
+  }
+}

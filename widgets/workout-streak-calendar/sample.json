@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Start",
+      "taps": []
+    },
+    {
+      "name": "Trained today",
+      "taps": ["train"]
+    },
+    {
+      "name": "Undone",
+      "taps": ["train", "undo"]
+    },
+    {
+      "name": "First day of a new month",
+      "now": "2027-01-01T09:00:00",
+      "taps": []
+    }
+  ]
+}

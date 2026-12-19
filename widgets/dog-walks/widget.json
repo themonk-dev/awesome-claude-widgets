@@ -1,0 +1,25 @@
+{
+  "name": "Dog Walks",
+  "prompt": "Today's dog walks with their times. A Walked button logs the time now and Undo takes it back. Shows the walks as dots on a line through the day and the last 7 days as columns.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "How many walks the dog has had today and when the last one was, logged with one tap.",
+    "tags": ["pets", "habits"],
+    "sizes": {
+      "small": "The count and the last time, with Undo and Walked.",
+      "medium": "Adds today as a line from midnight to midnight with a dot at each walk.",
+      "large": "Adds today's times and the last 7 days as columns.",
+      "extraLarge": "A taller week, walks in 7 days, the daily average and today's longest gap.",
+      "lockScreen": "The count with a paw, the count and last time, or one line.",
+      "controlCenter": "Logs a walk."
+    },
+    "setup": [
+      { "name": "MOST_A_DAY", "default": "12", "about": "The most walks one day can hold." }
+    ],
+    "data": "Nothing leaves your iPhone. Walks stay in the widget's own state for two weeks."
+  }
+}

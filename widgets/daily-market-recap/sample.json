@@ -1,0 +1,84 @@
+{
+  "now": "2026-12-18T07:40:00",
+  "timeZone": "Europe/London",
+  "data": {
+    "at": "2026-12-18T06:41:00Z",
+    "day": "2026-12-17",
+    "moves": [
+      {
+        "name": "S&P 500",
+        "change": 0.8
+      },
+      {
+        "name": "Nasdaq",
+        "change": 1.2
+      },
+      {
+        "name": "FTSE 100",
+        "change": -0.3
+      }
+    ],
+    "week": [
+      {
+        "day": "Mon",
+        "change": -0.4
+      },
+      {
+        "day": "Tue",
+        "change": 0.3
+      },
+      {
+        "day": "Wed",
+        "change": -0.6
+      },
+      {
+        "day": "Thu",
+        "change": 0.8
+      }
+    ],
+    "lines": [
+      {
+        "direction": "up",
+        "text": "Chip makers lifted tech after strong sales",
+        "source": "Market Wire"
+      },
+      {
+        "direction": "down",
+        "text": "Oil fell 2% as winter demand missed forecasts",
+        "source": "Daily Ledger"
+      },
+      {
+        "direction": "mixed",
+        "text": "Bond yields eased on bets of rate cuts",
+        "source": "Finance Desk"
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "This morning",
+      "taps": []
+    },
+    {
+      "name": "No recap yet",
+      "taps": [],
+      "data": null
+    },
+    {
+      "name": "Markets closed",
+      "taps": [],
+      "data": {
+        "at": "2026-12-18T06:41:00Z",
+        "day": "2026-12-17",
+        "moves": [],
+        "week": [],
+        "lines": []
+      }
+    },
+    {
+      "name": "Five days on, no new recap",
+      "taps": [],
+      "now": "2026-12-23T07:40:00"
+    }
+  ]
+}

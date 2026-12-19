@@ -1,0 +1,25 @@
+{
+  "name": "Asana Due Today",
+  "prompt": "My open Asana tasks that are due today or late, oldest first, with Complete on each row that marks the task complete in Asana. A tap on a task opens it in Asana.",
+  "hosts": ["app.asana.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Asana", "tools": ["get_my_tasks", "update_tasks"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Your open Asana tasks that are due today or late, with Complete on each one.",
+    "tags": ["productivity", "to-do"],
+    "sizes": {
+      "small": "How many are due, and the first task with Complete.",
+      "medium": "Two tasks with when they were due and Complete.",
+      "large": "More tasks with their project, and a check to complete each.",
+      "extraLarge": "Adds tiles for late tasks, tasks due today and projects.",
+      "lockScreen": "The count, the first task, or one line."
+    },
+    "setup": [{ "name": "KEEP", "default": "20", "about": "Most tasks kept from each load." }],
+    "data": "Reads My Tasks through the Asana connector every 30 minutes. Complete marks the task complete in Asana. Nothing else leaves your iPhone."
+  }
+}

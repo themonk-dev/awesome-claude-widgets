@@ -1,0 +1,18 @@
+List the parcels due to arrive today for this person, in English, in their time zone. Read only: change nothing and send nothing.
+
+1. Search their Gmail for shipping mails from the last 14 days: delivery, delivered, dispatched, shipped, out for delivery, parcel or tracking. Read at most 30 threads.
+2. Keep the parcels whose newest mail says they arrive today: out for delivery today, or an expected delivery date of today. Skip parcels already delivered, returns, refunds, adverts and newsletters. If one parcel has several mails, keep it once and use its newest mail.
+
+Write data.json with:
+- at: the time of this run, as an ISO date.
+- day: today's date as YYYY-MM-DD.
+- parcels: at most 8, earliest window first. Each has:
+  - id: a short id of your own, the same for the same parcel all day, such as the thread id.
+  - item: what is in the parcel, plain, under 24 characters. Use the shop's name if the mail does not say.
+  - carrier: the delivery company, under 11 characters.
+  - window: the time the mail gives, under 12 characters, such as By 1pm or 11:20-12:20, or Today if it gives none.
+  - link: the Gmail web link of that thread, starting with https://mail.google.com/.
+
+With no parcel due today, write parcels as an empty list.
+
+Never copy tracking passwords, delivery PINs or codes, addresses, or other people's private facts.

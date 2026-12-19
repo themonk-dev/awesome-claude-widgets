@@ -1,0 +1,33 @@
+{
+  "name": "International Day Today",
+  "prompt": "Which United Nations international day it is today, or the next one if today has none, on a date tile with how far off it is. A Next button shows the one after, and the days coming up are listed on bigger sizes.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Which UN international day it is today, or the next one, on a date tile.",
+    "tags": ["calendar", "learning"],
+    "sizes": {
+      "small": "The date tile, the short name, how far off it is and a Next button.",
+      "medium": "The full name with Next and a button back to today.",
+      "large": "Adds the days coming up with their dates.",
+      "extraLarge": "Adds how many of these days fall in each month.",
+      "lockScreen": "The date, when and the name, or one line."
+    },
+    "setup": [
+      {
+        "name": "AHEAD",
+        "default": "12",
+        "about": "How many days Next steps through before it starts again."
+      },
+      {
+        "name": "DAYS",
+        "default": "56 UN days with a fixed date",
+        "about": "The list of days. Add or remove rows."
+      }
+    ],
+    "data": "Built in. The days are written into the widget and nothing is sent anywhere."
+  }
+}

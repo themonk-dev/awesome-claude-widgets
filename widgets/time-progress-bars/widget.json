@@ -1,0 +1,28 @@
+{
+  "name": "Time Progress Bars",
+  "prompt": "How much of today, this week, this month and this year has gone, each as a percent with a capsule bar. A tap switches which span is shown big. Worked out on the iPhone, no data.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 15 }],
+  "about": {
+    "summary": "How much of today, this week, this month and this year has gone, as percents and bars.",
+    "tags": ["time", "calendar"],
+    "sizes": {
+      "small": "One span's percent and bar, with a button to the next span.",
+      "medium": "Adds the other three spans as bars to tap.",
+      "large": "Adds the time left in each span.",
+      "extraLarge": "Adds the year as dots, one a day.",
+      "lockScreen": "The chosen span in a gauge, all four in three lines, or one line."
+    },
+    "setup": [
+      {
+        "name": "WEEK_START",
+        "default": "1",
+        "about": "First day of the week. 1 is Monday, 0 is Sunday."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. It works from the clock alone."
+  }
+}

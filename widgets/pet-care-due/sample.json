@@ -1,0 +1,28 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Day 1", "taps": [] },
+    {
+      "name": "Two jobs done",
+      "taps": [
+        ["done", { "id": "flea" }],
+        ["done", { "id": "nails" }]
+      ]
+    },
+    { "name": "Next one done", "taps": ["doneNext"] },
+    {
+      "name": "Undo the last",
+      "taps": [["done", { "id": "flea" }], ["done", { "id": "worm" }], "undo"]
+    },
+    {
+      "name": "All done",
+      "taps": [
+        ["done", { "id": "flea" }],
+        ["done", { "id": "worm" }],
+        ["done", { "id": "nails" }],
+        ["done", { "id": "vet" }]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Movie Release Countdown",
+  "prompt": "Days to one film's release, with its name and release date set as constants. A red ring fills over the last year, and a tap opens a trailer search on YouTube. No posters or logos.",
+  "hosts": ["www.youtube.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Days to one film's release, with a ring that fills over the last year before it.",
+    "tags": ["movies", "countdown"],
+    "sizes": {
+      "small": "The film, the days to go, the date and a play button for the trailer.",
+      "medium": "Adds the ring.",
+      "large": "Adds weeks, weekends and months to go, and a Watch trailer button.",
+      "extraLarge": "Adds the final hundred days, month and week, each with its date.",
+      "lockScreen": "Days in a circle, the film with days and date, or one line."
+    },
+    "setup": [
+      {
+        "name": "FILM",
+        "default": "The Batman Part II",
+        "about": "The film's name. The trailer search uses it too."
+      },
+      {
+        "name": "RELEASE",
+        "default": "2027-10-01",
+        "about": "The release date where you live, as year, month and day."
+      }
+    ],
+    "data": "Built in. Nothing is sent anywhere. A tap opens a YouTube search for the film's trailer."
+  }
+}

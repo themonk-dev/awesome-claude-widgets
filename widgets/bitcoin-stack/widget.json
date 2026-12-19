@@ -1,0 +1,25 @@
+{
+  "name": "Bitcoin Stack",
+  "prompt": "My bitcoin in BTC, sats or my money, with today's move in green or red. A tap on the amount shows the next unit, and an eye button hides the amount. Price from Coinbase's public spot price. The amount and currency are set at the top of the code.",
+  "hosts": ["api.coinbase.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "What your bitcoin is worth in BTC, sats or your money, with today's move.",
+    "tags": ["money", "bitcoin"],
+    "sizes": {
+      "small": "The amount and today's move. Tap the amount for the next unit.",
+      "medium": "Adds your stack as a share of one whole bitcoin.",
+      "large": "Adds unit tabs, the price now and yesterday, and what your stack gained or lost.",
+      "extraLarge": "Adds your stack in all three units.",
+      "lockScreen": "The move, the amount and move, or one line."
+    },
+    "setup": [
+      { "name": "AMOUNT", "default": "0.0525", "about": "How much bitcoin you hold." },
+      { "name": "CURRENCY", "default": "USD", "about": "The currency to show it in." }
+    ],
+    "data": "Reads the BTC spot price from Coinbase every 15 minutes, with no key. Your amount stays on your iPhone and is never sent."
+  }
+}

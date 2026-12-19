@@ -1,0 +1,28 @@
+{
+  "name": "In Season Now",
+  "prompt": "The fruit and vegetables in season this month in the UK, with Fruit and Veg buttons. What starts this month is marked New, and each food shows how long it stays. The region and months are a list at the top of the code.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "The fruit and vegetables in season this month, with what's new and how long each one lasts.",
+    "tags": ["food", "seasons"],
+    "sizes": {
+      "small": "Veg in season, one a page, with the months it's in season as dots.",
+      "medium": "The month and a count with Veg and Fruit tabs, next to the foods.",
+      "large": "Each food with its letter badge, how long it lasts and a year of dots.",
+      "extraLarge": "Adds what comes into season next month."
+    },
+    "setup": [
+      { "name": "REGION", "default": "UK", "about": "The region the list is for." },
+      {
+        "name": "FOODS",
+        "default": "20 fruit and 28 veg for the UK",
+        "about": "Each food with its kind and months, like 1-3,9-12 for January to March and September to December."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The list is built into the widget."
+  }
+}

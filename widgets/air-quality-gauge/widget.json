@@ -1,0 +1,28 @@
+{
+  "name": "Air Quality Gauge",
+  "prompt": "The air quality index where you are as a big number with its band and the main pollutant, over a bar of five bands. Medium and up add the next 12 hours, and extra large adds each pollutant. Uses Open-Meteo air quality, no key.",
+  "hosts": ["air-quality-api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "How clean the air is where you are, with its band, the main pollutant and the next 12 hours.",
+    "tags": ["weather", "health"],
+    "sizes": {
+      "small": "The index and its band over a five band bar. The round button switches to the next 12 hours.",
+      "medium": "The index on the left, the next 12 hours as columns on the right, and a refresh button.",
+      "large": "A bigger index, the main pollutant in words and the next 12 hours with times.",
+      "extraLarge": "Adds the five pollutants, each with a bar and its amount.",
+      "lockScreen": "A gauge, the index with its band, or one line."
+    },
+    "setup": [
+      {
+        "name": "SCALE",
+        "default": "european",
+        "about": "european for the 0 to 100 European index, or us for the 0 to 500 US index."
+      }
+    ],
+    "data": "Your location, rounded to about 1 km, goes to Open-Meteo to get the reading. The last reading stays in the widget."
+  }
+}

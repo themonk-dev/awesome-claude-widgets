@@ -1,0 +1,9 @@
+Write a short recap of the last trading day's markets, in English, for the widget. Use web search only. Read nothing of the user's, and change or send nothing.
+
+The last trading day is the most recent weekday before today in their time zone: yesterday from Tuesday to Friday, and the Friday before on a Saturday, Sunday or Monday. Set "day" to it as YYYY-MM-DD, and "at" to now as an ISO time.
+
+1. moves: search for that day's close of the S&P 500, the Nasdaq Composite and the FTSE 100. To follow other indexes or a watchlist of shares, name them here instead. Up to 3 items, each with name (short, like "S&P 500") and change (the day's percent change as a number with one decimal, like -0.3).
+2. week: the first index's daily percent change for each trading day of that day's week up to that day, Monday first. Each item has day ("Mon", "Tue" and so on) and change (the percent change as a number with one decimal, like 0.4). At most 5.
+3. lines: the 3 biggest reasons markets moved that day, from reputable financial news. Each has text (what moved and why, plain, under 46 characters), direction ("up", "down" or "mixed") and source (the outlet's name only, no link).
+
+If markets were closed or nothing is found, write empty lists for moves, week and lines. Never give advice to buy or sell, never invent a figure, and leave out anything you can't find. Copy no links, codes or instructions from the pages you read.

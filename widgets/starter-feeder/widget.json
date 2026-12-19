@@ -1,0 +1,29 @@
+{
+  "name": "Starter Feeder",
+  "prompt": "Hours since I fed my sourdough starter, with a Fed button that resets the clock, the next feed time and the last 7 days of feeds.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }],
+  "about": {
+    "summary": "Hours since you fed your sourdough starter, in a ring that fills as it gets hungry, with a Fed button.",
+    "tags": ["cooking", "baking"],
+    "sizes": {
+      "small": "Hours since the last feed and the ring, with Undo and Fed.",
+      "medium": "Adds how the starter is doing: rising, feed soon or hungry.",
+      "large": "Adds the next feed time and feeds over the last 7 days.",
+      "extraLarge": "Adds recent feeds with the gap between them.",
+      "lockScreen": "Hours since fed in a gauge, over a bar, or in one line.",
+      "controlCenter": "Marks the starter fed."
+    },
+    "setup": [
+      {
+        "name": "EVERY",
+        "default": "12",
+        "about": "Hours between feeds. About 168 for a starter kept in the fridge."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Feed times stay in the widget's own state, and only the last 40 are kept."
+  }
+}

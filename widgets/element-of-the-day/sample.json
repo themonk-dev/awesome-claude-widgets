@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Next element",
+      "taps": ["next"]
+    },
+    {
+      "name": "Three on",
+      "taps": ["next", "next", "next"]
+    },
+    {
+      "name": "Tomorrow",
+      "taps": [],
+      "now": "2026-12-19T09:40:00"
+    }
+  ]
+}

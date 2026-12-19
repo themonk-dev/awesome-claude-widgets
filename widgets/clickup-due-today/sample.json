@@ -1,0 +1,257 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "clickup_get_user": {
+      "text": "",
+      "data": {
+        "user": {
+          "id": 81234567,
+          "username": "Sam Example",
+          "email": "sam@example.com",
+          "timezone": "Europe/London"
+        }
+      }
+    },
+    "clickup_filter_tasks": {
+      "text": "",
+      "data": {
+        "tasks": [
+          {
+            "id": "86c1a2b3c",
+            "name": "Send the revised quote to Northwind Design",
+            "url": "https://app.clickup.com/t/86c1a2b3c",
+            "status": {
+              "status": "in progress",
+              "type": "custom"
+            },
+            "priority": {
+              "priority": "high"
+            },
+            "due_date": "1797498000000",
+            "due_date_time": false,
+            "list": {
+              "id": "901200001",
+              "name": "Sales"
+            }
+          },
+          {
+            "id": "86c1a2b3d",
+            "name": "Review the onboarding checklist draft",
+            "url": "https://app.clickup.com/t/86c1a2b3d",
+            "status": {
+              "status": "to do",
+              "type": "open"
+            },
+            "priority": null,
+            "due_date": "1797584400000",
+            "due_date_time": false,
+            "list": {
+              "id": "901200002",
+              "name": "People"
+            }
+          },
+          {
+            "id": "86c1a2b3e",
+            "name": "Book the venue for the January team day",
+            "url": "https://app.clickup.com/t/86c1a2b3e",
+            "status": {
+              "status": "to do",
+              "type": "open"
+            },
+            "priority": {
+              "priority": "normal"
+            },
+            "due_date": "1797584400000",
+            "due_date_time": false,
+            "list": {
+              "id": "901200003",
+              "name": "Office"
+            }
+          },
+          {
+            "id": "86c1a2b3f",
+            "name": "Publish the December changelog",
+            "url": "https://app.clickup.com/t/86c1a2b3f",
+            "status": {
+              "status": "in review",
+              "type": "custom"
+            },
+            "priority": {
+              "priority": "urgent"
+            },
+            "due_date": "1797613200000",
+            "due_date_time": true,
+            "list": {
+              "id": "901200004",
+              "name": "Product"
+            }
+          },
+          {
+            "id": "86c1a2b40",
+            "name": "Approve the holiday rota",
+            "url": "https://app.clickup.com/t/86c1a2b40",
+            "status": {
+              "status": "to do",
+              "type": "open"
+            },
+            "priority": null,
+            "due_date": "1797636600000",
+            "due_date_time": true,
+            "list": {
+              "id": "901200002",
+              "name": "People"
+            }
+          },
+          {
+            "id": "86c1a2b41",
+            "name": "Renew the domain for the docs site",
+            "url": "https://app.clickup.com/t/86c1a2b41",
+            "status": {
+              "status": "to do",
+              "type": "open"
+            },
+            "priority": {
+              "priority": "low"
+            },
+            "due_date": "1795165200000",
+            "due_date_time": false,
+            "list": {
+              "id": "901200003",
+              "name": "Office"
+            }
+          },
+          {
+            "id": "86c1a2b42",
+            "name": "Write the Q1 goals for the support team and share them with the leads before the planning call",
+            "url": "https://app.clickup.com/t/86c1a2b42",
+            "status": {
+              "status": "to do",
+              "type": "open"
+            },
+            "priority": {
+              "priority": "high"
+            },
+            "due_date": "1797584400000",
+            "due_date_time": false,
+            "list": {
+              "id": "901200005",
+              "name": "Support"
+            }
+          }
+        ],
+        "has_more": false
+      }
+    },
+    "clickup_update_task": {
+      "text": "",
+      "data": {
+        "status": {
+          "status": "complete",
+          "type": "closed"
+        }
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Morning",
+      "taps": []
+    },
+    {
+      "name": "One done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "86c1a2b3c"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "86c1a2b3c"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "86c1a2b3d"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "86c1a2b3e"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "86c1a2b3f"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "86c1a2b40"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "86c1a2b41"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "86c1a2b42"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Next morning",
+      "now": "2026-12-19T08:30:00",
+      "taps": []
+    },
+    {
+      "name": "Nothing due",
+      "connector": {
+        "clickup_get_user": {
+          "text": "",
+          "data": {
+            "user": {
+              "id": 81234567,
+              "username": "Sam Example",
+              "email": "sam@example.com",
+              "timezone": "Europe/London"
+            }
+          }
+        },
+        "clickup_filter_tasks": {
+          "text": "",
+          "data": {
+            "tasks": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

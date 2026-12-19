@@ -1,0 +1,21 @@
+{
+  "name": "Random Wikipedia Card",
+  "prompt": "A random English Wikipedia article with its picture, title, short description and the start of its summary. An Another button loads a new one, and a tap on the title opens the article. A new article comes about every 4 hours.",
+  "hosts": ["en.wikipedia.org", "upload.wikimedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 240 }],
+  "about": {
+    "summary": "One random Wikipedia article to read about, with its picture and a button for another.",
+    "tags": ["reading", "learning"],
+    "sizes": {
+      "small": "The article's title, which opens it, and a button for another.",
+      "medium": "Adds the picture and the short description.",
+      "large": "A wide picture, the title, the description and the start of the summary, with Read and Another.",
+      "extraLarge": "A bigger picture and more of the summary."
+    },
+    "setup": [],
+    "data": "Reads a random article from Wikipedia's public API, with no account. Nothing of yours is sent."
+  }
+}

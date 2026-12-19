@@ -1,0 +1,59 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://en.wikipedia.org/api/rest_v1/feed/featured/*": {
+      "tfa": {
+        "type": "standard",
+        "title": "The_Blue_Marble",
+        "displaytitle": "<i>The Blue Marble</i>",
+        "titles": {
+          "canonical": "The_Blue_Marble",
+          "normalized": "The Blue Marble",
+          "display": "<i>The Blue Marble</i>"
+        },
+        "pageid": 100001,
+        "thumbnail": {
+          "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/320px-The_Earth_seen_from_Apollo_17.jpg",
+          "width": 320,
+          "height": 320
+        },
+        "lang": "en",
+        "dir": "ltr",
+        "timestamp": "2026-12-17T21:10:00Z",
+        "description": "Photograph of Earth from Apollo 17",
+        "description_source": "local",
+        "content_urls": {
+          "desktop": {
+            "page": "https://en.wikipedia.org/wiki/The_Blue_Marble"
+          },
+          "mobile": {
+            "page": "https://en.m.wikipedia.org/wiki/The_Blue_Marble"
+          }
+        },
+        "extract": "The Blue Marble is an image of Earth taken on 7 December 1972 by the crew of the Apollo 17 spacecraft, on its way to the Moon. It was taken at a distance of about 29,400 kilometres from the planet's surface. It shows Africa, the Arabian Peninsula, Madagascar and the Antarctic ice sheet. The photograph was taken about five hours after launch, with the Sun behind the spacecraft, so the Earth appears fully lit. It has become one of the most reproduced images in human history."
+      },
+      "mostread": {
+        "date": "2026-12-17Z",
+        "articles": []
+      },
+      "news": [],
+      "onthisday": []
+    }
+  },
+  "states": [
+    {
+      "name": "Today's article",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

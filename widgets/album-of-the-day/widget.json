@@ -1,0 +1,33 @@
+{
+  "name": "Album of the Day",
+  "prompt": "Claude picks one album to try each day from a few genres (soul, jazz, electronic, folk), with its artist, year and a line on why. A tap on the record searches Apple Music; Another asks Claude for a new pick.",
+  "hosts": ["music.apple.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "One album to try today, picked by Claude, with a line on why and a tap to find it in Apple Music.",
+    "tags": ["music"],
+    "sizes": {
+      "small": "The record, the album and artist, and a shuffle button.",
+      "medium": "Adds the year and the line on why.",
+      "large": "Adds a Why try it panel and a Search in Music button.",
+      "extraLarge": "Adds the genres, each with a Pick button.",
+      "lockScreen": "The year, the album and artist, or one line."
+    },
+    "setup": [
+      {
+        "name": "GENRES",
+        "default": "soul, jazz, electronic, folk",
+        "about": "Genres Claude picks from, one a day in turn."
+      },
+      {
+        "name": "ASK_MAX",
+        "default": "8",
+        "about": "Another taps a day that ask Claude. After that it uses built-in picks."
+      }
+    ],
+    "data": "Claude picks the album inside the widget. A tap on the record opens an Apple Music search. Nothing else leaves your iPhone."
+  }
+}

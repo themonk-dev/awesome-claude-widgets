@@ -1,0 +1,221 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api-web.nhle.com/v1/club-schedule/TOR/week/now": {
+      "previousStartDate": "2026-12-08",
+      "nextStartDate": "2026-12-22",
+      "calendarUrl": "https://media.nhle.com/public/ical/team/TOR.ics",
+      "clubTimezone": "America/Toronto",
+      "clubUTCOffset": "-05:00",
+      "games": [
+        {
+          "id": 2026020531,
+          "season": 20262027,
+          "gameType": 2,
+          "gameDate": "2026-12-15",
+          "venue": {
+            "default": "Scotiabank Arena"
+          },
+          "neutralSite": false,
+          "startTimeUTC": "2026-12-16T00:00:00Z",
+          "easternUTCOffset": "-05:00",
+          "venueUTCOffset": "-05:00",
+          "venueTimezone": "America/Toronto",
+          "gameState": "OFF",
+          "gameScheduleState": "OK",
+          "awayTeam": {
+            "id": 6,
+            "commonName": {
+              "default": "Bruins"
+            },
+            "placeName": {
+              "default": "Boston"
+            },
+            "abbrev": "BOS",
+            "score": 1
+          },
+          "homeTeam": {
+            "id": 10,
+            "commonName": {
+              "default": "Maple Leafs"
+            },
+            "placeName": {
+              "default": "Toronto"
+            },
+            "abbrev": "TOR",
+            "score": 4
+          },
+          "periodDescriptor": {
+            "number": 3,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "gameOutcome": {
+            "lastPeriodType": "REG"
+          },
+          "gameCenterLink": "/gamecenter/bos-vs-tor/2026/12/15/2026020531"
+        },
+        {
+          "id": 2026020553,
+          "season": 20262027,
+          "gameType": 2,
+          "gameDate": "2026-12-17",
+          "venue": {
+            "default": "Prudential Center"
+          },
+          "neutralSite": false,
+          "startTimeUTC": "2026-12-18T00:30:00Z",
+          "easternUTCOffset": "-05:00",
+          "venueUTCOffset": "-05:00",
+          "venueTimezone": "US/Eastern",
+          "gameState": "OFF",
+          "gameScheduleState": "OK",
+          "awayTeam": {
+            "id": 10,
+            "commonName": {
+              "default": "Maple Leafs"
+            },
+            "placeName": {
+              "default": "Toronto"
+            },
+            "abbrev": "TOR",
+            "score": 1
+          },
+          "homeTeam": {
+            "id": 1,
+            "commonName": {
+              "default": "Devils"
+            },
+            "placeName": {
+              "default": "New Jersey"
+            },
+            "abbrev": "NJD",
+            "score": 2
+          },
+          "periodDescriptor": {
+            "number": 4,
+            "periodType": "OT",
+            "maxRegulationPeriods": 3
+          },
+          "gameOutcome": {
+            "lastPeriodType": "OT"
+          },
+          "gameCenterLink": "/gamecenter/tor-vs-njd/2026/12/17/2026020553"
+        },
+        {
+          "id": 2026020570,
+          "season": 20262027,
+          "gameType": 2,
+          "gameDate": "2026-12-19",
+          "venue": {
+            "default": "Scotiabank Arena"
+          },
+          "neutralSite": false,
+          "startTimeUTC": "2026-12-20T00:00:00Z",
+          "easternUTCOffset": "-05:00",
+          "venueUTCOffset": "-05:00",
+          "venueTimezone": "America/Toronto",
+          "gameState": "FUT",
+          "gameScheduleState": "OK",
+          "awayTeam": {
+            "id": 14,
+            "commonName": {
+              "default": "Lightning"
+            },
+            "placeName": {
+              "default": "Tampa Bay"
+            },
+            "abbrev": "TBL"
+          },
+          "homeTeam": {
+            "id": 10,
+            "commonName": {
+              "default": "Maple Leafs"
+            },
+            "placeName": {
+              "default": "Toronto"
+            },
+            "abbrev": "TOR"
+          },
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "gameCenterLink": "/gamecenter/tbl-vs-tor/2026/12/19/2026020570"
+        },
+        {
+          "id": 2026020585,
+          "season": 20262027,
+          "gameType": 2,
+          "gameDate": "2026-12-21",
+          "venue": {
+            "default": "Scotiabank Arena"
+          },
+          "neutralSite": false,
+          "startTimeUTC": "2026-12-21T19:00:00Z",
+          "easternUTCOffset": "-05:00",
+          "venueUTCOffset": "-05:00",
+          "venueTimezone": "America/Toronto",
+          "gameState": "FUT",
+          "gameScheduleState": "OK",
+          "awayTeam": {
+            "id": 15,
+            "commonName": {
+              "default": "Capitals"
+            },
+            "placeName": {
+              "default": "Washington"
+            },
+            "abbrev": "WSH"
+          },
+          "homeTeam": {
+            "id": 10,
+            "commonName": {
+              "default": "Maple Leafs"
+            },
+            "placeName": {
+              "default": "Toronto"
+            },
+            "abbrev": "TOR"
+          },
+          "periodDescriptor": {
+            "number": 1,
+            "periodType": "REG",
+            "maxRegulationPeriods": 3
+          },
+          "gameCenterLink": "/gamecenter/wsh-vs-tor/2026/12/21/2026020585"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "This week",
+      "taps": []
+    },
+    {
+      "name": "After a refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No games this week",
+      "taps": [],
+      "replies": {
+        "https://api-web.nhle.com/v1/club-schedule/TOR/week/now": {
+          "previousStartDate": "2026-12-08",
+          "nextStartDate": "2026-12-22",
+          "clubTimezone": "America/Toronto",
+          "clubUTCOffset": "-05:00",
+          "games": []
+        }
+      }
+    }
+  ]
+}

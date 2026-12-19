@@ -1,0 +1,32 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"word\": \"ephemeral\", \"type\": \"adjective\", \"meaning\": \"Lasting for a very short time.\", \"example\": \"The ephemeral beauty of the blossoms drew crowds.\", \"similar\": [\"fleeting\", \"brief\", \"transient\"]}",
+    "{\"word\": \"serendipity\", \"type\": \"noun\", \"meaning\": \"Finding something good by chance.\", \"example\": \"Meeting my business partner was pure serendipity.\", \"similar\": [\"chance\", \"luck\", \"fortune\"]}"
+  ],
+  "states": [
+    {
+      "name": "Today's word",
+      "taps": []
+    },
+    {
+      "name": "Meaning shown",
+      "taps": ["reveal"]
+    },
+    {
+      "name": "Next word",
+      "taps": ["next", "reveal"]
+    },
+    {
+      "name": "Claude's answer unreadable",
+      "ask": ["Sorry, I can't help with that."],
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

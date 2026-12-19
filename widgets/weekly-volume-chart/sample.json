@@ -1,0 +1,229 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "New week",
+      "taps": []
+    },
+    {
+      "name": "Push day",
+      "taps": [
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Busy week",
+      "taps": [
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 0
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 2
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 2
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 2
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 2
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 3
+          }
+        ],
+        "undo"
+      ]
+    },
+    {
+      "name": "Undo with nothing logged",
+      "taps": ["undo"]
+    },
+    {
+      "name": "Sunday, end of the week",
+      "taps": [
+        [
+          "log",
+          {
+            "group": 1
+          }
+        ],
+        [
+          "log",
+          {
+            "group": 2
+          }
+        ]
+      ],
+      "now": "2026-12-20T19:00:00"
+    }
+  ]
+}

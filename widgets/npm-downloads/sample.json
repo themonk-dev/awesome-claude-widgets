@@ -1,0 +1,315 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.npmjs.org/downloads/range/last-month/react": {
+      "start": "2026-11-18",
+      "end": "2026-12-17",
+      "package": "react",
+      "downloads": [
+        {
+          "downloads": 46712767,
+          "day": "2026-11-18"
+        },
+        {
+          "downloads": 47103215,
+          "day": "2026-11-19"
+        },
+        {
+          "downloads": 43880412,
+          "day": "2026-11-20"
+        },
+        {
+          "downloads": 27105530,
+          "day": "2026-11-21"
+        },
+        {
+          "downloads": 26388104,
+          "day": "2026-11-22"
+        },
+        {
+          "downloads": 44906211,
+          "day": "2026-11-23"
+        },
+        {
+          "downloads": 47550930,
+          "day": "2026-11-24"
+        },
+        {
+          "downloads": 47012446,
+          "day": "2026-11-25"
+        },
+        {
+          "downloads": 41207719,
+          "day": "2026-11-26"
+        },
+        {
+          "downloads": 36540218,
+          "day": "2026-11-27"
+        },
+        {
+          "downloads": 25810433,
+          "day": "2026-11-28"
+        },
+        {
+          "downloads": 26902175,
+          "day": "2026-11-29"
+        },
+        {
+          "downloads": 46118520,
+          "day": "2026-11-30"
+        },
+        {
+          "downloads": 48233907,
+          "day": "2026-12-01"
+        },
+        {
+          "downloads": 48810264,
+          "day": "2026-12-02"
+        },
+        {
+          "downloads": 48102559,
+          "day": "2026-12-03"
+        },
+        {
+          "downloads": 45330871,
+          "day": "2026-12-04"
+        },
+        {
+          "downloads": 27950442,
+          "day": "2026-12-05"
+        },
+        {
+          "downloads": 27410208,
+          "day": "2026-12-06"
+        },
+        {
+          "downloads": 47205116,
+          "day": "2026-12-07"
+        },
+        {
+          "downloads": 49120733,
+          "day": "2026-12-08"
+        },
+        {
+          "downloads": 49388410,
+          "day": "2026-12-09"
+        },
+        {
+          "downloads": 48901276,
+          "day": "2026-12-10"
+        },
+        {
+          "downloads": 45977302,
+          "day": "2026-12-11"
+        },
+        {
+          "downloads": 28210945,
+          "day": "2026-12-12"
+        },
+        {
+          "downloads": 27633018,
+          "day": "2026-12-13"
+        },
+        {
+          "downloads": 47902441,
+          "day": "2026-12-14"
+        },
+        {
+          "downloads": 49870115,
+          "day": "2026-12-15"
+        },
+        {
+          "downloads": 50112389,
+          "day": "2026-12-16"
+        },
+        {
+          "downloads": 49640872,
+          "day": "2026-12-17"
+        }
+      ]
+    },
+    "https://api.npmjs.org/downloads/range/last-month/zod": {
+      "start": "2026-11-18",
+      "end": "2026-12-17",
+      "package": "zod",
+      "downloads": [
+        {
+          "downloads": 21033120,
+          "day": "2026-11-18"
+        },
+        {
+          "downloads": 21250877,
+          "day": "2026-11-19"
+        },
+        {
+          "downloads": 19801233,
+          "day": "2026-11-20"
+        },
+        {
+          "downloads": 12004519,
+          "day": "2026-11-21"
+        },
+        {
+          "downloads": 11688304,
+          "day": "2026-11-22"
+        },
+        {
+          "downloads": 20450116,
+          "day": "2026-11-23"
+        },
+        {
+          "downloads": 21602440,
+          "day": "2026-11-24"
+        },
+        {
+          "downloads": 21388702,
+          "day": "2026-11-25"
+        },
+        {
+          "downloads": 18733210,
+          "day": "2026-11-26"
+        },
+        {
+          "downloads": 16420115,
+          "day": "2026-11-27"
+        },
+        {
+          "downloads": 11502338,
+          "day": "2026-11-28"
+        },
+        {
+          "downloads": 11966071,
+          "day": "2026-11-29"
+        },
+        {
+          "downloads": 21007445,
+          "day": "2026-11-30"
+        },
+        {
+          "downloads": 22018830,
+          "day": "2026-12-01"
+        },
+        {
+          "downloads": 22301557,
+          "day": "2026-12-02"
+        },
+        {
+          "downloads": 22076410,
+          "day": "2026-12-03"
+        },
+        {
+          "downloads": 20880392,
+          "day": "2026-12-04"
+        },
+        {
+          "downloads": 12550108,
+          "day": "2026-12-05"
+        },
+        {
+          "downloads": 12301774,
+          "day": "2026-12-06"
+        },
+        {
+          "downloads": 21780223,
+          "day": "2026-12-07"
+        },
+        {
+          "downloads": 22650915,
+          "day": "2026-12-08"
+        },
+        {
+          "downloads": 22903318,
+          "day": "2026-12-09"
+        },
+        {
+          "downloads": 22711460,
+          "day": "2026-12-10"
+        },
+        {
+          "downloads": 21340027,
+          "day": "2026-12-11"
+        },
+        {
+          "downloads": 12902211,
+          "day": "2026-12-12"
+        },
+        {
+          "downloads": 12688430,
+          "day": "2026-12-13"
+        },
+        {
+          "downloads": 22205612,
+          "day": "2026-12-14"
+        },
+        {
+          "downloads": 23140877,
+          "day": "2026-12-15"
+        },
+        {
+          "downloads": 23388109,
+          "day": "2026-12-16"
+        },
+        {
+          "downloads": 23051226,
+          "day": "2026-12-17"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "react, 7 days",
+      "taps": []
+    },
+    {
+      "name": "zod, 7 days",
+      "taps": [
+        [
+          "pickPackage",
+          {
+            "value": 1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "react, 30 days",
+      "taps": [
+        [
+          "setSpan",
+          {
+            "value": "month"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Switched back",
+      "taps": ["nextPackage", "nextPackage", "refresh"]
+    },
+    {
+      "name": "No downloads yet",
+      "replies": {
+        "https://api.npmjs.org/downloads/range/last-month/react": {
+          "start": "2026-11-18",
+          "end": "2026-12-17",
+          "package": "react",
+          "downloads": []
+        },
+        "https://api.npmjs.org/downloads/range/last-month/zod": {
+          "start": "2026-11-18",
+          "end": "2026-12-17",
+          "package": "zod",
+          "downloads": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

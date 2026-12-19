@@ -1,0 +1,205 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.github.com/search/issues?q=is:pr+is:open+archived:false+review-requested:octocat&sort=created&order=asc&per_page=20": {
+      "total_count": 6,
+      "incomplete_results": false,
+      "items": [
+        {
+          "url": "https://api.github.com/repos/acme/api/issues/412",
+          "repository_url": "https://api.github.com/repos/acme/api",
+          "html_url": "https://github.com/acme/api/pull/412",
+          "id": 3011000412,
+          "number": 412,
+          "title": "fix(auth): refresh token on 401",
+          "user": {
+            "login": "example-dana",
+            "id": 51000001,
+            "type": "User"
+          },
+          "labels": [
+            {
+              "name": "bug"
+            }
+          ],
+          "state": "open",
+          "comments": 3,
+          "created_at": "2026-12-09T14:22:10Z",
+          "updated_at": "2026-12-17T08:01:44Z",
+          "draft": false,
+          "pull_request": {
+            "html_url": "https://github.com/acme/api/pull/412",
+            "merged_at": null
+          },
+          "score": 1
+        },
+        {
+          "url": "https://api.github.com/repos/acme/web-app/issues/1187",
+          "repository_url": "https://api.github.com/repos/acme/web-app",
+          "html_url": "https://github.com/acme/web-app/pull/1187",
+          "id": 3011001187,
+          "number": 1187,
+          "title": "feat(search): add filters to results",
+          "user": {
+            "login": "example-lee",
+            "id": 51000002,
+            "type": "User"
+          },
+          "labels": [],
+          "state": "open",
+          "comments": 7,
+          "created_at": "2026-12-12T10:05:00Z",
+          "updated_at": "2026-12-18T07:30:12Z",
+          "draft": false,
+          "pull_request": {
+            "html_url": "https://github.com/acme/web-app/pull/1187",
+            "merged_at": null
+          },
+          "score": 1
+        },
+        {
+          "url": "https://api.github.com/repos/tidy-labs/cli/issues/96",
+          "repository_url": "https://api.github.com/repos/tidy-labs/cli",
+          "html_url": "https://github.com/tidy-labs/cli/pull/96",
+          "id": 3011000096,
+          "number": 96,
+          "title": "chore(deps): bump undici to 7.2.1",
+          "user": {
+            "login": "example-sam",
+            "id": 51000003,
+            "type": "User"
+          },
+          "labels": [
+            {
+              "name": "dependencies"
+            }
+          ],
+          "state": "open",
+          "comments": 0,
+          "created_at": "2026-12-15T16:40:00Z",
+          "updated_at": "2026-12-15T16:40:00Z",
+          "draft": false,
+          "pull_request": {
+            "html_url": "https://github.com/tidy-labs/cli/pull/96",
+            "merged_at": null
+          },
+          "score": 1
+        },
+        {
+          "url": "https://api.github.com/repos/acme/web-app/issues/1193",
+          "repository_url": "https://api.github.com/repos/acme/web-app",
+          "html_url": "https://github.com/acme/web-app/pull/1193",
+          "id": 3011001193,
+          "number": 1193,
+          "title": "refactor: split settings into tabs",
+          "user": {
+            "login": "example-rio",
+            "id": 51000004,
+            "type": "User"
+          },
+          "labels": [],
+          "state": "open",
+          "comments": 1,
+          "created_at": "2026-12-16T11:12:00Z",
+          "updated_at": "2026-12-17T15:20:00Z",
+          "draft": false,
+          "pull_request": {
+            "html_url": "https://github.com/acme/web-app/pull/1193",
+            "merged_at": null
+          },
+          "score": 1
+        },
+        {
+          "url": "https://api.github.com/repos/acme/api/issues/419",
+          "repository_url": "https://api.github.com/repos/acme/api",
+          "html_url": "https://github.com/acme/api/pull/419",
+          "id": 3011000419,
+          "number": 419,
+          "title": "docs: explain rate limit headers",
+          "user": {
+            "login": "example-dana",
+            "id": 51000001,
+            "type": "User"
+          },
+          "labels": [
+            {
+              "name": "docs"
+            }
+          ],
+          "state": "open",
+          "comments": 0,
+          "created_at": "2026-12-17T18:30:00Z",
+          "updated_at": "2026-12-17T18:30:00Z",
+          "draft": true,
+          "pull_request": {
+            "html_url": "https://github.com/acme/api/pull/419",
+            "merged_at": null
+          },
+          "score": 1
+        },
+        {
+          "url": "https://api.github.com/repos/acme/design-tokens/issues/58",
+          "repository_url": "https://api.github.com/repos/acme/design-tokens",
+          "html_url": "https://github.com/acme/design-tokens/pull/58",
+          "id": 3011000058,
+          "number": 58,
+          "title": "feat(color): add dark mode tokens",
+          "user": {
+            "login": "example-mika",
+            "id": 51000005,
+            "type": "User"
+          },
+          "labels": [],
+          "state": "open",
+          "comments": 0,
+          "created_at": "2026-12-18T08:55:00Z",
+          "updated_at": "2026-12-18T08:55:00Z",
+          "draft": false,
+          "pull_request": {
+            "html_url": "https://github.com/acme/design-tokens/pull/58",
+            "merged_at": null
+          },
+          "score": 1
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Oldest first",
+      "taps": []
+    },
+    {
+      "name": "Newest first",
+      "taps": [
+        [
+          "sort",
+          {
+            "value": "newest"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Nothing to review",
+      "replies": {
+        "https://api.github.com/search/issues?q=is:pr+is:open+archived:false+review-requested:octocat&sort=created&order=asc&per_page=20": {
+          "total_count": 0,
+          "incomplete_results": false,
+          "items": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Sheets KPI Tile",
+  "prompt": "One number read from a cell range of my Google Sheet, big, with its change on the period before and a line of the values before it. Buttons switch between up to 3 numbers, and a tap on the number opens the sheet.",
+  "hosts": ["docs.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Sheets", "tools": ["get_values"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "A key number from your Google Sheet, with its change and a line of how it got there.",
+    "tags": ["work", "charts"],
+    "sizes": {
+      "small": "The number with its line, and an arrow to the next number.",
+      "medium": "The number and its change beside the line, with tabs for each number and a refresh button.",
+      "large": "Adds the first and last period, and the low, high and average.",
+      "extraLarge": "Each period as a row, newest first, in place of low, high and average.",
+      "lockScreen": "The number, the name with number and change, or one line."
+    },
+    "setup": [
+      {
+        "name": "SHEET",
+        "default": "a made-up id",
+        "about": "Your sheet's id, the long part of its address after /d/."
+      },
+      {
+        "name": "RANGE",
+        "default": "KPI!A1:D13",
+        "about": "A top row of names, then one row a period: a label, then up to 3 numbers, newest at the bottom."
+      }
+    ],
+    "data": "Reads the range through the Google Sheets connector once an hour. Only the range's names and numbers are kept. The link opens your sheet in Google Sheets."
+  }
+}

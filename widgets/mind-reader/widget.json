@@ -1,0 +1,29 @@
+{
+  "name": "Mind Reader",
+  "prompt": "A guessing game: I think of something, answer up to 10 yes or no questions with Yes, No and Not sure, and Claude guesses it. Right and Wrong keep score, then New game. Keep each game well under the 30 Claude answers a day.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Think of something, answer yes or no questions, and Claude tries to guess it.",
+    "tags": ["game", "ai"],
+    "sizes": {
+      "small": "The question or guess, with Yes, No and Not sure as icons.",
+      "medium": "Adds a ring of questions used, Undo, and words on the buttons.",
+      "large": "Lists your answers so far, or past games.",
+      "extraLarge": "Adds the score and the asks left today."
+    },
+    "setup": [
+      { "name": "TOPIC", "default": "something", "about": "What you think of, such as an animal." },
+      { "name": "MAX_QUESTIONS", "default": "10", "about": "Questions before Claude must guess." },
+      {
+        "name": "FIRST_QUESTION",
+        "default": "Is it alive?",
+        "about": "The first question, which costs no ask."
+      }
+    ],
+    "data": "Each answer asks Claude for the next question, with only your answers so far. A game uses at most 10 of the 30 answers a day. Scores stay on your iPhone."
+  }
+}

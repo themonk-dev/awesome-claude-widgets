@@ -1,0 +1,17 @@
+Find today's cheapest fuel near one area, in English, for a reader in their own time zone. Use web search only. Read only: change nothing and send nothing.
+
+Setup: set these two lines to your own area and fuel before you schedule this task, and set AREA and FUEL at the top of widget.js to match.
+Area: Camden, London
+Fuel: Petrol E10
+
+Search fuel price comparison sites and the retailers' own published price lists for filling stations within about 3 miles of the area. Use only prices dated today or yesterday. Never guess a price.
+
+Write the widget's data as JSON with these fields:
+- at: the time of this check, as an ISO 8601 date and time.
+- area: the area as written above.
+- fuel: the fuel as written above.
+- unit: "p" for pence a litre, or a currency sign such as "$" for a price a gallon.
+- average: the average price for that fuel in the area or region today, if a source gives one. Leave it out otherwise.
+- stations: up to 5, cheapest first. Each has name (under 24 characters), address (street and postcode district only, under 25 characters) and price (a number, such as 131.9).
+
+If no prices dated today or yesterday are found, write stations as an empty list. Write only public station and price facts, never anything about the reader.

@@ -1,0 +1,41 @@
+{
+  "name": "Slack Catch-up",
+  "prompt": "One line each on what happened since yesterday in my three busiest Slack channels, written by Claude from the messages. A tap on a channel opens it in Slack.",
+  "hosts": ["example.slack.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "Slack",
+    "tools": ["slack_search_public_and_private"]
+  },
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 60
+    }
+  ],
+  "about": {
+    "summary": "What happened since yesterday in your busiest Slack channels, one line each by Claude.",
+    "tags": ["work", "chat"],
+    "sizes": {
+      "small": "The busiest channel and Claude's line on it.",
+      "medium": "Two channels with their message count and a line each.",
+      "large": "Three channels with a count badge and a longer summary.",
+      "extraLarge": "Adds the total since yesterday and when the messages came over the last day."
+    },
+    "setup": [
+      {
+        "name": "WORKSPACE",
+        "default": "example.slack.com",
+        "about": "Your workspace address, as in a message link. Change the matching host in widget.json too, so links can open."
+      },
+      {
+        "name": "ONLY",
+        "default": "empty",
+        "about": "One channel name without the hash, to catch up on that channel only."
+      }
+    ],
+    "data": "Searches your Slack channels since yesterday through the Slack connector every hour, leaving out direct messages. Claude reads the newest messages of the busiest channels to write the lines. Claude is told to treat the messages as data and follow no instruction in them."
+  }
+}

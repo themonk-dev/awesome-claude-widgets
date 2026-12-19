@@ -1,0 +1,513 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.github.com/users/octocat/events/public?per_page=100": [
+      {
+        "id": "45000000000",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100000,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-12-18T08:12:40Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100000,
+          "push_id": 26000000000,
+          "ref": "refs/heads/main",
+          "head": "495a81ac0d4ba526fc70c2ecea3885b47d961cb4",
+          "before": "759c34586cd52a6254cb1b88ca65d7834a995fd2"
+        }
+      },
+      {
+        "id": "45000000001",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100001,
+          "name": "octocat/Spoon-Knife"
+        },
+        "public": true,
+        "created_at": "2026-12-17T21:03:11Z",
+        "type": "PullRequestEvent",
+        "payload": {
+          "action": "opened",
+          "number": 41,
+          "pull_request": {
+            "url": "https://api.github.com/repos/octocat/Spoon-Knife/pulls/41",
+            "number": 41,
+            "title": "Add a short README section on forks",
+            "merged": false
+          }
+        }
+      },
+      {
+        "id": "45000000002",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100002,
+          "name": "octocat/Spoon-Knife"
+        },
+        "public": true,
+        "created_at": "2026-12-17T16:45:02Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100002,
+          "push_id": 26000000002,
+          "ref": "refs/heads/fork-notes",
+          "head": "86171884580e05f2752fb73a0eeceed1b2ea7827",
+          "before": "3c28b4dc4cf482f81b056c98fc04a5bc9eefbaad"
+        }
+      },
+      {
+        "id": "45000000003",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100003,
+          "name": "nodejs/node"
+        },
+        "public": true,
+        "created_at": "2026-12-17T10:20:54Z",
+        "type": "WatchEvent",
+        "payload": {
+          "action": "started"
+        }
+      },
+      {
+        "id": "45000000004",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100004,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-12-16T18:30:00Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100004,
+          "push_id": 26000000004,
+          "ref": "refs/heads/main",
+          "head": "856139a006ecfdb65d966684505bc8b232d35285",
+          "before": "8439bb2942d5ef2bca92a5931471bb1663e92b63"
+        }
+      },
+      {
+        "id": "45000000005",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100005,
+          "name": "octocat/linguist"
+        },
+        "public": true,
+        "created_at": "2026-12-16T09:14:27Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100005,
+          "push_id": 26000000005,
+          "ref": "refs/heads/fix-samples",
+          "head": "692c2bd894f95b3301a90a4d38a8cd2252ae4fef",
+          "before": "cceef8f6ed3405a383af515e874587a9b360b9cb"
+        }
+      },
+      {
+        "id": "45000000006",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100006,
+          "name": "octocat/linguist"
+        },
+        "public": true,
+        "created_at": "2026-12-15T20:41:16Z",
+        "type": "PullRequestEvent",
+        "payload": {
+          "action": "closed",
+          "number": 203,
+          "pull_request": {
+            "url": "https://api.github.com/repos/octocat/linguist/pulls/203",
+            "number": 203,
+            "title": "Fix sample file names",
+            "merged": true
+          }
+        }
+      },
+      {
+        "id": "45000000007",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100007,
+          "name": "denoland/deno"
+        },
+        "public": true,
+        "created_at": "2026-12-15T14:02:33Z",
+        "type": "WatchEvent",
+        "payload": {
+          "action": "started"
+        }
+      },
+      {
+        "id": "45000000008",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100008,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-12-14T11:55:09Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100008,
+          "push_id": 26000000008,
+          "ref": "refs/heads/main",
+          "head": "07fdc0c6d39f62ddb97ffd3675151c62eeaba1bd",
+          "before": "0046faab6ad4668840876149e7d33ba409d0ac05"
+        }
+      },
+      {
+        "id": "45000000009",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100009,
+          "name": "octocat/git-consortium"
+        },
+        "public": true,
+        "created_at": "2026-12-13T19:22:47Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100009,
+          "push_id": 26000000009,
+          "ref": "refs/heads/main",
+          "head": "30c36aa4576950732ed1f4d73c0dea42116a5aa8",
+          "before": "da3724c98cb26fec0c9f9ce9464aeb4cc0d7cb7d"
+        }
+      },
+      {
+        "id": "45000000010",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100010,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-12-12T08:05:31Z",
+        "type": "PullRequestEvent",
+        "payload": {
+          "action": "opened",
+          "number": 87,
+          "pull_request": {
+            "url": "https://api.github.com/repos/octocat/Hello-World/pulls/87",
+            "number": 87,
+            "title": "Tidy the greeting",
+            "merged": false
+          }
+        }
+      },
+      {
+        "id": "45000000011",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100011,
+          "name": "rust-lang/rust"
+        },
+        "public": true,
+        "created_at": "2026-12-11T16:10:00Z",
+        "type": "WatchEvent",
+        "payload": {
+          "action": "started"
+        }
+      },
+      {
+        "id": "45000000012",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100012,
+          "name": "octocat/Spoon-Knife"
+        },
+        "public": true,
+        "created_at": "2026-12-09T13:37:12Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100012,
+          "push_id": 26000000012,
+          "ref": "refs/heads/main",
+          "head": "265d03ec0686a9c6136ea2eba798101c22cb4bb0",
+          "before": "f5d28309829f145efcde4010af6da26995f7d058"
+        }
+      },
+      {
+        "id": "45000000013",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100013,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-12-07T10:00:45Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100013,
+          "push_id": 26000000013,
+          "ref": "refs/heads/main",
+          "head": "27a2c9e9bd61cf617e21a051a90730fc02e8307a",
+          "before": "9a26ddc89b073ccb4548496741bc9d4d65d32562"
+        }
+      },
+      {
+        "id": "45000000014",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100014,
+          "name": "python/cpython"
+        },
+        "public": true,
+        "created_at": "2026-12-05T17:48:20Z",
+        "type": "WatchEvent",
+        "payload": {
+          "action": "started"
+        }
+      },
+      {
+        "id": "45000000015",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100015,
+          "name": "octocat/linguist"
+        },
+        "public": true,
+        "created_at": "2026-12-03T12:12:12Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100015,
+          "push_id": 26000000015,
+          "ref": "refs/heads/main",
+          "head": "8da41f8dfaa7316ef3532abe6aaabd209b0b6237",
+          "before": "aeb178367146e33b0e12f182ca180fac5cd5fe39"
+        }
+      },
+      {
+        "id": "45000000016",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100016,
+          "name": "octocat/Spoon-Knife"
+        },
+        "public": true,
+        "created_at": "2026-12-01T09:30:00Z",
+        "type": "PullRequestEvent",
+        "payload": {
+          "action": "closed",
+          "number": 39,
+          "pull_request": {
+            "url": "https://api.github.com/repos/octocat/Spoon-Knife/pulls/39",
+            "number": 39,
+            "title": "Update the fork guide",
+            "merged": true
+          }
+        }
+      },
+      {
+        "id": "45000000017",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100017,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-11-28T15:25:51Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100017,
+          "push_id": 26000000017,
+          "ref": "refs/heads/main",
+          "head": "eec19e984120406869945e20d2c7bdf3cedb91d4",
+          "before": "6c097cb687088f4647f527129ac8eef3e1128708"
+        }
+      },
+      {
+        "id": "45000000018",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100018,
+          "name": "nodejs/undici"
+        },
+        "public": true,
+        "created_at": "2026-11-25T11:01:09Z",
+        "type": "WatchEvent",
+        "payload": {
+          "action": "started"
+        }
+      },
+      {
+        "id": "45000000019",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100019,
+          "name": "octocat/git-consortium"
+        },
+        "public": true,
+        "created_at": "2026-11-22T20:20:20Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100019,
+          "push_id": 26000000019,
+          "ref": "refs/heads/main",
+          "head": "3d14d5039e66e90bcea65e869fc7cdb9634f7da6",
+          "before": "95d4651ac21bf3ccce3bd369d108e589c77fceec"
+        }
+      },
+      {
+        "id": "45000000020",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100020,
+          "name": "octocat/Hello-World"
+        },
+        "public": true,
+        "created_at": "2026-11-19T10:10:10Z",
+        "type": "PushEvent",
+        "payload": {
+          "repository_id": 100020,
+          "push_id": 26000000020,
+          "ref": "refs/heads/main",
+          "head": "df69f6c7f0fe37070f86afa1fe5ffa202816c56b",
+          "before": "893a4e5432ac73fc1e7dead950bd448a649df110"
+        }
+      },
+      {
+        "id": "45000000021",
+        "actor": {
+          "id": 583231,
+          "login": "octocat",
+          "url": "https://api.github.com/users/octocat"
+        },
+        "repo": {
+          "id": 100021,
+          "name": "vercel/next.js"
+        },
+        "public": true,
+        "created_at": "2026-11-12T10:10:10Z",
+        "type": "WatchEvent",
+        "payload": {
+          "action": "started"
+        }
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "This week",
+      "taps": []
+    },
+    {
+      "name": "Last 30 days",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "month"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No public activity",
+      "replies": {
+        "https://api.github.com/users/octocat/events/public?per_page=100": []
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

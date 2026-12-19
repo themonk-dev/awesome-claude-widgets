@@ -1,0 +1,140 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "Does it live in water?",
+    "Is it bigger than a cat?",
+    "Does it have four legs and a tail?",
+    "Is it a pet?",
+    "GUESS: A golden retriever"
+  ],
+  "states": [
+    {
+      "name": "Day 1",
+      "taps": []
+    },
+    {
+      "name": "Question 4",
+      "taps": [
+        "start",
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "No"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Not sure"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Claude's guess",
+      "taps": [
+        "start",
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "No"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Not sure"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Claude got it",
+      "taps": [
+        "start",
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "No"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Not sure"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        "right"
+      ]
+    },
+    {
+      "name": "Undo",
+      "taps": [
+        "start",
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ],
+        "undo"
+      ]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": [
+        "start",
+        [
+          "answer",
+          {
+            "answer": "Yes"
+          }
+        ]
+      ]
+    }
+  ]
+}

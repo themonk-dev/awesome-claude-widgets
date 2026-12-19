@@ -1,0 +1,249 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_events": {
+      "accessRole": "owner",
+      "summary": "sam@example.com",
+      "timeZone": "Europe/London",
+      "updated": "2026-12-18T08:10:00Z",
+      "events": [
+        {
+          "id": "pr1c1ng20261218",
+          "summary": "Pricing page review",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=cHIxYzFuZzIwMjYxMjE4",
+          "start": {
+            "dateTime": "2026-12-18T10:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T10:45:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "conferenceUrl": "https://meet.google.com/abc-defg-hij",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "maya.lin@example.com",
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "jon.park@example.com",
+              "responseStatus": "tentative"
+            },
+            {
+              "email": "lena.voss@northwind.example.org",
+              "responseStatus": "accepted",
+              "displayName": "Lena Voss"
+            },
+            {
+              "email": "room-3b@resource.calendar.google.com",
+              "resource": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "f0cus20261218",
+          "summary": "Focus time",
+          "status": "confirmed",
+          "eventType": "FOCUS_TIME",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZjBjdXMyMDI2MTIxOA",
+          "start": {
+            "dateTime": "2026-12-18T11:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T12:30:00+00:00",
+            "timeZone": "Europe/London"
+          }
+        },
+        {
+          "id": "v3nd0r20261218",
+          "summary": "Vendor call: analytics renewal",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=djNuZDByMjAyNjEyMTg",
+          "start": {
+            "dateTime": "2026-12-18T14:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-18T14:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "chris.ode@datapeak.example.net",
+              "organizer": true,
+              "responseStatus": "accepted",
+              "displayName": "Chris Odé"
+            }
+          ]
+        },
+        {
+          "id": "pl4nn1ng20261221",
+          "summary": "Q1 planning kickoff with the product and design teams",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=cGw0bm4xbmcyMDI2MTIyMQ",
+          "start": {
+            "dateTime": "2026-12-21T10:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-21T11:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "conferenceUrl": "https://meet.google.com/xyz-uvwq-rst",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "maya.lin@example.com",
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "priya.s@example.com",
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "kim.ross@example.com",
+              "responseStatus": "needsAction"
+            },
+            {
+              "email": "tom.ng@example.com",
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "ana.ruiz@example.com",
+              "responseStatus": "declined"
+            }
+          ]
+        },
+        {
+          "id": "1on1x20261221",
+          "summary": "1:1 with Jon",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=MW9uMXgyMDI2MTIyMQ",
+          "start": {
+            "dateTime": "2026-12-21T15:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-21T15:30:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "recurringEventId": "1on1x",
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "jon.park@example.com",
+              "organizer": true,
+              "responseStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "id": "d3m020261222",
+          "summary": "Weekly demo",
+          "status": "confirmed",
+          "eventType": "DEFAULT",
+          "htmlLink": "https://www.google.com/calendar/event?eid=ZDNtMDIwMjYxMjIy",
+          "start": {
+            "dateTime": "2026-12-22T16:00:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "end": {
+            "dateTime": "2026-12-22T16:45:00+00:00",
+            "timeZone": "Europe/London"
+          },
+          "attendees": [
+            {
+              "email": "sam@example.com",
+              "self": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "priya.s@example.com",
+              "organizer": true,
+              "responseStatus": "accepted"
+            },
+            {
+              "email": "lee.chen@example.com",
+              "responseStatus": "accepted"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ask": [
+    "Ask Lena which price tier Northwind would pick, before the team settles the layout",
+    "Agree a walk-away price for the analytics renewal before the call",
+    "Check if the free tier limits on the page match what support tells customers"
+  ],
+  "states": [
+    {
+      "name": "Before the review",
+      "taps": []
+    },
+    {
+      "name": "Another angle",
+      "taps": ["another"]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["another", "refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No meetings",
+      "taps": [],
+      "connector": {
+        "list_events": {
+          "accessRole": "owner",
+          "summary": "sam@example.com",
+          "timeZone": "Europe/London",
+          "updated": "2026-12-18T08:10:00Z",
+          "events": []
+        }
+      }
+    },
+    {
+      "name": "During the review",
+      "taps": [],
+      "now": "2026-12-18T10:20:00"
+    },
+    {
+      "name": "Monday morning",
+      "taps": [],
+      "now": "2026-12-21T08:30:00"
+    }
+  ]
+}

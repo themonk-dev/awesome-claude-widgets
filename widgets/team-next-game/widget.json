@@ -1,0 +1,37 @@
+{
+  "name": "Team Next Game",
+  "prompt": "My football team's next opponent, home or away, the kick-off day and time in my time zone and a countdown, from ESPN's public team pages. A tap opens the match page. Buttons switch between two teams (sample Arsenal and Liverpool, names as words only, no crests).",
+  "hosts": ["site.api.espn.com", "www.espn.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Who your football team plays next and when, in your time zone, with a countdown to kick-off.",
+    "tags": ["sports", "football"],
+    "sizes": {
+      "small": "The opponent, day and time and a countdown, with a button for the other team.",
+      "medium": "A match ticket with home over away and the kick-off, and tabs for both teams.",
+      "large": "The opponent first, the ticket and the other team's next game.",
+      "extraLarge": "Adds the next 7 days with match days marked, the competition and the stadium.",
+      "lockScreen": "The day, the opponent with day and time, or one line."
+    },
+    "setup": [
+      {
+        "name": "TEAMS",
+        "default": "Arsenal and Liverpool",
+        "about": "Two teams by ESPN team id, the number in the team's espn.com address, each with a name and short name."
+      },
+      {
+        "name": "LEAGUE",
+        "default": "eng.1",
+        "about": "The ESPN league code of both teams. eng.1 is the Premier League."
+      }
+    ],
+    "data": "Reads both teams' public pages from ESPN once an hour, with no account. The ESPN API it uses is unofficial and may change. Nothing of yours is sent. Links open espn.com."
+  }
+}

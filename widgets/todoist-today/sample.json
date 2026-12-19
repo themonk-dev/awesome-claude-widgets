@@ -1,0 +1,262 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "find-tasks-by-date": {
+      "data": {
+        "tasks": [
+          {
+            "id": "6X4Vw2Hfmg73Q2XR",
+            "content": "Renew the car insurance before it lapses",
+            "description": "",
+            "dueDate": "2026-12-16",
+            "recurring": false,
+            "priority": "p1",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "sectionId": null,
+            "parentId": null,
+            "labels": ["admin"],
+            "checked": false
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XS",
+            "content": "Send the slides for Friday's review to the design team",
+            "description": "",
+            "dueDate": "2026-12-18T11:00:00",
+            "recurring": false,
+            "priority": "p1",
+            "projectId": "6Jf8VQXxpwv56VQ8",
+            "sectionId": null,
+            "parentId": null,
+            "labels": [],
+            "checked": false
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XT",
+            "content": "Call the plumber about the kitchen tap",
+            "description": "",
+            "dueDate": "2026-12-18T14:30:00",
+            "recurring": false,
+            "priority": "p2",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "sectionId": null,
+            "parentId": null,
+            "labels": ["calls"],
+            "checked": false
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XU",
+            "content": "Pick up the parcel from the post office",
+            "description": "",
+            "dueDate": "2026-12-18",
+            "recurring": false,
+            "priority": "p2",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "sectionId": null,
+            "parentId": null,
+            "labels": ["errands"],
+            "checked": false
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XV",
+            "content": "Water the plants",
+            "description": "",
+            "dueDate": "2026-12-18",
+            "recurring": true,
+            "priority": "p3",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "sectionId": null,
+            "parentId": null,
+            "labels": [],
+            "checked": false
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XW",
+            "content": "Read chapter 4 of the book club novel",
+            "description": "",
+            "dueDate": "2026-12-18T20:00:00",
+            "recurring": false,
+            "priority": "p4",
+            "projectId": "6Jf8VQXxpwv56VQ9",
+            "sectionId": null,
+            "parentId": null,
+            "labels": [],
+            "checked": false
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XX",
+            "content": "Back up the laptop",
+            "description": "",
+            "dueDate": "2026-11-20",
+            "recurring": false,
+            "priority": "p4",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "sectionId": null,
+            "parentId": null,
+            "labels": [],
+            "checked": false
+          }
+        ],
+        "nextCursor": null,
+        "totalCount": 7,
+        "hasMore": false,
+        "appliedFilters": {
+          "startDate": "today",
+          "daysCount": 1,
+          "limit": 31
+        }
+      }
+    },
+    "find-completed-tasks": {
+      "data": {
+        "tasks": [
+          {
+            "id": "6X4Vw2Hfmg73Q2XA",
+            "content": "Book the dentist for January",
+            "dueDate": "2026-12-18",
+            "priority": "p3",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "checked": true
+          },
+          {
+            "id": "6X4Vw2Hfmg73Q2XB",
+            "content": "Pay the window cleaner",
+            "dueDate": "2026-12-18",
+            "priority": "p4",
+            "projectId": "6Jf8VQXxpwv56VQ7",
+            "checked": true
+          }
+        ],
+        "nextCursor": null,
+        "totalCount": 2,
+        "hasMore": false
+      }
+    },
+    "complete-tasks": {
+      "data": {
+        "completed": 1
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Two more done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XR"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XS"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XR"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XS"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XT"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XU"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XV"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XW"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "6X4Vw2Hfmg73Q2XX"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Afternoon",
+      "now": "2026-12-18T15:30:00",
+      "taps": []
+    },
+    {
+      "name": "Nothing today",
+      "connector": {
+        "find-tasks-by-date": {
+          "data": {
+            "tasks": []
+          }
+        },
+        "find-completed-tasks": {
+          "data": {
+            "tasks": [
+              {
+                "id": "6X4Vw2Hfmg73Q2XA",
+                "content": "Book the dentist for January",
+                "dueDate": "2026-12-18",
+                "priority": "p3",
+                "projectId": "6Jf8VQXxpwv56VQ7",
+                "checked": true
+              },
+              {
+                "id": "6X4Vw2Hfmg73Q2XB",
+                "content": "Pay the window cleaner",
+                "dueDate": "2026-12-18",
+                "priority": "p4",
+                "projectId": "6Jf8VQXxpwv56VQ7",
+                "checked": true
+              }
+            ],
+            "nextCursor": null,
+            "totalCount": 2,
+            "hasMore": false
+          }
+        },
+        "complete-tasks": {
+          "data": {
+            "completed": 1
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

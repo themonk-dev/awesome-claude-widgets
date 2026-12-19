@@ -1,0 +1,40 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"phrase\": \"¿A qué hora sale el tren?\", \"meaning\": \"What time does the train leave?\", \"say\": \"ah keh OH-rah SAH-leh el TREN\", \"when\": \"At the station\", \"more\": [[\"Un billete de ida\", \"A one-way ticket\"], [\"¿De qué andén sale?\", \"Which platform does it leave from?\"]]}",
+    "{\"phrase\": \"¿Me pone un café, por favor?\", \"meaning\": \"Could I have a coffee, please?\", \"say\": \"meh POH-neh oon kah-FEH\", \"when\": \"At a café\", \"more\": [[\"Para llevar\", \"To take away\"], [\"¿Tiene leche de avena?\", \"Do you have oat milk?\"]]}"
+  ],
+  "states": [
+    {
+      "name": "Phrase of the day",
+      "taps": []
+    },
+    {
+      "name": "Meaning shown",
+      "taps": ["reveal"]
+    },
+    {
+      "name": "Learned",
+      "taps": ["reveal", "got"]
+    },
+    {
+      "name": "Again",
+      "taps": ["reveal", "again"]
+    },
+    {
+      "name": "Next phrase",
+      "taps": ["reveal", "got", "next"]
+    },
+    {
+      "name": "Claude's answer unreadable",
+      "ask": ["Sorry, I can't help with that."],
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

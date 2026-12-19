@@ -1,0 +1,27 @@
+{
+  "name": "Color Lock",
+  "prompt": "A code breaking game: crack a hidden code of 4 colors in 8 tries. Tap colors to build a guess, then Check; hint dots show how close it was. New game at the end.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Crack a hidden code of 4 colors in 8 tries, with hint dots after each try.",
+    "tags": ["game", "puzzle"],
+    "sizes": {
+      "small": "Your guess, the last hints and the color keys.",
+      "medium": "The board of tries beside your guess and the keys.",
+      "large": "The try count, the board, your guess and the keys.",
+      "extraLarge": "Adds what the hints mean and games played, won and best."
+    },
+    "setup": [
+      {
+        "name": "COLORS",
+        "default": "6",
+        "about": "How many colors the code is made of, 4 to 6. A code may repeat a color."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The game and your scores stay in the widget's own state."
+  }
+}

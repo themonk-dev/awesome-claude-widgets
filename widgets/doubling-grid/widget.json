@@ -1,0 +1,21 @@
+{
+  "name": "Doubling Grid",
+  "prompt": "A 4 by 4 sliding number game. Four arrow buttons slide the tiles and two equal numbers merge into their sum. Shows the score, the best score and a New game button.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Slide purple tiles on a 4 by 4 board and merge equal numbers to grow the biggest one you can.",
+    "tags": ["games"],
+    "sizes": {
+      "small": "The board with four arrows and New game around it.",
+      "medium": "The board beside the score and a row of arrows.",
+      "large": "The score and best score, a bigger board and the arrows.",
+      "extraLarge": "Adds the top tile, moves and games played."
+    },
+    "setup": [],
+    "data": "Nothing leaves your iPhone. The game keeps its own state in the widget."
+  }
+}

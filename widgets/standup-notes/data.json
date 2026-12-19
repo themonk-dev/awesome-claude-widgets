@@ -1,0 +1,56 @@
+{
+  "at": "2026-12-18T08:47:00Z",
+  "since": "2026-12-17",
+  "counts": { "merged": 3, "moved": 4 },
+  "items": [
+    {
+      "kind": "pr",
+      "text": "Fix backpressure on uploads",
+      "ref": "example-org/web-app#214",
+      "state": "Merged",
+      "link": "https://github.com/example-org/web-app/pull/214"
+    },
+    {
+      "kind": "pr",
+      "text": "Docs: clarify cache options",
+      "ref": "example-org/web-app#209",
+      "state": "Merged",
+      "link": "https://github.com/example-org/web-app/pull/209"
+    },
+    {
+      "kind": "issue",
+      "text": "CSV export keeps time zones",
+      "ref": "ENG-412",
+      "state": "Done",
+      "link": "https://linear.app/example/issue/ENG-412/csv-export-keeps-time-zones"
+    },
+    {
+      "kind": "issue",
+      "text": "Onboarding copy review",
+      "ref": "ENG-398",
+      "state": "In Review",
+      "link": "https://linear.app/example/issue/ENG-398/onboarding-copy-review"
+    },
+    {
+      "kind": "pr",
+      "text": "Retry in the release script",
+      "ref": "example-org/tools#57",
+      "state": "Merged",
+      "link": "https://github.com/example-org/tools/pull/57"
+    },
+    {
+      "kind": "issue",
+      "text": "Slow search on large accounts",
+      "ref": "ENG-405",
+      "state": "In Progress",
+      "link": "https://linear.app/example/issue/ENG-405/slow-search-on-large-accounts"
+    },
+    {
+      "kind": "issue",
+      "text": "Settings icons too small",
+      "ref": "ENG-417",
+      "state": "Todo",
+      "link": "https://linear.app/example/issue/ENG-417/settings-icons-too-small"
+    }
+  ]
+}

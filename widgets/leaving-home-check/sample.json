@@ -1,0 +1,24 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Nothing ticked", "taps": [] },
+    {
+      "name": "Keys and wallet",
+      "taps": [
+        ["tick", { "id": "keys" }],
+        ["tick", { "id": "wallet" }]
+      ]
+    },
+    {
+      "name": "All set",
+      "taps": [
+        ["tick", { "id": "keys" }],
+        ["tick", { "id": "wallet" }],
+        ["tick", { "id": "stove" }],
+        ["tick", { "id": "lights" }]
+      ]
+    },
+    { "name": "Started over", "taps": [["tick", { "id": "keys" }], "reset"] }
+  ]
+}

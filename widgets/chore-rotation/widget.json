@@ -1,0 +1,32 @@
+{
+  "name": "Chore Rotation",
+  "prompt": "Whose turn it is for each chore in a shared home. A Done button on each chore passes it to the next person, with Undo for a wrong tap. Names and chores are constants at the top. Nothing is fetched.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Whose turn it is for each chore in a shared home. Done passes the chore to the next person.",
+    "tags": ["home", "to-do"],
+    "sizes": {
+      "small": "One chore at a time with whose turn it is and who's next, arrows to move between chores, Done and Undo.",
+      "medium": "The chores as a list, each with whose turn it is and a Done button. The header counts what's done today.",
+      "large": "The same list with more room.",
+      "extraLarge": "Adds each person with the chores they hold now."
+    },
+    "setup": [
+      {
+        "name": "NAMES",
+        "default": "Alex, Sam, Jo",
+        "about": "The people, in the order turns go round. Two to five names."
+      },
+      {
+        "name": "CHORES",
+        "default": "Dishes, Bins out, Vacuum, Laundry, Water plants",
+        "about": "Each chore's key, name and icon."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Turns and a short log for Undo stay in the widget's own state."
+  }
+}

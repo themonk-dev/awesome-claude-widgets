@@ -1,0 +1,37 @@
+{
+  "name": "Departure Board",
+  "prompt": "The next departures from one Swiss stop, with line, destination, time, platform and delay. Large leads with a live countdown to the next train. A tap on a departure opens the connection on search.ch. Data from transport.opendata.ch. The stop is a constant at the top.",
+  "hosts": ["transport.opendata.ch", "search.ch"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 15 },
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 5 }
+  ],
+  "about": {
+    "summary": "The next trains, trams and buses from one Swiss stop, with platform and delay.",
+    "tags": ["travel", "transit"],
+    "sizes": {
+      "small": "Your stop and the next two departures with their delay.",
+      "medium": "Departures with a line chip, platform, time and delay.",
+      "large": "A live countdown to the next train, then the ones after.",
+      "extraLarge": "Adds how many leave in each 10 minutes of the next hour.",
+      "lockScreen": "The next line and time, with platform and delay, or one line."
+    },
+    "setup": [
+      {
+        "name": "STOP",
+        "default": "Bern",
+        "about": "Your stop as SBB names it, such as Zürich HB or Lausanne, Flon."
+      },
+      {
+        "name": "TIME_ZONE",
+        "default": "Europe/Zurich",
+        "about": "Time zone of the station clock the times follow."
+      }
+    ],
+    "data": "Reads the public station board from transport.opendata.ch every 15 minutes, with no key. A tap on a row opens search.ch."
+  }
+}

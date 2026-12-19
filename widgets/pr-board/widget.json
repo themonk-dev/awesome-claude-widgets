@@ -1,0 +1,34 @@
+{
+  "name": "PR Board",
+  "prompt": "My best lift for each exercise and when I set it, from a list of lifts set as a constant. Plus and minus per lift; a new best gets a star for a week.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Your best for each lift and the day you set it, with a star on the new ones.",
+    "tags": ["fitness"],
+    "sizes": {
+      "small": "One lift a page with its best, its day and Plus.",
+      "medium": "Two lifts a page, each with minus and plus.",
+      "large": "All five lifts on one page.",
+      "extraLarge": "Adds your newest best and a column for each lift."
+    },
+    "setup": [
+      {
+        "name": "LIFTS",
+        "default": "Squat 60, Bench 50, Deadlift 80, Press 30, Row 50",
+        "about": "Each lift, with the weight in kg that its first Plus logs."
+      },
+      { "name": "STEP_KG", "default": "2.5", "about": "One tap in kg." },
+      {
+        "name": "STEP_LB",
+        "default": "5",
+        "about": "One tap in lb, when your iPhone uses US units."
+      },
+      { "name": "NEW_DAYS", "default": "7", "about": "How many days a new best keeps its star." }
+    ],
+    "data": "Nothing leaves your iPhone. Your bests stay in the widget."
+  }
+}

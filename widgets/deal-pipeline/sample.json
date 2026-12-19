@@ -1,0 +1,257 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_user_details": {
+      "data": {
+        "userId": 51234567,
+        "hubId": 4400123,
+        "uiDomain": "app.hubspot.com",
+        "timeZone": "Europe/London"
+      }
+    },
+    "get_properties": {
+      "data": {
+        "results": [
+          {
+            "name": "dealstage",
+            "label": "Deal Stage",
+            "type": "enumeration",
+            "options": [
+              {
+                "label": "Appointment scheduled",
+                "value": "appointmentscheduled",
+                "displayOrder": 0,
+                "hidden": false
+              },
+              {
+                "label": "Qualified to buy",
+                "value": "qualifiedtobuy",
+                "displayOrder": 1,
+                "hidden": false
+              },
+              {
+                "label": "Presentation scheduled",
+                "value": "presentationscheduled",
+                "displayOrder": 2,
+                "hidden": false
+              },
+              {
+                "label": "Decision maker bought in",
+                "value": "decisionmakerboughtin",
+                "displayOrder": 3,
+                "hidden": false
+              },
+              {
+                "label": "Contract sent",
+                "value": "contractsent",
+                "displayOrder": 4,
+                "hidden": false
+              },
+              {
+                "label": "Closed won",
+                "value": "closedwon",
+                "displayOrder": 5,
+                "hidden": false
+              },
+              {
+                "label": "Closed lost",
+                "value": "closedlost",
+                "displayOrder": 6,
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "search_crm_objects": {
+      "data": {
+        "total": 8,
+        "results": [
+          {
+            "id": "18800000101",
+            "properties": {
+              "dealname": "Northwind Design: annual licence",
+              "amount": "48000",
+              "dealstage": "contractsent",
+              "closedate": "2026-12-22T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000102",
+            "properties": {
+              "dealname": "Contoso Foods: pilot for 3 stores",
+              "amount": "12500",
+              "dealstage": "decisionmakerboughtin",
+              "closedate": "2026-12-30T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000103",
+            "properties": {
+              "dealname": "Fabrikam Studio renewal",
+              "amount": "9800",
+              "dealstage": "contractsent",
+              "closedate": "2026-12-12T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000104",
+            "properties": {
+              "dealname": "Tailspin Travel: team plan",
+              "amount": "36000",
+              "dealstage": "presentationscheduled",
+              "closedate": "2027-01-15T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000105",
+            "properties": {
+              "dealname": "Litware Labs expansion",
+              "amount": "120000",
+              "dealstage": "qualifiedtobuy",
+              "closedate": "2027-02-27T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000106",
+            "properties": {
+              "dealname": "Wingtip Toys: holiday campaign tools",
+              "amount": "7400",
+              "dealstage": "appointmentscheduled",
+              "closedate": "2027-03-10T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000107",
+            "properties": {
+              "dealname": "Adventure Works onboarding package",
+              "amount": "22000",
+              "dealstage": "qualifiedtobuy",
+              "closedate": "2027-03-31T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          },
+          {
+            "id": "18800000108",
+            "properties": {
+              "dealname": "Proseware: data migration",
+              "amount": "15500",
+              "dealstage": "presentationscheduled",
+              "closedate": "2027-04-20T17:00:00Z",
+              "deal_currency_code": "GBP"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "This month",
+      "taps": []
+    },
+    {
+      "name": "Quarter",
+      "taps": [
+        [
+          "setPeriod",
+          {
+            "value": "quarter"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No open deals",
+      "connector": {
+        "get_user_details": {
+          "data": {
+            "userId": 51234567,
+            "hubId": 4400123,
+            "uiDomain": "app.hubspot.com",
+            "timeZone": "Europe/London"
+          }
+        },
+        "get_properties": {
+          "data": {
+            "results": [
+              {
+                "name": "dealstage",
+                "label": "Deal Stage",
+                "type": "enumeration",
+                "options": [
+                  {
+                    "label": "Appointment scheduled",
+                    "value": "appointmentscheduled",
+                    "displayOrder": 0,
+                    "hidden": false
+                  },
+                  {
+                    "label": "Qualified to buy",
+                    "value": "qualifiedtobuy",
+                    "displayOrder": 1,
+                    "hidden": false
+                  },
+                  {
+                    "label": "Presentation scheduled",
+                    "value": "presentationscheduled",
+                    "displayOrder": 2,
+                    "hidden": false
+                  },
+                  {
+                    "label": "Decision maker bought in",
+                    "value": "decisionmakerboughtin",
+                    "displayOrder": 3,
+                    "hidden": false
+                  },
+                  {
+                    "label": "Contract sent",
+                    "value": "contractsent",
+                    "displayOrder": 4,
+                    "hidden": false
+                  },
+                  {
+                    "label": "Closed won",
+                    "value": "closedwon",
+                    "displayOrder": 5,
+                    "hidden": false
+                  },
+                  {
+                    "label": "Closed lost",
+                    "value": "closedlost",
+                    "displayOrder": 6,
+                    "hidden": false
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "search_crm_objects": {
+          "data": {
+            "total": 0,
+            "results": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

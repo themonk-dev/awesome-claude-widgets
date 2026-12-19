@@ -1,0 +1,29 @@
+{
+  "name": "My Open PRs",
+  "prompt": "My open pull requests on GitHub, each with its check status and review state, failing ones first. A tap on a PR opens it; a red check opens the PR's checks page with the failing run. Connector: GitHub.",
+  "hosts": ["github.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "GitHub", "tools": ["search_pull_requests"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Your open pull requests with their check status and review state, failing ones first.",
+    "tags": ["github", "developer"],
+    "sizes": {
+      "small": "One PR at a time: title, checks and review.",
+      "medium": "Two PRs at a time, each led by its check badge, and Refresh.",
+      "large": "More rows, with the failing count in the header.",
+      "extraLarge": "Adds counts of failing, running and passing checks.",
+      "lockScreen": "Failing or open count, or one line."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "is:pr is:open archived:false author:@me",
+        "about": "Which pull requests. Add org:name or repo:owner/name to narrow it."
+      },
+      { "name": "KEEP", "default": "20", "about": "Pull requests one load reads." }
+    ],
+    "data": "Reads your open pull requests through the GitHub connector, six searches a load. Links open github.com."
+  }
+}

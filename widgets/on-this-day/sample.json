@@ -1,0 +1,191 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://en.wikipedia.org/api/rest_v1/feed/onthisday/selected/*": {
+      "selected": [
+        {
+          "text": "Argentina won the FIFA World Cup final against France on penalties at Lusail Stadium in Qatar.",
+          "year": 2022,
+          "pages": [
+            {
+              "title": "2022_FIFA_World_Cup_final",
+              "titles": {
+                "canonical": "2022_FIFA_World_Cup_final",
+                "normalized": "2022 FIFA World Cup final"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "The first version of the Perl programming language was released.",
+          "year": 1987,
+          "pages": [
+            {
+              "title": "Perl",
+              "titles": {
+                "canonical": "Perl",
+                "normalized": "Perl"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/Perl"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "Project SCORE, the first communications satellite, was launched from Cape Canaveral.",
+          "year": 1958,
+          "pages": [
+            {
+              "title": "Project_SCORE",
+              "titles": {
+                "canonical": "Project_SCORE",
+                "normalized": "Project SCORE"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/Project_SCORE"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "The Battle of Verdun, one of the longest battles of the First World War, came to an end.",
+          "year": 1916,
+          "pages": [
+            {
+              "title": "Battle_of_Verdun",
+              "titles": {
+                "canonical": "Battle_of_Verdun",
+                "normalized": "Battle of Verdun"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/Battle_of_Verdun"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "Piltdown Man was presented to the Geological Society of London. It was later shown to be a hoax.",
+          "year": 1912,
+          "pages": [
+            {
+              "title": "Piltdown_Man",
+              "titles": {
+                "canonical": "Piltdown_Man",
+                "normalized": "Piltdown Man"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/Piltdown_Man"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "Tchaikovsky's ballet The Nutcracker had its first performance at the Mariinsky Theatre in Saint Petersburg.",
+          "year": 1892,
+          "pages": [
+            {
+              "title": "The_Nutcracker",
+              "titles": {
+                "canonical": "The_Nutcracker",
+                "normalized": "The Nutcracker"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/The_Nutcracker"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "The Thirteenth Amendment to the United States Constitution, which abolished slavery, was proclaimed in effect.",
+          "year": 1865,
+          "pages": [
+            {
+              "title": "Thirteenth_Amendment_to_the_United_States_Constitution",
+              "titles": {
+                "canonical": "Thirteenth_Amendment_to_the_United_States_Constitution",
+                "normalized": "Thirteenth Amendment to the United States Constitution"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/Thirteenth_Amendment_to_the_United_States_Constitution"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "text": "Kublai Khan gave his empire the name Yuan, beginning the Yuan dynasty of China.",
+          "year": 1271,
+          "pages": [
+            {
+              "title": "Yuan_dynasty",
+              "titles": {
+                "canonical": "Yuan_dynasty",
+                "normalized": "Yuan dynasty"
+              },
+              "content_urls": {
+                "desktop": {
+                  "page": "https://en.wikipedia.org/wiki/Yuan_dynasty"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "First event",
+      "taps": []
+    },
+    {
+      "name": "Another event",
+      "taps": ["another"]
+    },
+    {
+      "name": "Later event",
+      "taps": ["another", "another", "another"]
+    },
+    {
+      "name": "Back to the first",
+      "taps": [
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another"
+      ]
+    },
+    {
+      "name": "Next day",
+      "now": "2026-12-19T08:00:00",
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

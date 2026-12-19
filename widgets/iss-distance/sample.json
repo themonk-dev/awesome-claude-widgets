@@ -1,0 +1,177 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "location": {
+    "latitude": 51.507,
+    "longitude": -0.128
+  },
+  "replies": {
+    "https://api.wheretheiss.at/v1/satellites/25544/positions*": [
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": -7.82583,
+        "longitude": -66.24495,
+        "altitude": 418.2,
+        "velocity": 27588.3,
+        "visibility": "daylight",
+        "footprint": 4520.1,
+        "timestamp": 1797586800,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 7.339004,
+        "longitude": -55.4028,
+        "altitude": 418.4524,
+        "velocity": 27586.9209,
+        "visibility": "daylight",
+        "footprint": 4520.1,
+        "timestamp": 1797587100,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 22.158643,
+        "longitude": -43.703546,
+        "altitude": 418.4728,
+        "velocity": 27584.0516,
+        "visibility": "daylight",
+        "footprint": 4520.1,
+        "timestamp": 1797587400,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 35.724018,
+        "longitude": -29.064367,
+        "altitude": 418.2423,
+        "velocity": 27582.33,
+        "visibility": "daylight",
+        "footprint": 4520.1,
+        "timestamp": 1797587700,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 46.423354,
+        "longitude": -8.730909,
+        "altitude": 417.973,
+        "velocity": 27583.3391,
+        "visibility": "daylight",
+        "footprint": 4520.1,
+        "timestamp": 1797588000,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 51.532708,
+        "longitude": 18.710775,
+        "altitude": 417.9123,
+        "velocity": 27586.151,
+        "visibility": "daylight",
+        "footprint": 4520.1,
+        "timestamp": 1797588300,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 48.832243,
+        "longitude": 47.642971,
+        "altitude": 418.1162,
+        "velocity": 27588.1805,
+        "visibility": "eclipsed",
+        "footprint": 4520.1,
+        "timestamp": 1797588600,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 39.593563,
+        "longitude": 70.336854,
+        "altitude": 418.3971,
+        "velocity": 27587.5617,
+        "visibility": "eclipsed",
+        "footprint": 4520.1,
+        "timestamp": 1797588900,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 26.724206,
+        "longitude": 86.489482,
+        "altitude": 418.4968,
+        "velocity": 27584.8635,
+        "visibility": "eclipsed",
+        "footprint": 4520.1,
+        "timestamp": 1797589200,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      },
+      {
+        "name": "iss",
+        "id": 25544,
+        "latitude": 12.187818,
+        "longitude": 98.876575,
+        "altitude": 418.3236,
+        "velocity": 27582.5666,
+        "visibility": "eclipsed",
+        "footprint": 4520.1,
+        "timestamp": 1797589500,
+        "daynum": 2461393.9,
+        "solar_lat": -23.4,
+        "solar_lon": 215,
+        "units": "kilometers"
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Now",
+      "taps": []
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No location",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

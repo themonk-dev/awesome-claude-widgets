@@ -1,0 +1,113 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://aviationweather.gov/api/data/metar?ids=EGLL,EGKK&format=json": [
+      {
+        "icaoId": "EGLL",
+        "receiptTime": "2026-12-18T09:23:12.000Z",
+        "obsTime": 1797585600,
+        "reportTime": "2026-12-18T09:20:00.000Z",
+        "temp": 8,
+        "dewp": 6,
+        "wdir": 240,
+        "wspd": 12,
+        "wgst": 22,
+        "visib": "6+",
+        "altim": 1009,
+        "wxString": "-RA",
+        "metarType": "METAR",
+        "rawOb": "METAR EGLL 180920Z 24012G22KT 9999 -RA BKN014 OVC025 08/06 Q1009",
+        "lat": 51.4775,
+        "lon": -0.4614,
+        "elev": 24,
+        "name": "London/Heathrow Intl, EN, GB",
+        "clouds": [
+          {
+            "cover": "BKN",
+            "base": 1400
+          },
+          {
+            "cover": "OVC",
+            "base": 2500
+          }
+        ],
+        "fltCat": "MVFR"
+      },
+      {
+        "icaoId": "EGKK",
+        "receiptTime": "2026-12-18T09:23:40.000Z",
+        "obsTime": 1797585600,
+        "reportTime": "2026-12-18T09:20:00.000Z",
+        "temp": 7,
+        "dewp": 6,
+        "wdir": 230,
+        "wspd": 9,
+        "wgst": null,
+        "visib": 4,
+        "altim": 1010,
+        "wxString": "BR",
+        "metarType": "METAR",
+        "rawOb": "METAR EGKK 180920Z 23009KT 7000 BR OVC008 07/06 Q1010",
+        "lat": 51.148,
+        "lon": -0.19,
+        "elev": 62,
+        "name": "London/Gatwick Arpt, EN, GB",
+        "clouds": [
+          {
+            "cover": "OVC",
+            "base": 800
+          }
+        ],
+        "fltCat": "IFR"
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Heathrow",
+      "taps": []
+    },
+    {
+      "name": "Gatwick",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": 1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Back to Heathrow",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": 1
+          }
+        ],
+        [
+          "pick",
+          {
+            "value": 0
+          }
+        ],
+        "refresh"
+      ]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No report",
+      "taps": [],
+      "replies": {
+        "https://aviationweather.gov/api/data/metar?ids=EGLL,EGKK&format=json": []
+      }
+    }
+  ]
+}

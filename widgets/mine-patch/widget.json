@@ -1,0 +1,27 @@
+{
+  "name": "Mine Patch",
+  "prompt": "A small minefield to clear tile by tile without hitting a mine. Numbers tell how many mines touch a tile, a flag mode marks mines, and New game starts over. Each size keeps its own board.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Clear a small minefield tile by tile. Numbers tell how many mines touch each tile.",
+    "tags": ["game", "puzzle"],
+    "sizes": {
+      "small": "A 3 by 3 field with 2 mines.",
+      "medium": "A 6 by 3 field with 3 mines, mines left, flag mode and New game.",
+      "large": "A 7 by 7 field with 8 mines.",
+      "extraLarge": "An 8 by 10 field with 12 mines, and games played and won."
+    },
+    "setup": [
+      {
+        "name": "BOARDS",
+        "default": "3 by 3 with 2 mines up to 8 by 10 with 12",
+        "about": "Columns, rows, mines and tile size for each widget size."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Each board and your scores stay in the widget's own state."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "notion-query-data-sources": {
+      "text": "",
+      "data": {
+        "results": [
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000101",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000101",
+            "Name": "Send the quarterly update to the design team",
+            "Done": "__NO__",
+            "date:Due:start": "2026-12-16",
+            "Status": "Not started"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000102",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000102",
+            "Name": "Book a room for the Friday review",
+            "Done": "__NO__",
+            "date:Due:start": "2026-12-17",
+            "Status": "Not started"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000103",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000103",
+            "Name": "Review the onboarding checklist draft and leave comments",
+            "Done": "__NO__",
+            "date:Due:start": "2026-12-18",
+            "Status": "In progress"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000104",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000104",
+            "Name": "Renew the domain for the sample site",
+            "Done": "__NO__",
+            "date:Due:start": "2026-12-18",
+            "Status": "Not started"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000105",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000105",
+            "Name": "Write release notes for **v2.4**",
+            "Done": "__NO__",
+            "date:Due:start": "2026-12-18",
+            "Status": "Not started"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000106",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000106",
+            "Name": "Tidy the shared drive folders",
+            "Done": "__NO__",
+            "Status": "Not started"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000107",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000107",
+            "Name": "Plan next week's demos",
+            "Done": "__NO__",
+            "date:Due:start": "2026-12-19",
+            "Status": "Not started"
+          },
+          {
+            "id": "1f0e0000-0000-4000-8000-000000000108",
+            "url": "https://www.notion.so/1f0e0000000040008000000000000108",
+            "Name": "Order new desk lamps",
+            "Done": "__YES__",
+            "date:Due:start": "2026-12-18",
+            "Status": "Done"
+          }
+        ],
+        "has_more": false
+      }
+    },
+    "notion-update-page": {
+      "text": "",
+      "data": {
+        "page_id": "1f0e0000000040008000000000000101"
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Two done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000101"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000102"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All done",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000101"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000102"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000103"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000104"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000105"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "1f0e0000000040008000000000000106"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Nothing in the view",
+      "connector": {
+        "notion-query-data-sources": {
+          "text": "",
+          "data": {
+            "results": []
+          }
+        },
+        "notion-update-page": {
+          "text": "",
+          "data": {
+            "page_id": "1f0e0000000040008000000000000101"
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

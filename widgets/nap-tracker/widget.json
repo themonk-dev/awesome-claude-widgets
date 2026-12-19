@@ -1,0 +1,26 @@
+{
+  "name": "Nap Tracker",
+  "prompt": "Tap Start and End for each nap. A live timer while a nap runs, today's total nap time, today's naps on a line from midnight to midnight, and the list of naps. Undo takes back the last tap. Nothing leaves the iPhone.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Today's nap time, with a live timer while a nap runs and Start, End and Undo.",
+    "tags": ["family", "sleep"],
+    "sizes": {
+      "small": "Today's total or a live timer, with Undo and Start or End.",
+      "medium": "Adds today's naps.",
+      "large": "Adds today's naps as blocks on a line from midnight to midnight, and recent naps.",
+      "extraLarge": "Adds nap time for each of the last 7 days.",
+      "lockScreen": "The timer or today's total, with the last wake time, or one line.",
+      "controlCenter": "Starts or ends a nap."
+    },
+    "setup": [],
+    "data": "Nothing leaves your iPhone. Naps stay in the widget's own state, and the last 7 days are kept."
+  }
+}

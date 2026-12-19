@@ -1,0 +1,25 @@
+{
+  "name": "Habit Dots Grid",
+  "prompt": "12 weeks of dots for up to 3 habits, Read, Walk and Stretch. One tap a day per habit fills today's dot, and each habit shows its streak. Habits are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Up to 3 habits, each with a 12 week grid of dots that fills as you tick it, and its streak.",
+    "tags": ["habits", "health"],
+    "sizes": {
+      "small": "Habits done today, this week as dots, and a button for the next habit with Undo.",
+      "medium": "Each habit with its tick, streak and 12 week grid.",
+      "large": "Each habit as a row: tick, streak and grid.",
+      "extraLarge": "Adds today's count and a This week sheet.",
+      "lockScreen": "A gauge of habits done, the count and next habit, or one line.",
+      "controlCenter": "Ticks the next habit."
+    },
+    "setup": [
+      { "name": "HABITS", "default": "Read, Walk, Stretch", "about": "1 to 3 short names." }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state, and about 14 weeks are kept."
+  }
+}

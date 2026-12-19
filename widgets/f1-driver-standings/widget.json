@@ -1,0 +1,34 @@
+{
+  "name": "F1 Driver Standings",
+  "prompt": "The Formula 1 drivers' standings as a timing tower: place, name, team and points, with a bar per row against the leader. Drivers and Teams switch to the constructors' table. Public data from the Ergast F1 API at api.jolpi.ca.",
+  "hosts": ["api.jolpi.ca"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    }
+  ],
+  "about": {
+    "summary": "Who leads the Formula 1 championship and by how much, for drivers or teams.",
+    "tags": ["sports", "racing"],
+    "sizes": {
+      "small": "The top two by code and points, and a button for the other table.",
+      "medium": "The top two with name, team and points.",
+      "large": "Drivers and Teams tabs, the leader in big type, then the next places.",
+      "extraLarge": "Adds the leader's margin over second and third, and who leads the other table.",
+      "lockScreen": "The leader, the top three, or one line."
+    },
+    "setup": [
+      {
+        "name": "SEASON",
+        "default": "current",
+        "about": "The season: current, or a year such as 2025."
+      }
+    ],
+    "data": "Reads the public standings from api.jolpi.ca every 6 hours, with no key."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "No-Spend Streak",
+  "prompt": "Days in a row with no unplanned spending. A Yes and a No button to answer each night, and a month calendar of nights in the larger sizes. Control Center logs a no-spend night.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "How many nights in a row you spent nothing you didn't plan. Answer Yes or No each night to keep the streak going.",
+    "tags": ["money", "habits"],
+    "sizes": {
+      "small": "The streak and tonight's question, with Yes and No.",
+      "medium": "The streak and the last seven nights beside Yes and No.",
+      "large": "Adds this month as dots, one a night.",
+      "extraLarge": "Adds your best run and this month's counts.",
+      "lockScreen": "The streak, with tonight's answer, or one line.",
+      "controlCenter": "Logs tonight as a no-spend night."
+    },
+    "setup": [],
+    "data": "Nothing leaves your iPhone. Answers stay in the widget for about 400 days."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://mempool.space/api/blocks/tip/height": "979412",
+    "https://mempool.space/api/v1/difficulty-adjustment": {
+      "progressPercent": 81.94,
+      "remainingBlocks": 364,
+      "nextRetargetHeight": 979776,
+      "timeAvg": 595730
+    }
+  },
+  "states": [
+    {
+      "name": "Blocks left",
+      "taps": []
+    },
+    {
+      "name": "Days left",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "days"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Shutdown Checklist",
+  "prompt": "An end-of-day checklist to tick (clear inbox, plan tomorrow, tidy desk, log off, plus a weekly review on Fridays) with how many are done. The ticks start again each morning. The steps are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "End-of-day steps to tick, with a ring of how many are done. The ticks start again each morning.",
+    "tags": ["productivity", "routine"],
+    "sizes": {
+      "small": "Steps left, the next step and a Done button that ticks it.",
+      "medium": "A ring of steps done beside the steps to tick.",
+      "large": "Adds the next step and the time each step was ticked.",
+      "extraLarge": "Adds the last 7 working days as columns.",
+      "lockScreen": "Steps done in a gauge, over a bar, or in one line."
+    },
+    "setup": [
+      {
+        "name": "STEPS",
+        "default": "Clear inbox, Plan tomorrow, Tidy desk, Log off",
+        "about": "Your steps in order. The last one ends the day."
+      },
+      {
+        "name": "FRIDAY_STEPS",
+        "default": "Weekly review",
+        "about": "Extra steps on Fridays, before the last step."
+      },
+      { "name": "MORNING", "default": "5", "about": "Hour when the ticks start again." }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state, and only five weeks are kept."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Latest Release Watch",
+  "prompt": "The newest release tag of one GitHub project, with its date, how long ago it came out, which part of the version moved and how many changes the notes list. A tap on the tag opens the release notes. The project is a constant at the top (sample nodejs/node).",
+  "hosts": ["api.github.com", "github.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "The newest release of a GitHub project you follow, how fresh it is and which part of the version moved.",
+    "tags": ["developer", "github"],
+    "sizes": {
+      "small": "The project, the tag, how long ago and the date. A tap on the tag opens the release.",
+      "medium": "Adds the kind of release, the number of changes and a refresh button.",
+      "large": "The version as major, minor and patch tiles, with the part that moved marked, and a Release notes button.",
+      "extraLarge": "Adds the start of the release notes.",
+      "lockScreen": "The tag, the project with tag and age, or one line."
+    },
+    "setup": [
+      {
+        "name": "REPO",
+        "default": "nodejs/node",
+        "about": "The project to follow, as owner/repo. It needs at least one published release."
+      }
+    ],
+    "data": "Reads the project's public latest release from GitHub's API once an hour, with no account. Nothing of yours is sent."
+  }
+}

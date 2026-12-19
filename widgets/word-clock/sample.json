@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Words",
+      "taps": []
+    },
+    {
+      "name": "Digits",
+      "taps": ["toggle"]
+    },
+    {
+      "name": "Back to words",
+      "taps": ["toggle", "toggle"]
+    },
+    {
+      "name": "Twenty-five to midnight",
+      "now": "2026-12-18T23:35:00",
+      "taps": []
+    }
+  ]
+}

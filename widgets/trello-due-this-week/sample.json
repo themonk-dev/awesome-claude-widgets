@@ -1,0 +1,184 @@
+{
+  "now": "2026-12-18T14:00:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "trelloSearch": {
+      "options": {
+        "terms": [
+          {
+            "text": "due:week"
+          },
+          {
+            "text": "is:open"
+          }
+        ],
+        "modelTypes": ["cards"]
+      },
+      "cards": [
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c701",
+          "name": "Send the newsletter draft for review",
+          "due": "2026-12-18T12:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "aB3dE5fG",
+          "shortUrl": "https://trello.com/c/aB3dE5fG",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c001",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c001",
+            "name": "Marketing"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c101",
+            "name": "Doing"
+          }
+        },
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c702",
+          "name": "Book flights for the Lisbon trip",
+          "due": "2026-12-19T10:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "hJ7kL9mN",
+          "shortUrl": "https://trello.com/c/hJ7kL9mN",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c002",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c002",
+            "name": "Home"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c102",
+            "name": "To do"
+          }
+        },
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c703",
+          "name": "Review pull requests for the release branch before the code freeze on Monday morning",
+          "due": "2026-12-20T17:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "pQ2rS4tU",
+          "shortUrl": "https://trello.com/c/pQ2rS4tU",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c003",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c003",
+            "name": "Product roadmap"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c103",
+            "name": "This sprint"
+          }
+        },
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c704",
+          "name": "Order the team gifts",
+          "due": "2026-12-21T09:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "vW6xY8zA",
+          "shortUrl": "https://trello.com/c/vW6xY8zA",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c001",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c001",
+            "name": "Marketing"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c104",
+            "name": "To do"
+          }
+        },
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c705",
+          "name": "Pay the gas bill",
+          "due": "2026-12-22T12:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "bC1dE3fG",
+          "shortUrl": "https://trello.com/c/bC1dE3fG",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c002",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c002",
+            "name": "Home"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c102",
+            "name": "To do"
+          }
+        },
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c706",
+          "name": "Write the year in review post",
+          "due": "2026-12-23T16:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "hI5jK7lM",
+          "shortUrl": "https://trello.com/c/hI5jK7lM",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c001",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c001",
+            "name": "Marketing"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c105",
+            "name": "Ideas"
+          }
+        },
+        {
+          "id": "6762a1f0c1d2e3f4a5b6c707",
+          "name": "Plan the January sprint",
+          "due": "2026-12-24T11:00:00.000Z",
+          "dueComplete": false,
+          "closed": false,
+          "shortLink": "nO9pQ1rS",
+          "shortUrl": "https://trello.com/c/nO9pQ1rS",
+          "idBoard": "6762a1f0c1d2e3f4a5b6c003",
+          "board": {
+            "id": "6762a1f0c1d2e3f4a5b6c003",
+            "name": "Product roadmap"
+          },
+          "list": {
+            "id": "6762a1f0c1d2e3f4a5b6c106",
+            "name": "Next"
+          }
+        }
+      ],
+      "boards": []
+    }
+  },
+  "states": [
+    {
+      "name": "After lunch, one late",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "Nothing due",
+      "taps": [],
+      "connector": {
+        "trelloSearch": {
+          "options": {
+            "terms": [
+              {
+                "text": "due:week"
+              },
+              {
+                "text": "is:open"
+              }
+            ],
+            "modelTypes": ["cards"]
+          },
+          "cards": [],
+          "boards": []
+        }
+      }
+    }
+  ]
+}

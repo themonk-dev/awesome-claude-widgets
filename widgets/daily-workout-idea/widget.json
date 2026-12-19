@@ -1,0 +1,29 @@
+{
+  "name": "Daily Workout Idea",
+  "prompt": "A new 15 minute no-equipment workout each day, planned by Claude in the widget, with its moves and minutes. Done keeps a streak of days, Swap asks Claude for another workout. One Claude answer per workout, as JSON.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 120 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "A short workout with no equipment each day, planned by Claude, and a streak of days you did it.",
+    "tags": ["fitness", "health"],
+    "sizes": {
+      "small": "Your streak, the workout's name and a Done button.",
+      "medium": "Adds Swap and the moves with their minutes.",
+      "large": "The workout as the headline, then every move, numbered.",
+      "extraLarge": "Adds the last 7 days as dots.",
+      "lockScreen": "Your streak, the workout and the streak, or one line.",
+      "controlCenter": "Marks today's workout done."
+    },
+    "setup": [
+      { "name": "MINUTES", "default": "15", "about": "How long the workout lasts." },
+      { "name": "SWAPS", "default": "4", "about": "How many times a day Swap can ask for another." }
+    ],
+    "data": "Claude plans the workout inside the widget, one answer a day plus any swaps. If no answer comes, a built-in workout is used. Your streak stays in the widget's own state."
+  }
+}

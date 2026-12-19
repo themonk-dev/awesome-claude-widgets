@@ -1,0 +1,32 @@
+{
+  "name": "Laundry Dry Window",
+  "prompt": "The best hours to dry laundry outside today, from sun, wind, humidity and rain where you are, with Today and Tomorrow tabs and a refresh. Uses the Open-Meteo forecast with no key.",
+  "hosts": ["api.open-meteo.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "The best hours to hang washing outside today or tomorrow, from sun, wind, dry air and the chance of rain.",
+    "tags": ["weather", "home"],
+    "sizes": {
+      "small": "When the window starts, until when, and Today and Tomorrow tabs.",
+      "medium": "Adds the day's hours as bars, the window in full colour.",
+      "large": "Adds hour labels, rain chance, wind, humidity and the warmest temperature in the window.",
+      "extraLarge": "Swaps the bars for an hour by hour list with rain chance and wind.",
+      "lockScreen": "When the window starts, the window and why, or one line."
+    },
+    "setup": [
+      {
+        "name": "GOOD",
+        "default": "50",
+        "about": "The drying score, 0 to 100, that counts as a good hour."
+      },
+      { "name": "FAIR", "default": "35", "about": "The drying score that counts as a fair hour." }
+    ],
+    "data": "Uses your iPhone's location, rounded to about 1 km, to read a 2 day forecast from Open-Meteo with no key, every hour. Nothing else is sent."
+  }
+}

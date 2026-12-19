@@ -1,0 +1,46 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "location": {
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "accuracy": 20
+  },
+  "states": [
+    {
+      "name": "Walk",
+      "taps": []
+    },
+    {
+      "name": "Transit",
+      "taps": [
+        [
+          "mode",
+          {
+            "value": "r"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Drive",
+      "taps": [
+        [
+          "mode",
+          {
+            "value": "d"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No location",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/436535": {
+      "objectID": 436535,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-42549-001.jpg",
+      "department": "European Paintings",
+      "title": "Wheat Field with Cypresses",
+      "artistDisplayName": "Vincent van Gogh",
+      "artistDisplayBio": "Dutch, Zundert 1853–1890 Auvers-sur-Oise",
+      "objectDate": "1889",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/436535"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/11417": {
+      "objectID": 11417,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP215410.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP215410.jpg",
+      "department": "The American Wing",
+      "title": "Washington Crossing the Delaware",
+      "artistDisplayName": "Emanuel Leutze",
+      "artistDisplayBio": "American, Schwäbisch Gmünd 1816–1868 Washington, D.C.",
+      "objectDate": "1851",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/11417"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/435868": {
+      "objectID": 435868,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP231550.jpg",
+      "department": "European Paintings",
+      "title": "The Card Players",
+      "artistDisplayName": "Paul Cézanne",
+      "artistDisplayBio": "French, Aix-en-Provence 1839–1906 Aix-en-Provence",
+      "objectDate": "1890–92",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/435868"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/436575": {
+      "objectID": 436575,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP349564.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP349564.jpg",
+      "department": "European Paintings",
+      "title": "View of Toledo",
+      "artistDisplayName": "El Greco (Domenikos Theotokopoulos)",
+      "artistDisplayBio": "Greek, Iraklion (Candia) 1541–1614 Toledo",
+      "objectDate": "ca. 1599–1600",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/436575"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/436532": {
+      "objectID": 436532,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DT1502_cropped2.jpg",
+      "department": "European Paintings",
+      "title": "Self-Portrait with a Straw Hat",
+      "artistDisplayName": "Vincent van Gogh",
+      "artistDisplayBio": "Dutch, Zundert 1853–1890 Auvers-sur-Oise",
+      "objectDate": "1887",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/436532"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/437881": {
+      "objectID": 437881,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP353257.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP353257.jpg",
+      "department": "European Paintings",
+      "title": "Young Woman with a Water Pitcher",
+      "artistDisplayName": "Johannes Vermeer",
+      "artistDisplayBio": "Dutch, Delft 1632–1675 Delft",
+      "objectDate": "ca. 1662",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/437881"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/12127": {
+      "objectID": 12127,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP-29006-001.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-29006-001.jpg",
+      "department": "The American Wing",
+      "title": "Madame X (Madame Pierre Gautreau)",
+      "artistDisplayName": "John Singer Sargent",
+      "artistDisplayBio": "American, Florence 1856–1925 London",
+      "objectDate": "1883–84",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/12127"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/435809": {
+      "objectID": 435809,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP119115.jpg",
+      "department": "European Paintings",
+      "title": "The Harvesters",
+      "artistDisplayName": "Pieter Bruegel the Elder",
+      "artistDisplayBio": "Netherlandish, Breda (?) ca. 1525–1569 Brussels",
+      "objectDate": "1565",
+      "medium": "Oil on wood",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/435809"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/437394": {
+      "objectID": 437394,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-30758-001.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-30758-001.jpg",
+      "department": "European Paintings",
+      "title": "Aristotle with a Bust of Homer",
+      "artistDisplayName": "Rembrandt (Rembrandt van Rijn)",
+      "artistDisplayBio": "Dutch, Leiden 1606–1669 Amsterdam",
+      "objectDate": "1653",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/437394"
+    },
+    "https://collectionapi.metmuseum.org/public/collection/v1/objects/436105": {
+      "objectID": 436105,
+      "isPublicDomain": true,
+      "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg",
+      "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ep/web-large/DP-13139-001.jpg",
+      "department": "European Paintings",
+      "title": "The Death of Socrates",
+      "artistDisplayName": "Jacques Louis David",
+      "artistDisplayBio": "French, Paris 1748–1825 Brussels",
+      "objectDate": "1787",
+      "medium": "Oil on canvas",
+      "objectURL": "https://www.metmuseum.org/art/collection/search/436105"
+    }
+  },
+  "states": [
+    {
+      "name": "Painting of the day",
+      "taps": []
+    },
+    {
+      "name": "Another painting",
+      "taps": ["next"]
+    },
+    {
+      "name": "Long title",
+      "taps": ["next", "next", "next", "next", "next", "next"]
+    },
+    {
+      "name": "Next day",
+      "now": "2026-12-19T08:00:00",
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

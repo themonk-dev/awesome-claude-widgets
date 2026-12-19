@@ -1,0 +1,23 @@
+{
+  "name": "Star Chart",
+  "prompt": "Stars for a child's good jobs, with a reward at 10. Plus adds a star and Undo takes one back; Reset starts a new chart after the reward. The goal is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Stars for a child's good jobs, filling in one by one until the reward.",
+    "tags": ["family", "kids"],
+    "sizes": {
+      "small": "The count, the star grid, Undo and Plus.",
+      "medium": "The count and buttons over one row of stars.",
+      "large": "Bigger stars and this week's stars by day.",
+      "extraLarge": "Adds the last 4 weeks as dots and the rewards so far.",
+      "lockScreen": "A gauge to the goal, stars left, or one line.",
+      "controlCenter": "Adds a star."
+    },
+    "setup": [{ "name": "GOAL", "default": "10", "about": "How many stars earn the reward." }],
+    "data": "Nothing leaves your iPhone. Stars stay in the widget's own state, with five weeks kept by day."
+  }
+}

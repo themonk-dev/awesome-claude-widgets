@@ -1,0 +1,34 @@
+{
+  "name": "Phrase of the Day",
+  "prompt": "One useful phrase a day in the language I'm learning (Spanish), picked by Claude. Tap Reveal to see its meaning and how to say it, then Got it or Again, and Next phrase for another. No sound.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "One useful phrase a day in the language you're learning, with its meaning hidden until you tap Reveal.",
+    "tags": ["language", "learning"],
+    "sizes": {
+      "small": "The phrase, then its meaning and sound, with Reveal, Got it and Next.",
+      "medium": "The phrase on a speech bubble, with the buttons.",
+      "large": "Adds the meaning and how to say it, each hidden until Reveal.",
+      "extraLarge": "Adds a ring of phrases learned and two related phrases.",
+      "lockScreen": "Phrases learned, the phrase and its meaning, or one line."
+    },
+    "setup": [
+      { "name": "LANGUAGE", "default": "Spanish", "about": "The language you're learning." },
+      {
+        "name": "TOPIC",
+        "default": "everyday travel and small talk",
+        "about": "What the phrases are for."
+      },
+      {
+        "name": "NEXT_MAX",
+        "default": "10",
+        "about": "Next phrase taps a day that ask Claude. After that it uses built-in phrases."
+      }
+    ],
+    "data": "Claude picks the phrase inside the widget, once a day and on Next phrase. Nothing else leaves your iPhone."
+  }
+}

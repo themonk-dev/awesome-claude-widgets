@@ -1,0 +1,683 @@
+// Design system for Claude widgets on iPhone and iPad.
+// A widget runs as one file with no imports, so every widget.js starts with an exact copy
+// of this file. Edit it here, then run `pnpm sync`.
+/* exported designSystem */
+
+const both = (light, dark) => ({ light, dark });
+
+const palette = {
+  background: both("#FFFFFF", "#000000"),
+  label: both("#000000", "#FFFFFF"),
+  secondaryLabel: both("#000000B3", "#FFFFFFB3"),
+  tertiaryLabel: both("#0000009E", "#FFFFFF8C"),
+};
+
+// One accent per widget. `fill` is the iOS system colour, for shapes. `text` is the same hue,
+// deepened in light mode so words and icons keep 4.5:1 contrast on white.
+const accents = {
+  blue: { fill: "blue", text: both("#0062CC", "#0A84FF") },
+  green: { fill: "green", text: both("#1A7F37", "#30D158") },
+  orange: { fill: "orange", text: both("#A84E00", "#FF9F0A") },
+  pink: { fill: "pink", text: both("#C2185B", "#FF375F") },
+  purple: { fill: "purple", text: both("#8E3FB8", "#BF5AF2") },
+  red: { fill: "red", text: both("#C8102E", "#FF453A") },
+  teal: { fill: "teal", text: both("#00727F", "#40C8E0") },
+  yellow: { fill: "yellow", text: both("#7D6200", "#FFD60A") },
+};
+
+const fontSize = { caption: 13, body: 15, title: 17, number: 28, hero: 34 };
+
+const stretch = { maxWidth: "infinity", maxHeight: "infinity" };
+const fullWidth = { maxWidth: "infinity", frameAlign: "leading" };
+const toShare = value => Math.min(1, Math.max(0, Number(value) || 0));
+const plain = { monospacedDigit: true, fixedSize: true };
+
+function designSystem(accentName) {
+  const accent = accents[accentName];
+  // Empty parts of rings, bars and columns: the accent at 20%, as in Apple's Fitness rings.
+  const track = { color: accent.fill, opacity: 0.2 };
+  const outline = { color: { color: palette.label, opacity: 0.25 }, width: 1 };
+
+  const text = (value, size = fontSize.body, weight = "regular", props = {}) =>
+    Text(String(value), { font: size, weight, color: palette.label, lineLimit: 1, ...props });
+  const secondary = (value, size = fontSize.body, props = {}) =>
+    text(value, size, "regular", { color: palette.secondaryLabel, ...props });
+  const tertiary = (value, size = fontSize.caption, props = {}) =>
+    text(value, size, "regular", { color: palette.tertiaryLabel, ...props });
+
+  // The host pads the root by 16 pt. 4 more gives the 20 pt margin of Apple's widgets.
+  const root = {
+    containerBackground: palette.background,
+    tint: accent.text,
+    color: palette.label,
+    padding: 4,
+    ...stretch,
+  };
+
+  // A big number under its label, with an optional status line.
+  const hero = (label, value, status) =>
+    VStack(
+      { align: "leading", spacing: 2, ...fullWidth },
+      secondary(label),
+      text(value, fontSize.number, "bold", {
+        contentTransition: "numericText",
+        minScale: 0.8,
+        accentable: true,
+      }),
+      status ? secondary(status, fontSize.body, { padding: { top: 2 } }) : null,
+    );
+
+  // A thick ring with round ends. The line is 13% of the diameter.
+  const ring = (diameter, share, center) => {
+    const lineWidth = Math.round(diameter * 0.13);
+    const size = diameter - lineWidth;
+    return ZStack(
+      { width: diameter, height: diameter },
+      Circle({ stroke: track, lineWidth, width: size, height: size }),
+      Circle({
+        stroke: accent.fill,
+        lineWidth,
+        lineCap: "round",
+        trim: [0, toShare(share)],
+        rotation: -90,
+        width: size,
+        height: size,
+        accentable: true,
+      }),
+      center ?? null,
+    );
+  };
+
+  // A capsule per value, bottom aligned. `current` marks one in full colour; the rest are dimmed.
+  // `labels` go under the capsules and `names` are what VoiceOver reads for each one.
+  const columns = (values, { max, height, width = 12, current, labels, names }) =>
+    HStack(
+      { spacing: 0, align: "bottom", maxWidth: "infinity" },
+      values.map((value, index) => [
+        index > 0 ? Spacer({ minLength: 2 }) : null,
+        VStack(
+          { spacing: 6 },
+          ZStack(
+            { align: "bottom", width, height },
+            Capsule({
+              fill: value > 0 ? accent.fill : track,
+              opacity: value > 0 && index !== current ? 0.45 : 1,
+              width,
+              height: Math.max(width, height * toShare(value / max)),
+              accentable: value > 0,
+            }),
+          ),
+          text(labels[index], fontSize.caption, index === current ? "semibold" : "regular", {
+            color: index === current ? palette.label : palette.tertiaryLabel,
+            label: `${names[index]}, ${value}`,
+          }),
+        ),
+      ]),
+    );
+
+  // The main action: filled with the label colour, 40 pt tall, as wide as it is given.
+  const primaryButton = (action, { icon, title, label }) =>
+    Button(
+      { action },
+      HStack(
+        {
+          spacing: 6,
+          height: 40,
+          maxWidth: "infinity",
+          padding: { horizontal: 16 },
+          background: palette.label,
+          clip: "capsule",
+        },
+        Icon(icon, { font: fontSize.title, weight: "semibold", color: palette.background, label }),
+        title ? text(title, fontSize.body, "semibold", { color: palette.background }) : null,
+      ),
+    );
+
+  // A round outlined button with an icon only. `enabled: false` keeps its place but dims it.
+  const iconButton = (action, { icon, label, enabled = true }) =>
+    Button(
+      { action, hidden: !enabled },
+      Icon(icon, {
+        label,
+        font: fontSize.title,
+        weight: "semibold",
+        color: palette.label,
+        width: 40,
+        height: 40,
+        border: outline,
+        clip: "circle",
+      }),
+    );
+
+  const icon = (name, size, label) =>
+    Icon(name, { font: size, style: "fill", color: accent.text, label });
+
+  // Layout. A fixed gap, a gap that grows, and how many rows of a height fit in a room.
+  const gap = size => Spacer({ minLength: size, maxHeight: size });
+  const space = (size = 0) => Spacer({ minLength: size });
+  const rowsThatFit = (room, rowHeight, count = Infinity) =>
+    Math.max(0, Math.min(count, Math.floor(room / rowHeight)));
+
+  // A small title row: icon and title in the accent, with something at the trailing end.
+  const header = (title, { icon: name, trailing } = {}) =>
+    HStack(
+      { spacing: 6, ...fullWidth },
+      name ? Icon(name, { font: fontSize.caption, style: "fill", color: accent.text }) : null,
+      text(title, fontSize.caption, "semibold", { color: accent.text, textCase: "uppercase" }),
+      Spacer({ minLength: 4 }),
+      typeof trailing === "string" ? tertiary(trailing) : (trailing ?? null),
+    );
+
+  // A round mark at the start of a row: an icon or one or two letters on a tinted circle.
+  // `done` greys it out for rows that are finished or past.
+  const mark = (content, { size = 30, done = false } = {}) =>
+    ZStack(
+      { width: size, height: size },
+      Circle({ fill: done ? palette.label : accent.fill, opacity: done ? 0.08 : 0.18 }),
+      content,
+    );
+  const badge = (name, label, { size = 30, done = false } = {}) =>
+    mark(
+      Icon(name, {
+        font: Math.round(size * 0.5),
+        style: "fill",
+        color: done ? palette.tertiaryLabel : accent.text,
+        label,
+      }),
+      { size, done },
+    );
+  const letter = (value, { size = 30, done = false, label } = {}) =>
+    mark(
+      text(String(value).slice(0, 2), Math.round(size * 0.45), "bold", {
+        color: done ? palette.tertiaryLabel : accent.text,
+        label: label ?? String(value),
+      }),
+      { size, done },
+    );
+
+  // A list row: a lead mark, a title with an optional detail line, and a value at the end.
+  const row = (title, { lead, detail, value, height = 44 } = {}) =>
+    HStack(
+      { spacing: 10, height, ...fullWidth },
+      lead ?? null,
+      VStack(
+        { align: "leading", spacing: 1, ...fullWidth },
+        text(title, fontSize.body, "semibold"),
+        detail ? secondary(detail, fontSize.caption) : null,
+      ),
+      value === undefined || value === null ? null : text(value, fontSize.body, "semibold", plain),
+    );
+
+  // A short tag in a tinted capsule.
+  const chip = (value, props = {}) =>
+    text(value, fontSize.caption, "semibold", {
+      color: accent.text,
+      background: { color: accent.fill, opacity: 0.18 },
+      padding: { horizontal: 8, vertical: 3 },
+      clip: "capsule",
+      fixedSize: true,
+      ...props,
+    });
+
+  // A horizontal bar filled to `share` (0 to 1), with the rest as the track.
+  const bar = (share, { height = 8 } = {}) =>
+    ZStack(
+      { align: "leading", height, maxWidth: "infinity", clip: "capsule" },
+      Rectangle({ fill: track }),
+      Path({
+        d: [["M", 0, 0], ["L", toShare(share), 0], ["L", toShare(share), 1], ["L", 0, 1], ["Z"]],
+        fill: accent.fill,
+        accentable: true,
+        maxWidth: "infinity",
+        maxHeight: "infinity",
+      }),
+    );
+
+  // A labelled bar: name and value on one line, the bar under them.
+  const barRow = (name, value, share) =>
+    VStack(
+      { align: "leading", spacing: 4, ...fullWidth },
+      HStack(
+        { spacing: 8, ...fullWidth },
+        text(name, fontSize.body, "semibold"),
+        Spacer({ minLength: 4 }),
+        secondary(value, fontSize.body, plain),
+      ),
+      bar(share),
+    );
+
+  // Rings inside each other, one per share, from the outside in.
+  const rings = (diameter, shares, center) => {
+    const lineWidth = Math.round(diameter * 0.11);
+    return ZStack(
+      { width: diameter, height: diameter },
+      shares.map((share, index) => ring(diameter - index * 2 * (lineWidth + 2), share)),
+      center ?? null,
+    );
+  };
+
+  // A smooth line over values, with a soft fill under it.
+  const curve = (values, { height } = {}) =>
+    Chart({
+      type: "line",
+      data: values,
+      color: accent.fill,
+      smooth: true,
+      lineWidth: 3,
+      fill: { from: 0.3, to: 0 },
+      ...(height ? { height } : {}),
+      maxWidth: "infinity",
+    });
+
+  // A live clock that the iPhone moves on its own. With `start`, a count from start to end.
+  const timer = (end, { start, size = fontSize.hero } = {}) =>
+    Text(start === undefined ? { date: end, style: "timer" } : { timerInterval: [start, end] }, {
+      font: size,
+      weight: "bold",
+      color: accent.text,
+      accentable: true,
+      ...plain,
+    });
+
+  // A quiet panel for grouped content.
+  const panel = (props, ...children) =>
+    VStack(
+      {
+        align: "leading",
+        spacing: 4,
+        padding: 10,
+        background: { color: palette.label, opacity: 0.06 },
+        cornerRadius: 12,
+        ...fullWidth,
+        ...props,
+      },
+      children,
+    );
+
+  // What to show when there is nothing to show: an icon, a line and an optional note.
+  const empty = (name, title, note) =>
+    VStack(
+      { spacing: 6, ...stretch },
+      Icon(name, { font: fontSize.number, style: "fill", color: palette.tertiaryLabel }),
+      text(title, fontSize.body, "semibold", { textAlign: "center", lineLimit: 2 }),
+      note ? secondary(note, fontSize.caption, { textAlign: "center", lineLimit: 2 }) : null,
+    );
+
+  // A second action: an outlined capsule with a title and an optional icon.
+  const quietButton = (action, { icon: name, title, label, args } = {}) =>
+    Button(
+      { action, ...(args ? { args } : {}) },
+      HStack(
+        { spacing: 6, height: 32, padding: { horizontal: 12 }, border: outline, clip: "capsule" },
+        name ? Icon(name, { font: fontSize.caption, weight: "semibold", label }) : null,
+        title ? text(title, fontSize.caption, "semibold") : null,
+      ),
+    );
+
+  // The same capsule as a link that opens a web address.
+  const linkButton = (url, title, { icon: name } = {}) =>
+    Link(
+      url,
+      HStack(
+        { spacing: 6, height: 32, padding: { horizontal: 12 }, border: outline, clip: "capsule" },
+        name ? Icon(name, { font: fontSize.caption, weight: "semibold" }) : null,
+        text(title, fontSize.caption, "semibold"),
+      ),
+    );
+
+  // Tabs: one capsule per option; the selected one is filled. Each tap calls
+  // `action` with { value }.
+  const tabs = (options, selected, action) =>
+    HStack(
+      { spacing: 4, ...fullWidth },
+      options.map(([value, title]) =>
+        Button(
+          { action, args: { value } },
+          text(title, fontSize.caption, "semibold", {
+            color: value === selected ? palette.background : palette.secondaryLabel,
+            background:
+              value === selected ? palette.label : { color: palette.label, opacity: 0.06 },
+            height: 28,
+            padding: { horizontal: 10 },
+            clip: "capsule",
+          }),
+        ),
+      ),
+    );
+
+  return {
+    accent,
+    track,
+    root,
+    text,
+    secondary,
+    tertiary,
+    hero,
+    ring,
+    columns,
+    primaryButton,
+    iconButton,
+    icon,
+    gap,
+    space,
+    rowsThatFit,
+    header,
+    badge,
+    letter,
+    row,
+    chip,
+    bar,
+    barRow,
+    rings,
+    curve,
+    timer,
+    panel,
+    empty,
+    quietButton,
+    linkButton,
+    tabs,
+  };
+}
+// End of design system.
+
+// CI Status Light: did the latest GitHub Actions run on a public repo's branch pass, fail or is it
+// still running. The lamp takes the colour of the result.
+
+const REPO = "nodejs/node"; // a public repo, owner/name
+const BRANCH = "main";
+
+const RUNS_URL = `https://api.github.com/repos/${REPO}/actions/runs?branch=${encodeURIComponent(BRANCH)}&per_page=10&exclude_pull_requests=true`;
+const REPO_NAME = REPO.split("/")[1] || REPO;
+const MINUTE = 60000;
+
+// Each result: its look (an accent), its icon and its word.
+const RESULTS = {
+  pass: { ui: designSystem("green"), icon: "check", word: "Passed" },
+  fail: { ui: designSystem("red"), icon: "x", word: "Failed" },
+  run: { ui: designSystem("orange"), icon: "play", word: "Running" },
+  stop: { ui: designSystem("blue"), icon: "minus", word: "Stopped" },
+};
+const STOP_WORDS = {
+  cancelled: "Cancelled",
+  skipped: "Skipped",
+  neutral: "Neutral",
+  action_required: "Needs action",
+  stale: "Stale",
+};
+const FAILURES = new Set(["failure", "timed_out", "startup_failure"]);
+const neutral = designSystem("blue");
+
+function resultOf(run) {
+  if (run.status !== "completed") return "run";
+  if (run.conclusion === "success") return "pass";
+  return FAILURES.has(run.conclusion) ? "fail" : "stop";
+}
+
+const timeOf = value => {
+  const ms = Date.parse(value ?? "");
+  return Number.isNaN(ms) ? 0 : ms;
+};
+
+// "4m", "3h", "2d".
+function span(ms) {
+  const minutes = Math.max(0, Math.round(ms / MINUTE));
+  if (minutes < 60) return `${minutes}m`;
+  if (minutes < 48 * 60) return `${Math.round(minutes / 60)}h`;
+  return `${Math.round(minutes / 1440)}d`;
+}
+
+function readRun(run) {
+  const result = resultOf(run);
+  return {
+    result,
+    word: result === "stop" ? (STOP_WORDS[run.conclusion] ?? "Stopped") : RESULTS[result].word,
+    name: String(run.name || "Workflow").slice(0, 60),
+    title: String(run.display_title || "").slice(0, 140),
+    number: Number(run.run_number) || 0,
+    event: String(run.event || ""),
+    commit: String(run.head_sha || "").slice(0, 7),
+    start: timeOf(run.run_started_at || run.created_at),
+    end: timeOf(run.updated_at),
+    url: /^https:\/\/github\.com\/[^\s\\]*$/.test(run.html_url ?? "")
+      ? run.html_url
+      : `https://github.com/${REPO}/actions`,
+  };
+}
+
+const lookOf = run => RESULTS[run.result];
+const ago = (ctx, run) =>
+  run.result === "run"
+    ? `started ${span(ctx.now - run.start)} ago`
+    : `${span(ctx.now - run.end)} ago`;
+
+// The lamp: a ring in the result's colour with its icon. Running shows a part ring.
+const lamp = (run, diameter) =>
+  Link(
+    run.url,
+    lookOf(run).ui.ring(
+      diameter,
+      run.result === "run" ? 0.3 : 1,
+      Icon(lookOf(run).icon, {
+        font: diameter >= 100 ? 40 : 24,
+        weight: "bold",
+        color: lookOf(run).ui.accent.text,
+        label: run.word,
+      }),
+    ),
+  );
+
+const verdict = (run, size) =>
+  lookOf(run).ui.text(run.word, size, "bold", {
+    color: lookOf(run).ui.accent.text,
+    contentTransition: "interpolate",
+    accentable: true,
+    minScale: 0.7,
+  });
+
+// While running: a clock the iPhone moves itself. Otherwise how long ago it ended.
+const timing = (ctx, run) =>
+  run.result === "run"
+    ? HStack(
+        { spacing: 4, ...fullWidth },
+        neutral.secondary("Running for"),
+        Text(
+          { date: run.start, style: "timer" },
+          { font: fontSize.body, color: palette.secondaryLabel, ...plain },
+        ),
+      )
+    : neutral.secondary(ago(ctx, run));
+
+const refreshButton = () =>
+  neutral.iconButton("refresh", { icon: "arrow-clockwise", label: "Refresh" });
+
+// The last runs, oldest first, the newest in full colour.
+function history(ctx, run) {
+  const results = [...ctx.state.history].reverse();
+  const ui = lookOf(run).ui;
+  const passed = results.filter(result => result === "pass").length;
+  const failed = results.filter(result => result === "fail").length;
+  return VStack(
+    { align: "leading", spacing: 8, ...fullWidth },
+    HStack(
+      { spacing: 8, ...fullWidth },
+      ui.text("Last runs", fontSize.title, "semibold", fullWidth),
+      ui.secondary(
+        failed ? `${passed} passed, ${failed} failed` : `${passed} passed`,
+        fontSize.body,
+        plain,
+      ),
+    ),
+    HStack(
+      { spacing: 0, ...fullWidth },
+      results.map((result, index) => [
+        index > 0 ? ui.space(2) : null,
+        ui.badge(RESULTS[result].icon, RESULTS[result].word, {
+          size: 26,
+          done: index !== results.length - 1,
+        }),
+      ]),
+    ),
+  );
+}
+
+const fact = (label, value) =>
+  VStack(
+    { align: "leading", spacing: 2, ...fullWidth },
+    neutral.secondary(label),
+    neutral.text(value, fontSize.title, "semibold", { minScale: 0.8 }),
+  );
+
+function facts(ctx, run) {
+  const took = span((run.result === "run" ? ctx.now : run.end) - run.start);
+  return Grid(
+    { hSpacing: 16, vSpacing: 12 },
+    GridRow(fact("Run", `#${run.number}`), fact("Commit", run.commit || "–")),
+    GridRow(
+      fact("Trigger", run.event || "–"),
+      fact(run.result === "run" ? "Running" : "Took", took),
+    ),
+  );
+}
+
+function renderEmpty(ctx) {
+  return ZStack(
+    { ...neutral.root, align: "topTrailing" },
+    neutral.empty(
+      "git-branch",
+      ctx.loadError ? "No runs now" : REPO_NAME,
+      ctx.loadError ? "GitHub didn't answer" : `No runs yet on ${BRANCH}`,
+    ),
+    ctx.family === "small" ? null : refreshButton(),
+  );
+}
+
+function renderSmall(ctx, run) {
+  return VStack(
+    { ...lookOf(run).ui.root, align: "leading", spacing: 0 },
+    HStack(
+      { spacing: 8, align: "top", ...fullWidth },
+      lamp(run, 56),
+      neutral.space(),
+      refreshButton(),
+    ),
+    neutral.space(8),
+    verdict(run, fontSize.number),
+    neutral.secondary(
+      `${REPO_NAME}, ${span(ctx.now - (run.result === "run" ? run.start : run.end))}`,
+    ),
+  );
+}
+
+function renderMedium(ctx, run) {
+  return ZStack(
+    { ...lookOf(run).ui.root, align: "topTrailing" },
+    HStack(
+      { spacing: 16, ...stretch },
+      lamp(run, 106),
+      VStack(
+        { align: "leading", spacing: 2, ...fullWidth },
+        neutral.secondary(`${REPO_NAME}, ${BRANCH}`, fontSize.body, { padding: { trailing: 44 } }),
+        verdict(run, fontSize.hero),
+        neutral.text(run.name, fontSize.body, "semibold", { lineLimit: 2, padding: { top: 4 } }),
+        timing(ctx, run),
+      ),
+    ),
+    refreshButton(),
+  );
+}
+
+function renderLarge(ctx, run) {
+  const extraLarge = ctx.family === "extraLarge";
+  return VStack(
+    { ...lookOf(run).ui.root, align: "leading", spacing: 0 },
+    HStack(
+      { spacing: 16, ...fullWidth },
+      lamp(run, extraLarge ? 128 : 104),
+      VStack(
+        { align: "leading", spacing: 2, ...fullWidth },
+        neutral.secondary(`${REPO_NAME}, ${BRANCH}`),
+        verdict(run, fontSize.hero),
+        timing(ctx, run),
+      ),
+      VStack({ spacing: 0, maxHeight: "infinity" }, refreshButton(), neutral.space()),
+    ),
+    neutral.space(16),
+    VStack(
+      { align: "leading", spacing: 4, ...fullWidth },
+      neutral.text(run.name, fontSize.title, "semibold", { minScale: 0.8 }),
+      neutral.secondary(run.title || "No commit title", fontSize.body, { lineLimit: 2 }),
+    ),
+    neutral.space(16),
+    extraLarge ? [facts(ctx, run), neutral.space(16)] : null,
+    history(ctx, run),
+    neutral.space(16),
+    neutral.linkButton(run.url, "Open run", { icon: "arrow-square-out" }),
+  );
+}
+
+widget = {
+  layout: 2,
+  initialState: { run: null, history: [] },
+  refreshMinutes: 15,
+
+  async load(ctx) {
+    const response = await fetch(RUNS_URL);
+    if (!response.ok) throw new Error(`GitHub answered ${response.status}`);
+    const runs = (await response.json())?.workflow_runs;
+    if (!Array.isArray(runs)) throw new Error("No list of workflow runs");
+    ctx.state.run = runs[0] ? readRun(runs[0]) : null;
+    ctx.state.history = runs.slice(0, 10).map(resultOf);
+  },
+
+  actions: {
+    async refresh(ctx) {
+      await widget.load(ctx);
+    },
+  },
+
+  render(ctx) {
+    const run = ctx.state.run;
+    if (!run) return renderEmpty(ctx);
+    if (ctx.family === "small") return renderSmall(ctx, run);
+    if (ctx.family === "medium") return renderMedium(ctx, run);
+    return renderLarge(ctx, run);
+  },
+
+  lockScreen: {
+    circular: ctx => {
+      const run = ctx.state.run;
+      return VStack(
+        { spacing: 2 },
+        Icon(run ? lookOf(run).icon : "git-branch", {
+          font: 20,
+          weight: "bold",
+          label: run?.word ?? "No runs",
+        }),
+        Text(run ? run.word : "CI", { font: 13, weight: "semibold", lineLimit: 1, minScale: 0.6 }),
+      );
+    },
+    rectangular: ctx => {
+      const run = ctx.state.run;
+      return VStack(
+        { align: "leading", spacing: 0, ...fullWidth },
+        Text(`${REPO_NAME} CI`, { font: 15, weight: "semibold", lineLimit: 1, minScale: 0.6 }),
+        Text(run ? `${run.word}, ${run.name}` : "No runs yet", {
+          font: 15,
+          lineLimit: 1,
+          minScale: 0.6,
+        }),
+        Text(run ? ago(ctx, run) : BRANCH, {
+          font: 15,
+          color: "secondary",
+          lineLimit: 1,
+          minScale: 0.6,
+        }),
+      );
+    },
+    inline: ctx =>
+      Text(`${REPO_NAME} CI ${ctx.state.run ? ctx.state.run.word.toLowerCase() : "waiting"}`, {
+        lineLimit: 1,
+        minScale: 0.6,
+      }),
+  },
+};

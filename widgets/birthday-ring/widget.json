@@ -1,0 +1,24 @@
+{
+  "name": "Birthday Ring",
+  "prompt": "My age to two decimals and a ring that fills toward my next birthday. A tap on the ring switches between age, days lived and days to go. The birth date is a constant in the code.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Your age to two decimals inside a ring that fills from one birthday to the next.",
+    "tags": ["birthday", "countdown"],
+    "sizes": {
+      "small": "The ring with your age. A tap turns to days lived, then days to go.",
+      "medium": "Adds the other two numbers and the date you turn a year older.",
+      "large": "Adds the next birthday, tabs for the three views and a short table.",
+      "extraLarge": "Adds every day of this year of life as a dot.",
+      "lockScreen": "Days to go in a gauge, over a bar, or in one line."
+    },
+    "setup": [
+      { "name": "BIRTH", "default": "1990-06-15", "about": "Your birth date as year-month-day." }
+    ],
+    "data": "Nothing leaves your iPhone. The birth date lives in the widget's code."
+  }
+}

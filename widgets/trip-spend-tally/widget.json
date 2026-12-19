@@ -1,0 +1,36 @@
+{
+  "name": "Trip Spend Tally",
+  "prompt": "Tap in costs on a trip with preset amount buttons and Undo; shows the total against the trip budget and the spend per day. The budget, currency and trip length are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Tap in what you spend on a trip and see the total against your budget, day by day. It turns red when you go over.",
+    "tags": ["travel", "money"],
+    "sizes": {
+      "small": "The total against the budget, with Undo and one amount button.",
+      "medium": "A ring of the budget, the day of the trip, spend per day and two amount buttons.",
+      "large": "Adds what is left or over, and all three amounts.",
+      "extraLarge": "Adds the pace for the whole trip and what is left to spend each day.",
+      "lockScreen": "The total in a gauge, over a bar, or in one line.",
+      "controlCenter": "Adds the middle amount."
+    },
+    "setup": [
+      { "name": "BUDGET", "default": "1200", "about": "The trip's budget." },
+      {
+        "name": "CURRENCY",
+        "default": "GBP",
+        "about": "The budget's currency, as an ISO code like EUR or USD."
+      },
+      {
+        "name": "DAYS",
+        "default": "7",
+        "about": "The trip's length in days. It starts at the first tap."
+      },
+      { "name": "PRESETS", "default": "5, 20, 50", "about": "The amounts on the buttons." }
+    ],
+    "data": "Nothing leaves your iPhone. Amounts stay in the widget's own state, and amounts are hidden when the iPhone is locked."
+  }
+}

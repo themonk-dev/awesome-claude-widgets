@@ -1,0 +1,117 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "list_records_for_table": {
+      "records": [
+        {
+          "id": "recA1b2C3d4E5f6G7",
+          "createdTime": "2026-12-18T09:12:00.000Z",
+          "fields": {
+            "Name": "Harbour Bakery",
+            "Company": "Harbour Bakery Ltd",
+            "Stage": "New",
+            "Created": "2026-12-18T09:12:00.000Z"
+          }
+        },
+        {
+          "id": "recB2c3D4e5F6g7H8",
+          "createdTime": "2026-12-18T08:41:00.000Z",
+          "fields": {
+            "Name": "Office move quote for 40 desks",
+            "Company": "Northwind Design",
+            "Stage": "Contacted",
+            "Created": "2026-12-18T08:41:00.000Z"
+          }
+        },
+        {
+          "id": "recC3d4E5f6G7h8I9",
+          "createdTime": "2026-12-17T16:20:00.000Z",
+          "fields": {
+            "Name": "Yearly support plan",
+            "Company": "Bluebell Clinics",
+            "Stage": "New",
+            "Created": "2026-12-17T16:20:00.000Z"
+          }
+        },
+        {
+          "id": "recD4e5F6g7H8i9J0",
+          "createdTime": "2026-12-17T11:05:00.000Z",
+          "fields": {
+            "Name": "Website refresh",
+            "Company": "Example Florists",
+            "Stage": {
+              "id": "selA1",
+              "name": "Qualified",
+              "color": "greenBright"
+            },
+            "Created": "2026-12-17T11:05:00.000Z"
+          }
+        },
+        {
+          "id": "recE5f6G7h8I9j0K1",
+          "createdTime": "2026-12-16T14:48:00.000Z",
+          "fields": {
+            "Name": "Catering for the spring conference in three cities, with dietary options for 300 guests",
+            "Company": "Contoso Events",
+            "Stage": "New",
+            "Created": "2026-12-16T14:48:00.000Z"
+          }
+        },
+        {
+          "id": "recF6g7H8i9J0k1L2",
+          "createdTime": "2026-12-15T10:30:00.000Z",
+          "fields": {
+            "Name": "Fleet tracking pilot",
+            "Company": "Fabrikam Logistics",
+            "Stage": "Contacted",
+            "Created": "2026-12-15T10:30:00.000Z"
+          }
+        },
+        {
+          "id": "recG7h8I9j0K1l2M3",
+          "createdTime": "2026-12-14T09:00:00.000Z",
+          "fields": {
+            "Name": "Team training day",
+            "Stage": "New",
+            "Created": "2026-12-14T09:00:00.000Z"
+          }
+        },
+        {
+          "id": "recH8i9J0k1L2m3N4",
+          "createdTime": "2026-12-12T13:15:00.000Z",
+          "fields": {
+            "Name": "Packaging redesign",
+            "Company": "Tailspin Toys",
+            "Stage": "Lost",
+            "Created": "2026-12-12T13:15:00.000Z"
+          }
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Morning",
+      "taps": []
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "Empty table",
+      "taps": [],
+      "connector": {
+        "list_records_for_table": {
+          "records": []
+        }
+      }
+    }
+  ]
+}

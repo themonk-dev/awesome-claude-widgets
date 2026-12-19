@@ -1,0 +1,33 @@
+{
+  "name": "Arriving Today",
+  "prompt": "The parcels due today from my shipping mails, each with its carrier and delivery window, found each morning by a scheduled task that reads Gmail. A tap on a parcel opens its mail; Got it hides it for today, with Undo.",
+  "hosts": ["mail.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each morning",
+      "cron": "45 6 * * *",
+      "when": "every morning at about 7",
+      "reads": ["Gmail"],
+      "most": { "parcels": 8 }
+    },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Parcels due today from your shipping mails, with the carrier and delivery window of each.",
+    "tags": ["shopping", "mail"],
+    "sizes": {
+      "small": "The first parcel still to come, with Got it and Undo.",
+      "medium": "The parcels still to come, each with Got it.",
+      "large": "The count with a dot per parcel, then the list.",
+      "extraLarge": "Adds a count by carrier.",
+      "lockScreen": "A gauge of parcels in, the count and first window, or one line."
+    },
+    "setup": [{ "name": "MAX_PARCELS", "default": "8", "about": "Most parcels the widget shows." }],
+    "data": "A scheduled task reads your shipping mails in Gmail each morning and writes the list. The widget only reads it. Got it stays on your iPhone and changes nothing in your mail."
+  }
+}

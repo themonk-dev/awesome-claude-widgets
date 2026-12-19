@@ -1,0 +1,71 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Bin day, none out",
+      "taps": []
+    },
+    {
+      "name": "Food waste out",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Food waste"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All out",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Food waste"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Recycling"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Rubbish"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Taken back",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Recycling"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Recycling"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Day after bin day",
+      "taps": [],
+      "now": "2026-12-19T10:00:00"
+    },
+    {
+      "name": "Next bin day",
+      "taps": [],
+      "now": "2026-12-25T07:00:00"
+    }
+  ]
+}

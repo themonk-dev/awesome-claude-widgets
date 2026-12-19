@@ -1,0 +1,28 @@
+{
+  "name": "Saved Places Go",
+  "prompt": "Home, Work and Gym, set as constants, with distance and direction from where I am, like 2.1 km NE. A tap on a place opens directions in Apple Maps; a toggle picks walk, drive or transit.",
+  "hosts": ["maps.apple.com"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "How far your saved places are and which way, with directions a tap away.",
+    "tags": ["maps", "travel"],
+    "sizes": {
+      "small": "The nearest place, its distance and the way, with a link for directions.",
+      "medium": "Each place with distance and an arrow toward it, and the travel modes.",
+      "large": "Walk, Drive and Transit tabs, and each place as a link to directions.",
+      "extraLarge": "Adds a compass with your places as dots, north at the top."
+    },
+    "setup": [
+      {
+        "name": "PLACES",
+        "default": "Home, Work and Gym in London",
+        "about": "Your places, each with a name, an icon, a latitude and a longitude."
+      },
+      { "name": "HERE_METERS", "default": "50", "about": "Closer than this counts as being there." }
+    ],
+    "data": "Reads your location on your iPhone and works out distances there. Nothing is sent until you tap a place, which opens maps.apple.com with that place."
+  }
+}

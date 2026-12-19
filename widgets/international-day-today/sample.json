@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Next",
+      "taps": ["next"]
+    },
+    {
+      "name": "Three on",
+      "taps": ["next", "next", "next"]
+    },
+    {
+      "name": "Back to today",
+      "taps": ["next", "next", "back"]
+    },
+    {
+      "name": "Women's Day",
+      "taps": [],
+      "now": "2027-03-08T09:40:00"
+    }
+  ]
+}

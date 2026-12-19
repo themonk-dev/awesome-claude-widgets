@@ -1,0 +1,41 @@
+{
+  "name": "ClickUp Due Today",
+  "prompt": "My ClickUp tasks due today, the late ones first, each with when it is due and its list. Done on each row sets the task to its closed status; a tap on a task opens it in ClickUp; a refresh button loads again. Connector: ClickUp.",
+  "hosts": ["app.clickup.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "ClickUp",
+    "tools": ["clickup_get_user", "clickup_filter_tasks", "clickup_update_task"]
+  },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 120 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Your ClickUp tasks due today, late ones first, with Done on each row and a tap to open the task.",
+    "tags": ["tasks", "work"],
+    "sizes": {
+      "small": "How many are due and the first task, with Done.",
+      "medium": "Two tasks at a time with Done, and Refresh.",
+      "large": "More rows, each with when it is due and its list.",
+      "extraLarge": "Adds counts of late tasks and tasks due today.",
+      "lockScreen": "The count, how many are late and the first task, or one line."
+    },
+    "setup": [
+      {
+        "name": "DONE_STATUS",
+        "default": "complete",
+        "about": "The status Done sets. Some lists use closed or done."
+      },
+      { "name": "KEEP", "default": "20", "about": "Tasks one load reads." },
+      {
+        "name": "STALE_DAYS",
+        "default": "14",
+        "about": "Tasks later than this many days move to the end."
+      },
+      { "name": "EVERY", "default": "120", "about": "Minutes between loads." }
+    ],
+    "data": "Reads your open tasks due by tonight through the ClickUp connector, and sets a task's status when you tap Done. Links open app.clickup.com."
+  }
+}

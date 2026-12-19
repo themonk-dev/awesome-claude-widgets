@@ -1,0 +1,16 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New grid", "taps": [] },
+    { "name": "A wrong try", "taps": [["answer", { "value": 90 }]] },
+    {
+      "name": "First cell filled",
+      "taps": [
+        ["answer", { "value": 90 }],
+        ["answer", { "value": 81 }]
+      ]
+    },
+    { "name": "Started again", "taps": [["answer", { "value": 81 }], "reset"] }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New board", "taps": [] },
+    {
+      "name": "Ate the first dot",
+      "taps": [
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }]
+      ]
+    },
+    {
+      "name": "Hit the wall",
+      "taps": [
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }],
+        ["move", { "direction": "right" }]
+      ]
+    },
+    {
+      "name": "Turned and restarted",
+      "taps": [["turn", { "to": "left" }], ["turn", { "to": "ahead" }], "newGame"]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Trello Due This Week",
+  "prompt": "The Trello cards due in the next 7 days on my boards, nearest first, each with when it's due and its board, and a red clock once it's late. A tap on a card opens it in Trello, and a refresh button loads again. Connector: Trello.",
+  "hosts": ["trello.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Trello", "tools": ["trelloSearch"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Your Trello cards due this week, nearest first, with the late ones marked in red.",
+    "tags": ["to-do", "work"],
+    "sizes": {
+      "small": "The count, then one card a page with when it's due.",
+      "medium": "The count with a refresh button, then the cards with when they're due.",
+      "large": "The count and how many are late, then each card with its board.",
+      "extraLarge": "Adds how many cards are due on each of the next 7 days.",
+      "lockScreen": "The count, the next card and when, or one line."
+    },
+    "setup": [
+      {
+        "name": "QUERY",
+        "default": "due:week is:open",
+        "about": "The Trello search. Add @me for your own cards only."
+      },
+      { "name": "MOST_CARDS", "default": "20", "about": "How many cards one load reads." }
+    ],
+    "data": "Searches your Trello boards through the Trello connector once an hour. Only each card's title, due time, board and link are kept. Links open trello.com."
+  }
+}

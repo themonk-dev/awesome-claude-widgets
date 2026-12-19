@@ -1,0 +1,32 @@
+{
+  "name": "Cleveland Art Shuffle",
+  "prompt": "A random open-access artwork from the Cleveland Museum of Art with its picture, title, artist and date. Another loads a new one, and a tap on the picture or title opens the artwork's page.",
+  "hosts": [
+    "openaccess-api.clevelandart.org",
+    "openaccess-cdn.clevelandart.org",
+    "clevelandart.org",
+    "www.clevelandart.org"
+  ],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 240 }],
+  "about": {
+    "summary": "A random open-access artwork from the Cleveland Museum of Art, with its title, artist and date.",
+    "tags": ["art", "museum"],
+    "sizes": {
+      "small": "The picture, its type and date, and a shuffle button.",
+      "medium": "The picture beside its title and artist.",
+      "large": "A bigger picture, title, artist, and Another and View buttons.",
+      "extraLarge": "Adds type, date, culture and technique."
+    },
+    "setup": [
+      {
+        "name": "ONLY_TYPE",
+        "default": "empty, all kinds",
+        "about": "Limit the shuffle to one kind of work, such as Painting or Print."
+      }
+    ],
+    "data": "Reads the museum's open-access API with no key, every 4 hours or when you tap Another. Pictures come from the museum's image server. Nothing is sent about you."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New game", "taps": [] },
+    {
+      "name": "Guess ready",
+      "taps": [
+        ["add", { "color": 0 }],
+        ["add", { "color": 1 }],
+        ["add", { "color": 2 }],
+        ["add", { "color": 3 }]
+      ]
+    },
+    {
+      "name": "After 2 tries",
+      "taps": [
+        ["add", { "color": 0 }],
+        ["add", { "color": 1 }],
+        ["add", { "color": 2 }],
+        ["add", { "color": 3 }],
+        "check",
+        ["add", { "color": 4 }],
+        ["add", { "color": 5 }],
+        ["add", { "color": 0 }],
+        "back",
+        ["add", { "color": 1 }]
+      ]
+    },
+    {
+      "name": "Out of tries",
+      "taps": [
+        ["add", { "color": 0 }],
+        ["add", { "color": 0 }],
+        ["add", { "color": 0 }],
+        ["add", { "color": 0 }],
+        "check",
+        ["add", { "color": 1 }],
+        ["add", { "color": 1 }],
+        ["add", { "color": 1 }],
+        ["add", { "color": 1 }],
+        "check",
+        ["add", { "color": 2 }],
+        ["add", { "color": 2 }],
+        ["add", { "color": 2 }],
+        ["add", { "color": 2 }],
+        "check",
+        ["add", { "color": 3 }],
+        ["add", { "color": 3 }],
+        ["add", { "color": 3 }],
+        ["add", { "color": 3 }],
+        "check",
+        ["add", { "color": 4 }],
+        ["add", { "color": 4 }],
+        ["add", { "color": 4 }],
+        ["add", { "color": 4 }],
+        "check",
+        ["add", { "color": 5 }],
+        ["add", { "color": 5 }],
+        ["add", { "color": 5 }],
+        ["add", { "color": 5 }],
+        "check",
+        ["add", { "color": 0 }],
+        ["add", { "color": 1 }],
+        ["add", { "color": 2 }],
+        ["add", { "color": 3 }],
+        "check",
+        ["add", { "color": 3 }],
+        ["add", { "color": 2 }],
+        ["add", { "color": 1 }],
+        ["add", { "color": 0 }],
+        "check"
+      ]
+    }
+  ]
+}

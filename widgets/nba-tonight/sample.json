@@ -1,0 +1,497 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard*": {
+      "leagues": [
+        {
+          "id": "46",
+          "name": "National Basketball Association",
+          "abbreviation": "NBA",
+          "slug": "nba"
+        }
+      ],
+      "day": {
+        "date": "2026-12-18"
+      },
+      "events": [
+        {
+          "id": "401810101",
+          "date": "2026-12-19T00:00Z",
+          "name": "New York Knicks at Boston Celtics",
+          "shortName": "NY @ BOS",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810101/knicks-celtics",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0.0",
+            "period": 4,
+            "type": {
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810101",
+              "date": "2026-12-19T00:00Z",
+              "venue": {
+                "fullName": "TD Garden"
+              },
+              "competitors": [
+                {
+                  "id": "2",
+                  "homeAway": "home",
+                  "winner": true,
+                  "score": "118",
+                  "team": {
+                    "id": "2",
+                    "location": "Boston",
+                    "name": "Celtics",
+                    "displayName": "Boston Celtics",
+                    "shortDisplayName": "Celtics",
+                    "abbreviation": "BOS"
+                  }
+                },
+                {
+                  "id": "18",
+                  "homeAway": "away",
+                  "winner": false,
+                  "score": "112",
+                  "team": {
+                    "id": "18",
+                    "location": "New York",
+                    "name": "Knicks",
+                    "displayName": "New York Knicks",
+                    "shortDisplayName": "Knicks",
+                    "abbreviation": "NY"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "401810102",
+          "date": "2026-12-19T00:30Z",
+          "name": "Miami Heat at Philadelphia 76ers",
+          "shortName": "MIA @ PHI",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810102/heat-76ers",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0.0",
+            "period": 5,
+            "type": {
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final/OT",
+              "shortDetail": "Final/OT"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810102",
+              "date": "2026-12-19T00:30Z",
+              "venue": {
+                "fullName": "Xfinity Mobile Arena"
+              },
+              "competitors": [
+                {
+                  "id": "20",
+                  "homeAway": "home",
+                  "winner": false,
+                  "score": "119",
+                  "team": {
+                    "id": "20",
+                    "location": "Philadelphia",
+                    "name": "76ers",
+                    "displayName": "Philadelphia 76ers",
+                    "shortDisplayName": "76ers",
+                    "abbreviation": "PHI"
+                  }
+                },
+                {
+                  "id": "14",
+                  "homeAway": "away",
+                  "winner": true,
+                  "score": "121",
+                  "team": {
+                    "id": "14",
+                    "location": "Miami",
+                    "name": "Heat",
+                    "displayName": "Miami Heat",
+                    "shortDisplayName": "Heat",
+                    "abbreviation": "MIA"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "401810103",
+          "date": "2026-12-19T01:00Z",
+          "name": "Milwaukee Bucks at Chicago Bulls",
+          "shortName": "MIL @ CHI",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810103/bucks-bulls",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 252.0,
+            "displayClock": "4:12",
+            "period": 3,
+            "type": {
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
+              "completed": false,
+              "description": "In Progress",
+              "detail": "4:12 - 3rd Quarter",
+              "shortDetail": "4:12 - 3rd"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810103",
+              "date": "2026-12-19T01:00Z",
+              "venue": {
+                "fullName": "United Center"
+              },
+              "competitors": [
+                {
+                  "id": "4",
+                  "homeAway": "home",
+                  "score": "81",
+                  "team": {
+                    "id": "4",
+                    "location": "Chicago",
+                    "name": "Bulls",
+                    "displayName": "Chicago Bulls",
+                    "shortDisplayName": "Bulls",
+                    "abbreviation": "CHI"
+                  }
+                },
+                {
+                  "id": "15",
+                  "homeAway": "away",
+                  "score": "78",
+                  "team": {
+                    "id": "15",
+                    "location": "Milwaukee",
+                    "name": "Bucks",
+                    "displayName": "Milwaukee Bucks",
+                    "shortDisplayName": "Bucks",
+                    "abbreviation": "MIL"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "401810104",
+          "date": "2026-12-19T01:30Z",
+          "name": "Dallas Mavericks at Minnesota Timberwolves",
+          "shortName": "DAL @ MIN",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810104/mavericks-timberwolves",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 0.0,
+            "displayClock": "0.0",
+            "period": 2,
+            "type": {
+              "id": "23",
+              "name": "STATUS_HALFTIME",
+              "state": "in",
+              "completed": false,
+              "description": "Halftime",
+              "detail": "Halftime",
+              "shortDetail": "Halftime"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810104",
+              "date": "2026-12-19T01:30Z",
+              "venue": {
+                "fullName": "Target Center"
+              },
+              "competitors": [
+                {
+                  "id": "16",
+                  "homeAway": "home",
+                  "score": "52",
+                  "team": {
+                    "id": "16",
+                    "location": "Minnesota",
+                    "name": "Timberwolves",
+                    "displayName": "Minnesota Timberwolves",
+                    "shortDisplayName": "Timberwolves",
+                    "abbreviation": "MIN"
+                  }
+                },
+                {
+                  "id": "6",
+                  "homeAway": "away",
+                  "score": "55",
+                  "team": {
+                    "id": "6",
+                    "location": "Dallas",
+                    "name": "Mavericks",
+                    "displayName": "Dallas Mavericks",
+                    "shortDisplayName": "Mavericks",
+                    "abbreviation": "DAL"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "401810105",
+          "date": "2026-12-19T03:00Z",
+          "name": "Denver Nuggets at Phoenix Suns",
+          "shortName": "DEN @ PHX",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810105/nuggets-suns",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 720.0,
+            "displayClock": "12:00",
+            "period": 0,
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, December 18th at 10:00 PM EST",
+              "shortDetail": "12/18 - 10:00 PM EST"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810105",
+              "date": "2026-12-19T03:00Z",
+              "venue": {
+                "fullName": "PHX Arena"
+              },
+              "competitors": [
+                {
+                  "id": "21",
+                  "homeAway": "home",
+                  "score": "0",
+                  "team": {
+                    "id": "21",
+                    "location": "Phoenix",
+                    "name": "Suns",
+                    "displayName": "Phoenix Suns",
+                    "shortDisplayName": "Suns",
+                    "abbreviation": "PHX"
+                  }
+                },
+                {
+                  "id": "7",
+                  "homeAway": "away",
+                  "score": "0",
+                  "team": {
+                    "id": "7",
+                    "location": "Denver",
+                    "name": "Nuggets",
+                    "displayName": "Denver Nuggets",
+                    "shortDisplayName": "Nuggets",
+                    "abbreviation": "DEN"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "401810106",
+          "date": "2026-12-19T03:00Z",
+          "name": "Golden State Warriors at Sacramento Kings",
+          "shortName": "GS @ SAC",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810106/warriors-kings",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 720.0,
+            "displayClock": "12:00",
+            "period": 0,
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, December 18th at 10:00 PM EST",
+              "shortDetail": "12/18 - 10:00 PM EST"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810106",
+              "date": "2026-12-19T03:00Z",
+              "venue": {
+                "fullName": "Golden 1 Center"
+              },
+              "competitors": [
+                {
+                  "id": "23",
+                  "homeAway": "home",
+                  "score": "0",
+                  "team": {
+                    "id": "23",
+                    "location": "Sacramento",
+                    "name": "Kings",
+                    "displayName": "Sacramento Kings",
+                    "shortDisplayName": "Kings",
+                    "abbreviation": "SAC"
+                  }
+                },
+                {
+                  "id": "9",
+                  "homeAway": "away",
+                  "score": "0",
+                  "team": {
+                    "id": "9",
+                    "location": "Golden State",
+                    "name": "Warriors",
+                    "displayName": "Golden State Warriors",
+                    "shortDisplayName": "Warriors",
+                    "abbreviation": "GS"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "401810107",
+          "date": "2026-12-19T03:30Z",
+          "name": "Oklahoma City Thunder at Los Angeles Lakers",
+          "shortName": "OKC @ LAL",
+          "links": [
+            {
+              "rel": ["summary", "desktop", "event"],
+              "href": "https://www.espn.com/nba/game/_/gameId/401810107/thunder-lakers",
+              "text": "Gamecast"
+            }
+          ],
+          "status": {
+            "clock": 720.0,
+            "displayClock": "12:00",
+            "period": 0,
+            "type": {
+              "id": "1",
+              "name": "STATUS_SCHEDULED",
+              "state": "pre",
+              "completed": false,
+              "description": "Scheduled",
+              "detail": "Fri, December 18th at 10:30 PM EST",
+              "shortDetail": "12/18 - 10:30 PM EST"
+            }
+          },
+          "competitions": [
+            {
+              "id": "401810107",
+              "date": "2026-12-19T03:30Z",
+              "venue": {
+                "fullName": "Crypto.com Arena"
+              },
+              "competitors": [
+                {
+                  "id": "13",
+                  "homeAway": "home",
+                  "score": "0",
+                  "team": {
+                    "id": "13",
+                    "location": "Los Angeles",
+                    "name": "Lakers",
+                    "displayName": "Los Angeles Lakers",
+                    "shortDisplayName": "Lakers",
+                    "abbreviation": "LAL"
+                  }
+                },
+                {
+                  "id": "25",
+                  "homeAway": "away",
+                  "score": "0",
+                  "team": {
+                    "id": "25",
+                    "location": "Oklahoma City",
+                    "name": "Thunder",
+                    "displayName": "Oklahoma City Thunder",
+                    "shortDisplayName": "Thunder",
+                    "abbreviation": "OKC"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Tonight",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "No games",
+      "replies": {
+        "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard*": {
+          "events": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

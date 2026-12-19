@@ -1,0 +1,32 @@
+{
+  "name": "Reading Progress Ring",
+  "prompt": "A ring of pages read in the current book, with the pages a day needed to finish in time. Buttons add 10 pages and undo the last tap. The book, its pages and the days to finish are constants. Control Center adds 10 pages.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Pages read of your book as a ring, and how many a day you need to finish on time.",
+    "tags": ["reading", "habits"],
+    "sizes": {
+      "small": "Pages read with a small ring, Undo and Plus 10.",
+      "medium": "The ring beside the book, your pace and the buttons.",
+      "large": "Adds the share read and pages by day for the last week.",
+      "extraLarge": "Shows the last 14 days and milestones at each quarter.",
+      "lockScreen": "A gauge of the share read, pages over a bar, or one line.",
+      "controlCenter": "Adds 10 pages."
+    },
+    "setup": [
+      { "name": "BOOK", "default": "Middlemarch", "about": "The book you're reading." },
+      { "name": "PAGES", "default": "800", "about": "Its number of pages." },
+      {
+        "name": "DAYS",
+        "default": "30",
+        "about": "Days to finish it, counted from the first tap."
+      },
+      { "name": "STEP", "default": "10", "about": "Pages one tap adds." }
+    ],
+    "data": "Nothing leaves your iPhone. Taps stay in the widget, and pages by day are kept for 30 days."
+  }
+}

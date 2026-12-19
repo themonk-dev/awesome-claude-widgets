@@ -1,0 +1,87 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "location": {
+    "latitude": 51.507,
+    "longitude": -0.128,
+    "place": {
+      "name": "Soho",
+      "city": "London"
+    }
+  },
+  "replies": {
+    "https://air-quality-api.open-meteo.com/v1/air-quality*": {
+      "latitude": 51.5,
+      "longitude": -0.12,
+      "generationtime_ms": 0.4,
+      "utc_offset_seconds": 0,
+      "timezone": "Europe/London",
+      "timezone_abbreviation": "GMT",
+      "elevation": 23,
+      "current_units": {
+        "time": "unixtime",
+        "interval": "seconds",
+        "european_aqi": "EAQI",
+        "european_aqi_pm2_5": "EAQI",
+        "european_aqi_pm10": "EAQI",
+        "european_aqi_nitrogen_dioxide": "EAQI",
+        "european_aqi_ozone": "EAQI",
+        "european_aqi_sulphur_dioxide": "EAQI",
+        "pm2_5": "μg/m³",
+        "pm10": "μg/m³",
+        "nitrogen_dioxide": "μg/m³",
+        "ozone": "μg/m³",
+        "sulphur_dioxide": "μg/m³"
+      },
+      "current": {
+        "time": 1797586200,
+        "interval": 3600,
+        "european_aqi": 32,
+        "european_aqi_pm2_5": 28,
+        "european_aqi_pm10": 17,
+        "european_aqi_nitrogen_dioxide": 32,
+        "european_aqi_ozone": 21,
+        "european_aqi_sulphur_dioxide": 2,
+        "pm2_5": 13.6,
+        "pm10": 18.2,
+        "nitrogen_dioxide": 38.4,
+        "ozone": 41.0,
+        "sulphur_dioxide": 2.1
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "european_aqi": "EAQI"
+      },
+      "hourly": {
+        "time": [
+          1797584400, 1797588000, 1797591600, 1797595200, 1797598800, 1797602400, 1797606000,
+          1797609600, 1797613200, 1797616800, 1797620400, 1797624000, 1797627600
+        ],
+        "european_aqi": [32, 34, 36, 35, 33, 30, 28, 31, 36, 42, 45, 41, 37]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Gauge now",
+      "taps": []
+    },
+    {
+      "name": "Next 12 hours",
+      "taps": ["toggle"]
+    },
+    {
+      "name": "Back to the gauge",
+      "taps": ["toggle", "toggle"]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Sales Today",
+  "prompt": "Today's Shopify sales and orders, a chart by hour, and the orders still to fulfil. Today and Week buttons switch the period; a tap on the orders to fulfil opens them in Shopify admin. Cancelled orders are left out. Connector: Shopify.",
+  "hosts": ["admin.shopify.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Shopify", "tools": ["get-shop-info", "list-orders"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "Today's Shopify sales and orders, a chart by hour or day, and the orders still to fulfil.",
+    "tags": ["sales", "shop"],
+    "sizes": {
+      "small": "Sales today, the order count, and the orders to fulfil.",
+      "medium": "Adds a chart by hour or day, and Today and Week buttons.",
+      "large": "A big total, the period buttons and a labelled chart.",
+      "extraLarge": "Adds the average order, the best hour or day, and orders to fulfil.",
+      "lockScreen": "Sales today, with orders and how many to fulfil, or one line."
+    },
+    "setup": [
+      {
+        "name": "MAX_ORDERS",
+        "default": "250",
+        "about": "Orders of the last 7 days read per load. With more, totals show a plus."
+      }
+    ],
+    "data": "Reads your store's address and currency once, then the last 7 days of orders and the open ones through the Shopify connector about every 30 minutes. Nothing is sent anywhere else. The tool shapes follow the Shopify Admin API and need a check against the real connector."
+  }
+}

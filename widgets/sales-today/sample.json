@@ -1,0 +1,309 @@
+{
+  "now": "2026-12-18T15:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get-shop-info": {
+      "data": {
+        "shop": {
+          "name": "Example Tea Co",
+          "myshopifyDomain": "example-tea-co.myshopify.com",
+          "currencyCode": "GBP",
+          "ianaTimezone": "Europe/London"
+        }
+      }
+    },
+    "list-orders {\"query\":\"fulfillment_status:unshipped status:open\",\"first\":50,\"sortKey\":\"CREATED_AT\",\"reverse\":true}": {
+      "data": {
+        "orders": [
+          {
+            "id": "gid://shopify/Order/6001023",
+            "createdAt": "2026-12-18T15:22:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "64.50",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001022",
+            "createdAt": "2026-12-18T14:05:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "28.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001020",
+            "createdAt": "2026-12-18T12:12:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "45.90",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001016",
+            "createdAt": "2026-12-17T19:20:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "PARTIALLY_FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "88.00",
+                "currencyCode": "GBP"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "list-orders": {
+      "data": {
+        "orders": [
+          {
+            "id": "gid://shopify/Order/6001023",
+            "createdAt": "2026-12-18T15:22:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "64.50",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001022",
+            "createdAt": "2026-12-18T14:05:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "28.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001021",
+            "createdAt": "2026-12-18T12:40:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "112.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001020",
+            "createdAt": "2026-12-18T12:12:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "45.90",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001019",
+            "createdAt": "2026-12-18T10:31:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "19.50",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001018",
+            "createdAt": "2026-12-18T09:15:00Z",
+            "cancelledAt": "2026-12-18T09:40:00Z",
+            "displayFinancialStatus": "REFUNDED",
+            "displayFulfillmentStatus": "UNFULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "30.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001017",
+            "createdAt": "2026-12-18T08:48:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "72.25",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001016",
+            "createdAt": "2026-12-17T19:20:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "PARTIALLY_FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "88.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001015",
+            "createdAt": "2026-12-17T11:02:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "54.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001014",
+            "createdAt": "2026-12-16T16:45:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "140.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001013",
+            "createdAt": "2026-12-15T10:10:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "36.40",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001012",
+            "createdAt": "2026-12-14T13:30:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "96.00",
+                "currencyCode": "GBP"
+              }
+            }
+          },
+          {
+            "id": "gid://shopify/Order/6001011",
+            "createdAt": "2026-12-12T17:55:00Z",
+            "cancelledAt": null,
+            "displayFinancialStatus": "PAID",
+            "displayFulfillmentStatus": "FULFILLED",
+            "totalPriceSet": {
+              "shopMoney": {
+                "amount": "61.80",
+                "currencyCode": "GBP"
+              }
+            }
+          }
+        ],
+        "pageInfo": {
+          "hasNextPage": false
+        }
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Today",
+      "taps": []
+    },
+    {
+      "name": "Week",
+      "taps": [
+        [
+          "setPeriod",
+          {
+            "value": "week"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Next morning",
+      "now": "2026-12-19T07:00:00",
+      "taps": []
+    },
+    {
+      "name": "No orders yet",
+      "connector": {
+        "get-shop-info": {
+          "data": {
+            "shop": {
+              "name": "Example Tea Co",
+              "myshopifyDomain": "example-tea-co.myshopify.com",
+              "currencyCode": "GBP",
+              "ianaTimezone": "Europe/London"
+            }
+          }
+        },
+        "list-orders {\"query\":\"fulfillment_status:unshipped status:open\",\"first\":50,\"sortKey\":\"CREATED_AT\",\"reverse\":true}": {
+          "data": {
+            "orders": []
+          }
+        },
+        "list-orders": {
+          "data": {
+            "orders": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

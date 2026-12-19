@@ -1,0 +1,23 @@
+{
+  "name": "Times Table Grid",
+  "prompt": "A times table question with 4 answer buttons. Each right answer fills its cell in a 10 by 10 table, and a wrong one hides. A New grid button starts again. The size of the table is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Times table questions with four answers. Each right answer fills its cell in a 10 by 10 table.",
+    "tags": ["learning", "game", "kids"],
+    "sizes": {
+      "small": "The question and four answers.",
+      "medium": "Adds the table as dots.",
+      "large": "The question, answers in a row, and the table with its numbers.",
+      "extraLarge": "Adds how much of each table is done."
+    },
+    "setup": [
+      { "name": "MAX", "default": "10", "about": "Size of the table. Up to 20 fits large." }
+    ],
+    "data": "Nothing leaves your iPhone. Progress stays in the widget's own state."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Letter Jumble",
+  "prompt": "Claude picks a themed word and mixes up its letters. Tap the letters in order to spell it, Clear takes them back and Hint places the next right letter. Next word asks Claude for a new one; words grow from 5 letters on Monday to 7 at the weekend. A few built-in words cover the first game and times Claude can't answer.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "Spell the themed word hidden in mixed-up letters. Claude picks a new word each round.",
+    "tags": ["game", "words"],
+    "sizes": {
+      "small": "The theme, the jumble in big type and your progress, with Hint or Next word.",
+      "medium": "Theme and clue, the answer slots with Clear and Hint, and the letter tiles.",
+      "large": "Theme, clue, answer slots, letter tiles, Clear and Hint.",
+      "extraLarge": "Adds the words you solved, or how to play before the first one."
+    },
+    "setup": [
+      { "name": "DAILY_ASKS", "default": "30", "about": "Words asked of Claude a day at most." },
+      {
+        "name": "LENGTHS",
+        "default": "7, 5, 5, 6, 6, 7, 7",
+        "about": "Letters per word for each weekday, Sunday first."
+      }
+    ],
+    "data": "Asks Claude for one word at a time from inside the widget. Nothing about you is sent. Your game stays in the widget's own state."
+  }
+}

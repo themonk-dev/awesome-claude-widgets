@@ -1,0 +1,34 @@
+{
+  "now": "2026-12-18T21:10:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Start of the day", "taps": [] },
+    {
+      "name": "Evening log",
+      "taps": [
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 500 }]
+      ]
+    },
+    {
+      "name": "Goal reached",
+      "taps": [
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        ["add", { "steps": 1000 }],
+        "undo"
+      ]
+    }
+  ]
+}

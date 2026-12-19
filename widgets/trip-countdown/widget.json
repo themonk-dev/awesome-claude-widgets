@@ -1,0 +1,32 @@
+{
+  "name": "Trip Countdown",
+  "prompt": "Days to my next trip from Google Calendar, with its name and dates. Tapping it opens the trip event, and a button flips to the next trip. Trips are all-day events of 2 or more days, or events named like a trip. Connector: Google Calendar.",
+  "hosts": ["www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Calendar", "tools": ["list_events"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 180 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Days to your next trip from your calendar, with its name and dates.",
+    "tags": ["travel", "calendar"],
+    "sizes": {
+      "small": "The trip's name, the days to go, its dates and a next arrow.",
+      "medium": "Adds a plane, Refresh and Show next.",
+      "large": "Adds every trip ahead with when it starts and its dates.",
+      "extraLarge": "Adds 8 weeks of dots from this Monday, the trip's days filled.",
+      "lockScreen": "Days to go, the trip with days and dates, or one line."
+    },
+    "setup": [
+      {
+        "name": "WORDS",
+        "default": "trip, travel, flight, holiday, vacation, getaway, weekend away",
+        "about": "Title words that make a short event a trip."
+      },
+      { "name": "AHEAD", "default": "180", "about": "How many days ahead to look." }
+    ],
+    "data": "Reads your events through the Google Calendar connector every 3 hours and just after midnight. It only reads. A trip opens its event in Google Calendar."
+  }
+}

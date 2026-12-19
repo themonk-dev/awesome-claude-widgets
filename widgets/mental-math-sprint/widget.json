@@ -1,0 +1,32 @@
+{
+  "name": "Mental Math Sprint",
+  "prompt": "A quick sum with three answers to tap and a streak. Five right in a row moves you up a level: sums, take-aways, then times tables. A wrong answer shows the right one and starts the streak again. No setup.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [],
+  "about": {
+    "summary": "A quick sum to solve with a tap. Five right in a row moves you up a level, a wrong answer starts again.",
+    "tags": ["game", "learning"],
+    "sizes": {
+      "small": "The sum and two answers, with your streak.",
+      "medium": "Three answers and a ring that fills toward the next level.",
+      "large": "Adds how many you got right and your best streak.",
+      "extraLarge": "Adds your last 10 answers and the three levels."
+    },
+    "setup": [
+      {
+        "name": "LEVEL_UP",
+        "default": "5",
+        "about": "Right answers in a row that take you up a level."
+      },
+      {
+        "name": "LEVELS",
+        "default": "Sums, Take-aways, Times tables",
+        "about": "The level names and what each asks."
+      }
+    ],
+    "data": "Built in. Sums are made in the widget and your score stays in its own state."
+  }
+}

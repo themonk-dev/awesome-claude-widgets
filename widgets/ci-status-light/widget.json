@@ -1,0 +1,25 @@
+{
+  "name": "CI Status Light",
+  "prompt": "Green, red or running for the latest GitHub Actions workflow run on a public repo's branch, with how long ago it ran and the last ten runs. A tap opens the run; a refresh button. The repo and branch are constants.",
+  "hosts": ["api.github.com", "github.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 15 }],
+  "about": {
+    "summary": "Did the latest build pass: one lamp in green, red or orange for the newest GitHub Actions run on a branch.",
+    "tags": ["developer"],
+    "sizes": {
+      "small": "The lamp and the result, with the repo and how long ago.",
+      "medium": "The lamp, the result, the workflow and when it ran or a live clock while running.",
+      "large": "Adds the commit title, the last ten runs and an Open run button.",
+      "extraLarge": "Adds the run number, commit, trigger and how long it took.",
+      "lockScreen": "The result, the repo with the workflow, or one line."
+    },
+    "setup": [
+      { "name": "REPO", "default": "nodejs/node", "about": "A public repo, as owner and name." },
+      { "name": "BRANCH", "default": "main", "about": "The branch to watch." }
+    ],
+    "data": "Reads public workflow runs from the GitHub API every 15 minutes, with no key. Nothing about you is sent."
+  }
+}

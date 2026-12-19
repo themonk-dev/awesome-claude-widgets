@@ -1,0 +1,46 @@
+{
+  "name": "Airtable Newest Rows",
+  "prompt": "The newest rows of one Airtable table, such as sales leads, newest first, each with its name, two fields and when it came in. A tap on a row opens it in Airtable and a refresh button loads again. Loads every 4 hours, as Airtable limits calls. Connector: Airtable.",
+  "hosts": ["airtable.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Airtable", "tools": ["list_records_for_table"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 240 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "What came into one Airtable table lately, newest first, each row one tap from the record.",
+    "tags": ["work", "airtable"],
+    "sizes": {
+      "small": "The newest row with a field and when it came in.",
+      "medium": "The newest rows with a letter badge each, and Refresh.",
+      "large": "How many came in today, then the rows with both fields.",
+      "extraLarge": "Adds the newest rows by day for the last 7 days.",
+      "lockScreen": "New rows today, the newest row, or one line."
+    },
+    "setup": [
+      {
+        "name": "BASE",
+        "default": "a sample base id",
+        "about": "The base id from the table's address in Airtable."
+      },
+      {
+        "name": "TABLE",
+        "default": "a sample table id",
+        "about": "The table id from the same address."
+      },
+      { "name": "NAME", "default": "Leads", "about": "What the table is called on the widget." },
+      { "name": "TITLE", "default": "Name", "about": "The field that leads each row." },
+      { "name": "DETAIL", "default": "Company", "about": "A field shown under the title." },
+      { "name": "TAG", "default": "Stage", "about": "A second field shown under the title." },
+      {
+        "name": "CREATED",
+        "default": "Created",
+        "about": "A created time field to sort by. Set it to null to keep the table's own order."
+      },
+      { "name": "KEEP", "default": "20", "about": "How many rows one load reads." }
+    ],
+    "data": "Reads one table through the Airtable connector, one call every 4 hours or when you tap Refresh. It only reads. If Airtable asks for a tap first, the widget shows Load. A row opens on airtable.com."
+  }
+}

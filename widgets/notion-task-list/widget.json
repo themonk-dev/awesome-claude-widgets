@@ -1,0 +1,35 @@
+{
+  "name": "Notion Task List",
+  "prompt": "Today's open tasks from one saved view of my Notion task database, with Done on each row that ticks the task. A tap on a task opens its page in Notion. Connector: Notion.",
+  "hosts": ["www.notion.so"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Notion", "tools": ["notion-query-data-sources", "notion-update-page"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Today's open tasks from a saved Notion view, late ones marked, with Done on each row.",
+    "tags": ["tasks", "notion"],
+    "sizes": {
+      "small": "How many are open today and the first task, with Done.",
+      "medium": "Two tasks at a time with Done, and Refresh.",
+      "large": "More rows with a Done check on each.",
+      "extraLarge": "Adds counts of late tasks, tasks due today and tasks with no date.",
+      "lockScreen": "The count and the first task, or one line."
+    },
+    "setup": [
+      {
+        "name": "VIEW",
+        "default": "a sample view",
+        "about": "The saved view of your task database, as the Notion connector names it."
+      },
+      { "name": "TITLE_PROPERTY", "default": "Name", "about": "The task's title property." },
+      { "name": "DONE_PROPERTY", "default": "Done", "about": "The checkbox Done ticks." },
+      { "name": "DUE_PROPERTY", "default": "Due", "about": "The due date property." },
+      { "name": "KEEP", "default": "20", "about": "Tasks one load keeps." }
+    ],
+    "data": "Reads one saved view through the Notion connector and ticks a task's Done box when you tap Done. Links open the page in Notion."
+  }
+}

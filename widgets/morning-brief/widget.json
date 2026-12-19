@@ -1,0 +1,43 @@
+{
+  "name": "Morning Brief",
+  "prompt": "Today's meetings from Google Calendar, mails to answer from Gmail and Slack asks in about five short lines, with a one-line summary and the weather, written each morning by a scheduled task. A tap on a line opens that meeting, mail or Slack thread.",
+  "hosts": ["www.google.com", "calendar.google.com", "mail.google.com", "example.slack.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each morning at 7",
+      "cron": "32 6 * * *",
+      "when": "every morning at about 7",
+      "reads": ["Google Calendar", "Gmail", "Slack"],
+      "most": { "lines": 5 }
+    }
+  ],
+  "about": {
+    "summary": "What your morning holds in five short lines: meetings, mails to answer and Slack asks, with the weather.",
+    "tags": ["productivity", "calendar", "mail"],
+    "sizes": {
+      "small": "The summary, then one line a page with its kind.",
+      "medium": "The day and weather, then the lines two at a time.",
+      "large": "The day, the weather, the summary as a headline and all the lines.",
+      "extraLarge": "Adds the day's totals: meetings, mails to answer and Slack asks.",
+      "lockScreen": "How many lines, the summary, or meetings and mails in one line."
+    },
+    "setup": [
+      {
+        "name": "SLACK_HOST",
+        "default": "example.slack.com",
+        "about": "Your Slack workspace's host, as in a message link. Change the matching host in widget.json hosts too."
+      },
+      {
+        "name": "STALE_AFTER",
+        "default": "2",
+        "about": "Days without a new brief before it's marked old."
+      }
+    ],
+    "data": "A scheduled task you set up reads your calendar, mail and Slack each morning and writes only the short lines, counts and weather for the widget. Links open only Google Calendar, Gmail and your Slack."
+  }
+}

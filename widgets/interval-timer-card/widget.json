@@ -1,0 +1,30 @@
+{
+  "name": "Interval Timer Card",
+  "prompt": "Work and rest rounds as a live timer: tap Start to begin, with Skip and Reset. 8 rounds of 40 seconds work and 20 seconds rest; rounds and seconds are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Rounds of work and rest as a live timer, with Start, Skip and Reset right on the widget.",
+    "tags": ["fitness", "timer"],
+    "sizes": {
+      "small": "Work or Rest, the live seconds, the rounds as capsules, and the buttons.",
+      "medium": "Adds the round number and a bar for the part now.",
+      "large": "Adds the rounds and the plan: work, rest and the whole workout.",
+      "extraLarge": "Adds workouts over the last 7 days, or how it works before the first.",
+      "lockScreen": "The live seconds, or the rounds in a gauge.",
+      "controlCenter": "Starts a workout, or skips to the next part."
+    },
+    "setup": [
+      { "name": "ROUNDS", "default": "8", "about": "Rounds in a workout." },
+      { "name": "WORK", "default": "40", "about": "Seconds of work in a round." },
+      { "name": "REST", "default": "20", "about": "Seconds of rest after each round but the last." }
+    ],
+    "data": "Nothing leaves your iPhone. Workouts stay in the widget's own state, and only the last 8 days are kept."
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Portfolio Close Note",
+  "prompt": "A short note each weekday evening on how my tickers moved and why, biggest move first, written by a scheduled task from public prices and news on the web. A tap on a line opens that ticker's news search.",
+  "hosts": ["news.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each weekday evening",
+      "cron": "CRON_TZ=America/New_York 30 17 * * 1-5",
+      "when": "every weekday at about 5:30 pm New York time, after the US close",
+      "reads": [],
+      "most": { "lines": 12 }
+    }
+  ],
+  "about": {
+    "summary": "How each of your tickers moved today and why, in a short note after the US close.",
+    "tags": ["money", "stocks"],
+    "sizes": {
+      "small": "One ticker a page with its move and the reason.",
+      "medium": "The day's tally, then the tickers two at a time.",
+      "large": "The run's note as a headline, then every ticker with its move and reason.",
+      "extraLarge": "Adds the moves as bars from one base line.",
+      "lockScreen": "How many are up, the two biggest moves, or the tally in one line."
+    },
+    "setup": [
+      {
+        "name": "TICKERS",
+        "default": "ACME, NIMBL, KESTR, QUILL, ZEPHR",
+        "about": "Your ticker symbols. Put the same list in the scheduled task. The defaults are made up."
+      },
+      {
+        "name": "STALE_AFTER",
+        "default": "4",
+        "about": "Days without a new note before it's marked old."
+      }
+    ],
+    "data": "A scheduled task reads public prices and news on the web and writes the moves and reasons for the widget. It reads nothing of yours and holds no amounts. Links open a Google News search."
+  }
+}

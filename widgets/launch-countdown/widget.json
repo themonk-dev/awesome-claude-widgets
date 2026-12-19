@@ -1,0 +1,32 @@
+{
+  "name": "Launch Countdown",
+  "prompt": "The next rocket launch with a live countdown to lift-off, the rocket, the mission, the pad and its status, from Launch Library 2. A tap searches the web for the launch; a Next launch button steps to the one after.",
+  "hosts": ["ll.thespacedevs.com", "www.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 60 },
+    { "kind": "poll", "origin": "inferred", "minutes": 60 }
+  ],
+  "about": {
+    "summary": "When the next rocket goes up and from where, with a live countdown in the last two days.",
+    "tags": ["space", "science"],
+    "sizes": {
+      "small": "The countdown and the mission, with Next launch.",
+      "medium": "The rocket, countdown, mission and status beside the pad and lift-off time.",
+      "large": "Adds where it launches from and the next two launches.",
+      "extraLarge": "Adds the launch window and four launches after it.",
+      "lockScreen": "Time to go, the rocket with a live clock, or one line."
+    },
+    "setup": [
+      {
+        "name": "COMPANY",
+        "default": "empty, every company",
+        "about": "Part of a company's name, such as SpaceX, to show only its launches."
+      }
+    ],
+    "data": "Reads public launches from Launch Library 2 by The Space Devs once an hour, with no key. A tap opens a web search for the launch."
+  }
+}

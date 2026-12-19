@@ -1,0 +1,56 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://en.wikipedia.org/api/rest_v1/page/random/summary": {
+      "type": "standard",
+      "title": "Kew_Gardens",
+      "displaytitle": "Kew Gardens",
+      "namespace": {
+        "id": 0,
+        "text": ""
+      },
+      "titles": {
+        "canonical": "Kew_Gardens",
+        "normalized": "Kew Gardens",
+        "display": "Kew Gardens"
+      },
+      "pageid": 100002,
+      "thumbnail": {
+        "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sample_Kew_Palm_House.jpg/320px-Sample_Kew_Palm_House.jpg",
+        "width": 320,
+        "height": 213
+      },
+      "lang": "en",
+      "dir": "ltr",
+      "timestamp": "2026-12-10T08:00:00Z",
+      "description": "Botanic garden in south-west London",
+      "description_source": "local",
+      "content_urls": {
+        "desktop": {
+          "page": "https://en.wikipedia.org/wiki/Kew_Gardens"
+        },
+        "mobile": {
+          "page": "https://en.m.wikipedia.org/wiki/Kew_Gardens"
+        }
+      },
+      "extract": "Kew Gardens is a botanic garden in south-west London. It holds one of the largest collections of living plants in the world. The gardens grew from an exotic garden on a royal estate and became a national botanic garden in 1840. Its Victorian glasshouses include the Palm House and the Temperate House. The site was named a UNESCO World Heritage Site in 2003.",
+      "extract_html": "<p><b>Kew Gardens</b> is a botanic garden in south-west London.</p>"
+    }
+  },
+  "states": [
+    {
+      "name": "First article",
+      "taps": []
+    },
+    {
+      "name": "After Another",
+      "taps": ["another"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

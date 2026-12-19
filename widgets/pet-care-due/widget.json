@@ -1,0 +1,29 @@
+{
+  "name": "Pet Care Due",
+  "prompt": "A pet's care jobs (flea treatment, worming, nail trim, vet check-up) with the days left until each is due, late ones first. Done on a job starts its cycle again; Undo takes back the last Done. The pet's name and jobs are constants.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Which care job for your pet is due next and when, with Done to start its cycle again.",
+    "tags": ["pets", "home"],
+    "sizes": {
+      "small": "The next job and its days left, with Undo and Done.",
+      "medium": "Two jobs a page, each with a bar of time left and Done.",
+      "large": "The next job big, then the jobs four a page.",
+      "extraLarge": "Adds how often each job comes round.",
+      "lockScreen": "A gauge of the next job, the job and when, or one line."
+    },
+    "setup": [
+      { "name": "PET", "default": "Biscuit", "about": "Your pet's name." },
+      {
+        "name": "JOBS",
+        "default": "Flea treatment, worming tablet, nail trim, vet check-up",
+        "about": "Each job's id, name, days between two times and icon."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The days each job was done stay in the widget."
+  }
+}

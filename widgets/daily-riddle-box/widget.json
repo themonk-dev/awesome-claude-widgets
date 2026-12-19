@@ -1,0 +1,27 @@
+{
+  "name": "Daily Riddle Box",
+  "prompt": "Claude writes a fresh riddle each day. A tap shows the answer, then Got it or Missed keeps a score of riddles solved. Harder riddles on weekends. A few built-in riddles cover the first day and days Claude can't answer.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "A new riddle from Claude every day. Guess, show the answer, and keep score of the ones you got.",
+    "tags": ["games", "fun"],
+    "sizes": {
+      "small": "The riddle and Answer, then Got it or Missed.",
+      "medium": "The riddle in bigger type with the buttons and your score.",
+      "large": "Your score in a ring, the riddle on a card and the buttons.",
+      "extraLarge": "Adds earlier riddles, each marked solved or missed."
+    },
+    "setup": [
+      {
+        "name": "HARDER_ON_WEEKENDS",
+        "default": "true",
+        "about": "Asks Claude for a harder riddle on Saturday and Sunday. False keeps the same level every day."
+      }
+    ],
+    "data": "Claude writes the riddle, asked at most twice a day with only your recent answers so it doesn't repeat. Your score stays in the widget."
+  }
+}

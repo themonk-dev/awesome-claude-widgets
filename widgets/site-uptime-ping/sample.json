@@ -1,0 +1,27 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://example.com": "<!doctype html><html><head><title>Example Domain</title></head><body><h1>Example Domain</h1></body></html>"
+  },
+  "states": [
+    {
+      "name": "First check",
+      "taps": []
+    },
+    {
+      "name": "In use",
+      "taps": ["check", "check", "check"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    },
+    {
+      "name": "Down, after three checks",
+      "taps": ["check", "check"],
+      "offline": true
+    }
+  ]
+}

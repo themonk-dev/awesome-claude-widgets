@@ -1,0 +1,26 @@
+{
+  "name": "EMOM Clock",
+  "prompt": "Every minute on the minute: 10 rounds of 1 minute with a live countdown to the next minute. Start and Stop buttons; the round moves on by itself each minute, with no sound. Lock Screen shows the round and countdown, and Control Center starts or stops it.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Every minute on the minute: the round you are on and a live countdown to the next one.",
+    "tags": ["fitness", "timer"],
+    "sizes": {
+      "small": "The round, a live countdown, a mark per round and Start.",
+      "medium": "The round in words, a big countdown, a bar for this minute and Start.",
+      "large": "Adds a mark per round and tiles for rounds, each and in all.",
+      "extraLarge": "Adds workouts done in the last 7 days.",
+      "lockScreen": "The round and countdown, the countdown and round, or one line.",
+      "controlCenter": "Starts or stops the workout."
+    },
+    "setup": [{ "name": "ROUNDS", "default": "10", "about": "Rounds of 1 minute, 1 to 60." }],
+    "data": "Nothing leaves your iPhone. The workout and a week of finished workouts stay in the widget's own state. No sound plays."
+  }
+}

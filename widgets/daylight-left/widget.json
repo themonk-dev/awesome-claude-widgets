@@ -1,0 +1,26 @@
+{
+  "name": "Daylight Left",
+  "prompt": "A live countdown to sunset with golden hour times, for where I am. At night it counts to sunrise, and a tap switches between the two. Times from api.sunrise-sunset.org.",
+  "hosts": ["api.sunrise-sunset.org"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "clock", "origin": "inferred", "every": "second" },
+    { "kind": "clock", "origin": "inferred", "every": 15 },
+    { "kind": "poll", "origin": "inferred", "minutes": 60 }
+  ],
+  "about": {
+    "summary": "A live countdown to sunset, or to sunrise at night, with golden hour times for where you are.",
+    "tags": ["weather", "outdoors"],
+    "sizes": {
+      "small": "The countdown, the sunset time and a ring of the day gone, with a swap button.",
+      "medium": "Adds golden hour and Sunset and Sunrise tabs.",
+      "large": "Adds today's sunrise, golden hours, noon, sunset and dusk, and the day length.",
+      "extraLarge": "Adds tomorrow's times and how much longer or shorter the day gets.",
+      "lockScreen": "The next sun time, a live countdown, or one line."
+    },
+    "setup": [],
+    "data": "Your location, rounded to about a kilometre, goes to api.sunrise-sunset.org for the sun times. Nothing else leaves your iPhone."
+  }
+}

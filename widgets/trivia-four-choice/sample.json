@@ -1,0 +1,136 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://opentdb.com/api.php?amount=20&type=multiple&encode=url3986": {
+      "response_code": 0,
+      "results": [
+        {
+          "type": "multiple",
+          "difficulty": "easy",
+          "category": "General%20Knowledge",
+          "question": "Which%20planet%20is%20known%20as%20the%20Red%20Planet%3F",
+          "correct_answer": "Mars",
+          "incorrect_answers": ["Venus", "Jupiter", "Saturn"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "medium",
+          "category": "Geography",
+          "question": "What%20is%20the%20longest%20river%20in%20Africa%3F",
+          "correct_answer": "Nile",
+          "incorrect_answers": ["Congo", "Niger", "Zambezi"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "medium",
+          "category": "History",
+          "question": "In%20which%20year%20did%20the%20Berlin%20Wall%20fall%3F",
+          "correct_answer": "1989",
+          "incorrect_answers": ["1991", "1985", "1979"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "easy",
+          "category": "Science%20%26%20Nature",
+          "question": "What%20is%20the%20chemical%20symbol%20for%20gold%3F",
+          "correct_answer": "Au",
+          "incorrect_answers": ["Ag", "Gd", "Go"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "medium",
+          "category": "Entertainment%3A%20Music",
+          "question": "How%20many%20keys%20does%20a%20standard%20piano%20have%3F",
+          "correct_answer": "88",
+          "incorrect_answers": ["76", "92", "84"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "easy",
+          "category": "Animals",
+          "question": "What%20is%20the%20largest%20mammal%20on%20Earth%3F",
+          "correct_answer": "Blue%20whale",
+          "incorrect_answers": ["African%20elephant", "Giraffe", "Orca"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "easy",
+          "category": "Science%3A%20Gadgets",
+          "question": "Which%20company%20made%20the%20first%20iPhone%3F",
+          "correct_answer": "Apple",
+          "incorrect_answers": ["Nokia", "Samsung", "Motorola"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "hard",
+          "category": "Sports",
+          "question": "How%20many%20players%20does%20a%20rugby%20union%20side%20have%20on%20the%20field%3F",
+          "correct_answer": "15",
+          "incorrect_answers": ["13", "11", "12"]
+        },
+        {
+          "type": "multiple",
+          "difficulty": "medium",
+          "category": "Mythology",
+          "question": "Who%20is%20the%20Greek%20god%20of%20the%20sea%3F",
+          "correct_answer": "Poseidon",
+          "incorrect_answers": ["Zeus", "Hermes", "Apollo"]
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "First question",
+      "taps": []
+    },
+    {
+      "name": "Answered",
+      "taps": [
+        [
+          "pick",
+          {
+            "index": 0
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Got it right",
+      "taps": [
+        [
+          "pick",
+          {
+            "index": 3
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Next question",
+      "taps": [
+        [
+          "pick",
+          {
+            "index": 0
+          }
+        ],
+        "next"
+      ]
+    },
+    {
+      "name": "Small answers face",
+      "taps": ["showAnswers"]
+    },
+    {
+      "name": "Skipped",
+      "taps": ["next", "next"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": ["next", "next", "next", "next", "next"]
+    }
+  ]
+}

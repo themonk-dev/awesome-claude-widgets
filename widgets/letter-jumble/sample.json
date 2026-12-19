@@ -1,0 +1,87 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "THEME: Animals\nWORD: GIRAFFE\nCLUE: The tallest animal on land",
+    "THEME: Weather\nWORD: RAINBOW\nCLUE: An arc of colours after rain",
+    "THEME: Sport\nWORD: CRICKET\nCLUE: Bat, ball and long summer days"
+  ],
+  "states": [
+    {
+      "name": "First word",
+      "taps": []
+    },
+    {
+      "name": "Hint and two letters",
+      "taps": [
+        "hint",
+        [
+          "tap",
+          {
+            "index": 2
+          }
+        ],
+        [
+          "tap",
+          {
+            "index": 3
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Wrong spelling",
+      "taps": [
+        [
+          "tap",
+          {
+            "index": 0
+          }
+        ],
+        [
+          "tap",
+          {
+            "index": 1
+          }
+        ],
+        [
+          "tap",
+          {
+            "index": 2
+          }
+        ],
+        [
+          "tap",
+          {
+            "index": 3
+          }
+        ],
+        [
+          "tap",
+          {
+            "index": 4
+          }
+        ],
+        [
+          "tap",
+          {
+            "index": 5
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Solved",
+      "taps": ["hint", "hint", "hint", "hint", "hint", "hint"]
+    },
+    {
+      "name": "Claude's word",
+      "taps": ["hint", "hint", "hint", "hint", "hint", "hint", "next", "hint"]
+    },
+    {
+      "name": "Offline, built-in word",
+      "offline": true,
+      "taps": ["hint", "hint", "hint", "hint", "hint", "hint", "next"]
+    }
+  ]
+}

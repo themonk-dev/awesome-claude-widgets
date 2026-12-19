@@ -1,0 +1,10 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Morning", "taps": [] },
+    { "name": "Napping", "taps": ["start"] },
+    { "name": "After a nap", "taps": ["start", "end"] },
+    { "name": "Undone", "taps": ["start", "end", "undo", "undo"] }
+  ]
+}

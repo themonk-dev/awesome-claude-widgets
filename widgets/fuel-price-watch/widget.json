@@ -1,0 +1,43 @@
+{
+  "name": "Fuel Price Watch",
+  "prompt": "The cheapest fuel near an area you name, checked each morning by a scheduled task with a web search. A tap on a station opens directions in Maps. The area and fuel are constants, set the same in the task.",
+  "hosts": ["maps.apple.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each morning",
+      "cron": "46 6 * * *",
+      "when": "every morning at about 7, in your time zone",
+      "reads": [],
+      "most": { "stations": 5 }
+    }
+  ],
+  "about": {
+    "summary": "Where fuel is cheapest near you today: the lowest price on an orange pump sign, then the nearby stations cheapest first.",
+    "tags": ["money", "driving"],
+    "sizes": {
+      "small": "The cheapest price and its station.",
+      "medium": "Two stations a page, each with its price.",
+      "large": "The cheapest price on a pump sign, then four stations a page.",
+      "extraLarge": "Adds the area average, what the cheapest saves and the spread.",
+      "lockScreen": "The cheapest price, with its station, or one line."
+    },
+    "setup": [
+      {
+        "name": "AREA",
+        "default": "Camden, London",
+        "about": "Shown until the first check. Set the same area in task.txt."
+      },
+      {
+        "name": "FUEL",
+        "default": "Petrol",
+        "about": "Shown until the first check. Set the same fuel in task.txt."
+      }
+    ],
+    "data": "A scheduled task searches the web each morning and writes public prices to the widget. Directions open in Apple Maps with only the station's name and street."
+  }
+}

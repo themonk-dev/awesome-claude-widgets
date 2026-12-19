@@ -1,0 +1,37 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"concept\": \"Red giants\", \"sentences\": [\"Some stars get very old and puff up big.\", \"They turn red because their outside cools down.\", \"Our Sun will do this one day, a very long time from now.\"]}",
+    "{\"concept\": \"Red giants\", \"sentences\": [\"A red giant is a star near the end of its life.\", \"It runs low on fuel in its core and its outer layers swell.\", \"The swollen surface is cooler, so it glows red.\"]}",
+    "{\"concept\": \"Red giants\", \"sentences\": [\"Red giants form when core hydrogen runs out and fusion moves outward.\", \"The envelope expands hugely and its surface cools to about 3,000 K.\", \"In about 5 billion years the Sun will become one.\"]}"
+  ],
+  "states": [
+    {
+      "name": "Idea of the day",
+      "taps": []
+    },
+    {
+      "name": "Deeper",
+      "taps": ["deeper"]
+    },
+    {
+      "name": "Like an adult",
+      "taps": ["deeper", "deeper"]
+    },
+    {
+      "name": "Back to simpler",
+      "taps": ["deeper", "simpler"]
+    },
+    {
+      "name": "Claude's answer unreadable",
+      "ask": ["Sorry, I can't help with that."],
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

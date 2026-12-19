@@ -1,0 +1,38 @@
+{
+  "name": "Daily Market Recap",
+  "prompt": "Three short lines on what moved markets on the last trading day, each marked up, down or mixed with its source, and the main index moves. A scheduled task writes it each weekday morning from a web search.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each weekday morning",
+      "cron": "38 6 * * 1-5",
+      "when": "every weekday at about 7 in the morning",
+      "reads": [],
+      "most": { "moves": 3, "lines": 3, "week": 5 }
+    }
+  ],
+  "about": {
+    "summary": "What moved markets on the last trading day in three short lines, with the main index moves.",
+    "tags": ["money", "news"],
+    "sizes": {
+      "small": "The index moves, then one line a page.",
+      "medium": "The index moves in one row, then the lines, two at a time.",
+      "large": "The index moves as tiles over all three lines with their sources.",
+      "extraLarge": "Adds the first index across this week as bars.",
+      "lockScreen": "The first index's move, two index moves, or one line."
+    },
+    "setup": [
+      {
+        "name": "STALE_AFTER",
+        "default": "4",
+        "about": "Days without a new recap before it's marked old."
+      }
+    ],
+    "data": "A scheduled task searches the web each weekday morning and writes the recap for the widget. It reads nothing of yours. The indexes to follow are named in the task, where you can swap in your own."
+  }
+}

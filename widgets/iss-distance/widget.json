@@ -1,0 +1,25 @@
+{
+  "name": "ISS Distance",
+  "prompt": "How far the International Space Station is from me right now, with its height and speed, when it comes closest, and its distance over the next 45 minutes. A Live map button opens a live tracker and Refresh loads again. Positions from wheretheiss.at, my place from the iPhone.",
+  "hosts": ["api.wheretheiss.at", "wheretheiss.at"],
+  "location": true,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 5 }
+  ],
+  "about": {
+    "summary": "How far the space station is from you now, its height and speed, and when it comes closest.",
+    "tags": ["space", "science"],
+    "sizes": {
+      "small": "The distance and a Live map button.",
+      "medium": "Adds height, speed, the closest pass and a curve of the distance.",
+      "large": "Lists where it will be every 5 minutes, with a bar per row.",
+      "extraLarge": "Adds the curve of the next 45 minutes.",
+      "lockScreen": "The distance, the distance and height, or one line."
+    },
+    "setup": [],
+    "data": "Your location stays on your iPhone and is only used to work out the distance. The widget asks wheretheiss.at for the station's positions, with no key, every 30 minutes."
+  }
+}

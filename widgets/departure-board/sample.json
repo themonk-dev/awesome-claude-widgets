@@ -1,0 +1,473 @@
+{
+  "now": "2026-12-18T21:28:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://transport.opendata.ch/v1/stationboard?station=Bern&limit=14": {
+      "station": {
+        "id": "8507000",
+        "name": "Bern",
+        "score": null,
+        "coordinate": {
+          "type": "WGS84",
+          "x": 46.948832,
+          "y": 7.439131
+        },
+        "distance": null
+      },
+      "stationboard": [
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:31:00+0100",
+            "departureTimestamp": 1797629460,
+            "delay": 0,
+            "platform": "13",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S1 15183",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "1",
+          "operator": "BLS-bls",
+          "to": "Fribourg/Freiburg",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:33:00+0100",
+            "departureTimestamp": 1797629580,
+            "delay": 3,
+            "platform": "6",
+            "prognosis": {
+              "platform": "6",
+              "arrival": null,
+              "departure": "2026-12-18T22:36:00+0100",
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "IC 1083",
+          "category": "IC",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "8",
+          "operator": "SBB",
+          "to": "Brig",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:35:00+0100",
+            "departureTimestamp": 1797629700,
+            "delay": 0,
+            "platform": "4",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S3 15376",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "3",
+          "operator": "BLS-bls",
+          "to": "Biel/Bienne",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:38:00+0100",
+            "departureTimestamp": 1797629880,
+            "delay": null,
+            "platform": "7",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "IR 2585",
+          "category": "IR",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "15",
+          "operator": "SBB",
+          "to": "Luzern",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:40:00+0100",
+            "departureTimestamp": 1797630000,
+            "delay": 1,
+            "platform": "10",
+            "prognosis": {
+              "platform": "10",
+              "arrival": null,
+              "departure": "2026-12-18T22:41:00+0100",
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S2 15277",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "2",
+          "operator": "BLS-bls",
+          "to": "Langnau i.E.",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:43:00+0100",
+            "departureTimestamp": 1797630180,
+            "delay": 0,
+            "platform": "8",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "IC 1084",
+          "category": "IC",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "1",
+          "operator": "SBB",
+          "to": "Z\u00fcrich HB",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:45:00+0100",
+            "departureTimestamp": 1797630300,
+            "delay": 0,
+            "platform": "12",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S6 15684",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "6",
+          "operator": "BLS-bls",
+          "to": "Schwarzenburg",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:47:00+0100",
+            "departureTimestamp": 1797630420,
+            "delay": 6,
+            "platform": "3",
+            "prognosis": {
+              "platform": "2",
+              "arrival": null,
+              "departure": "2026-12-18T22:53:00+0100",
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "RE 4089",
+          "category": "RE",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "3",
+          "operator": "BLS-bls",
+          "to": "Neuch\u00e2tel",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:50:00+0100",
+            "departureTimestamp": 1797630600,
+            "delay": 0,
+            "platform": "9",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "IC 1091",
+          "category": "IC",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "6",
+          "operator": "SBB",
+          "to": "Basel SBB",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:52:00+0100",
+            "departureTimestamp": 1797630720,
+            "delay": 0,
+            "platform": "14",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S44 15491",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "44",
+          "operator": "BLS-bls",
+          "to": "Thun",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:55:00+0100",
+            "departureTimestamp": 1797630900,
+            "delay": 0,
+            "platform": "5",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "IR 2190",
+          "category": "IR",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "66",
+          "operator": "SBB",
+          "to": "Olten",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T22:58:00+0100",
+            "departureTimestamp": 1797631080,
+            "delay": 2,
+            "platform": "11",
+            "prognosis": {
+              "platform": "11",
+              "arrival": null,
+              "departure": "2026-12-18T23:00:00+0100",
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S5 15586",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "5",
+          "operator": "BLS-bls",
+          "to": "Neuch\u00e2tel",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T23:01:00+0100",
+            "departureTimestamp": 1797631260,
+            "delay": 0,
+            "platform": "13",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "S1 15185",
+          "category": "S",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "1",
+          "operator": "BLS-bls",
+          "to": "Thun",
+          "capacity1st": null,
+          "capacity2nd": null
+        },
+        {
+          "stop": {
+            "station": {
+              "id": "8507000",
+              "name": "Bern"
+            },
+            "arrival": null,
+            "arrivalTimestamp": null,
+            "departure": "2026-12-18T23:04:00+0100",
+            "departureTimestamp": 1797631440,
+            "delay": 0,
+            "platform": "7",
+            "prognosis": {
+              "platform": null,
+              "arrival": null,
+              "departure": null,
+              "capacity1st": null,
+              "capacity2nd": null
+            }
+          },
+          "name": "IC 1086",
+          "category": "IC",
+          "subcategory": null,
+          "categoryCode": null,
+          "number": "5",
+          "operator": "SBB",
+          "to": "Lausanne",
+          "capacity1st": null,
+          "capacity2nd": null
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Board",
+      "taps": []
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Half an hour later",
+      "now": "2026-12-18T21:58:00",
+      "taps": []
+    },
+    {
+      "name": "No departures",
+      "replies": {
+        "https://transport.opendata.ch/v1/stationboard?station=Bern&limit=14": {
+          "station": {
+            "name": "Bern"
+          },
+          "stationboard": []
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

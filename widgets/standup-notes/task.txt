@@ -1,0 +1,19 @@
+Write this person's standup notes for today, in English, in their own time zone. Read only: change nothing and send nothing.
+
+The period is the last workday: yesterday, or on a Monday from Friday 00:00 to now. Set "since" to its first day as YYYY-MM-DD.
+
+1. GitHub: find pull requests the person wrote that were merged in the period (search "is:pr author:@me is:merged merged:>=SINCE", with SINCE as the date above). To cover one repo only, add "repo:owner/name".
+2. Linear: list issues assigned to the person that were updated in the period, and keep those whose status changed.
+
+Write the widget's data as JSON with these fields:
+- at: the time of this run, as an ISO 8601 date and time.
+- since: the first day of the period.
+- counts: merged (merged pull requests) and moved (issues whose status changed).
+- items: at most 12, merged pull requests first, then issues moved to Done, then the rest. Each has:
+  - kind: "pr" or "issue".
+  - text: what was done, plain, under 30 characters, with no ticket number.
+  - ref: owner/repo#number for a pull request, or the issue key.
+  - state: "Merged" for a pull request, or the issue's new status name.
+  - link: the pull request's or issue's web address on github.com or linear.app.
+
+With nothing in the period, write items as an empty list and both counts as 0. Never copy secrets, tokens, codes or private facts about other people into a line.

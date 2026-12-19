@@ -1,0 +1,29 @@
+{
+  "name": "Ticker Sparkline",
+  "prompt": "One stock or index (the S&P 500) with its price, its change and today's line. Buttons switch between 1 day and 1 month. Data from Yahoo Finance's chart API. The ticker is a constant.",
+  "hosts": ["query1.finance.yahoo.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Where one stock or index stands today: its price, its change in green or red, and its line for the day or the month.",
+    "tags": ["money", "markets"],
+    "sizes": {
+      "small": "The price and change over a small line, with a button for the other range.",
+      "medium": "The price, change and range buttons beside the line.",
+      "large": "A bigger line with the open, high, low and previous close.",
+      "extraLarge": "Adds the last five sessions with their change.",
+      "lockScreen": "Today's change, the price with its change, or one line."
+    },
+    "setup": [
+      {
+        "name": "TICKER",
+        "default": "^GSPC",
+        "about": "A Yahoo Finance symbol, such as AAPL, MSFT or ^FTSE."
+      },
+      { "name": "NAME", "default": "S&P 500", "about": "The name to show for it." }
+    ],
+    "data": "Reads public prices every 30 minutes from an unofficial Yahoo Finance chart endpoint, with no key. It may stop working or refuse requests at any time. Nothing about you is sent."
+  }
+}

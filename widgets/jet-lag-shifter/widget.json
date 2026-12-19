@@ -1,0 +1,31 @@
+{
+  "name": "Jet Lag Shifter",
+  "prompt": "How far to move bedtime and wake time each night before a trip to another time zone, one step a night. Done on tonight's step moves to the next. The trip date, the place and its time zone, the usual bed and wake times are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Tonight's bedtime and wake time to get used to a trip's time zone, a step a night.",
+    "tags": ["travel", "sleep"],
+    "sizes": {
+      "small": "Tonight's bedtime, the step, Done and Undo.",
+      "medium": "Bedtime and wake time beside a ring of nights done.",
+      "large": "Adds each step with its date and bed and wake times.",
+      "extraLarge": "Adds the flight day and a short tip on light.",
+      "lockScreen": "Tonight's bedtime, with wake time and step, or one line.",
+      "controlCenter": "Marks tonight's step done."
+    },
+    "setup": [
+      { "name": "TRIP_DATE", "default": "2026-12-21", "about": "The day you fly." },
+      { "name": "DESTINATION", "default": "Asia/Tokyo", "about": "The time zone you fly to." },
+      { "name": "PLACE", "default": "Tokyo", "about": "Its name, as the widget shows it." },
+      { "name": "BED", "default": "23:00", "about": "Your usual bedtime." },
+      { "name": "WAKE", "default": "07:00", "about": "Your usual wake time." },
+      { "name": "STEP_MINUTES", "default": "60", "about": "How far to move each night." },
+      { "name": "NIGHTS", "default": "3", "about": "How many nights before the trip to start." }
+    ],
+    "data": "Nothing leaves your iPhone. Time zones come from its own clock data, and the steps you finish stay in the widget's state."
+  }
+}

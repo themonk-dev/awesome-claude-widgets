@@ -1,0 +1,213 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "search_threads": {
+      "data": {
+        "threads": [
+          {
+            "id": "19a2b0c1d2e3f701",
+            "messageCount": 2,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111701",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f701",
+                "threadId": "19a2b0c1d2e3f701",
+                "subject": "Can you sign off the venue by noon?",
+                "sender": "priya@example.com",
+                "snippet": "Hi Sam, the venue needs a yes by noon today or they release the room for the January team day. Are you happy with the second option?",
+                "date": "2026-12-18T09:05:12Z",
+                "labelIds": ["UNREAD", "IMPORTANT", "CATEGORY_PERSONAL", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Priya Shah",
+                    "emailAddress": "priya@example.com"
+                  },
+                  {
+                    "displayName": "Sam Taylor",
+                    "emailAddress": "sam@example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111701"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f702",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111702",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f702",
+                "threadId": "19a2b0c1d2e3f702",
+                "subject": "Draft of the onboarding guide, comments welcome",
+                "sender": "Tom Okafor <tom@example.com>",
+                "snippet": "Here is the first draft of the onboarding guide. No rush, but comments before Wednesday would help me plan the second pass.",
+                "date": "2026-12-18T08:31:40Z",
+                "labelIds": ["UNREAD", "CATEGORY_PERSONAL", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Tom Okafor",
+                    "emailAddress": "tom@example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111702"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f703",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111703",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f703",
+                "threadId": "19a2b0c1d2e3f703",
+                "subject": "Your order has shipped",
+                "sender": "orders@shop.example",
+                "snippet": "Good news: your order is on its way and should arrive on Monday. Track it from your account page.",
+                "date": "2026-12-18T07:58:03Z",
+                "labelIds": ["UNREAD", "CATEGORY_UPDATES", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Example Shop",
+                    "emailAddress": "orders@shop.example"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111703"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f704",
+            "messageCount": 3,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111704",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f704",
+                "threadId": "19a2b0c1d2e3f704",
+                "subject": "Re: Friday standup moved to 10:30",
+                "sender": "lena@example.com",
+                "snippet": "Works for me. I will move the demo to the end so the design review can start on time.",
+                "date": "2026-12-17T17:44:21Z",
+                "labelIds": ["UNREAD", "CATEGORY_PERSONAL", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Lena Novak",
+                    "emailAddress": "lena@example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111704"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f705",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111705",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f705",
+                "threadId": "19a2b0c1d2e3f705",
+                "subject": "Dinner on Saturday?",
+                "sender": "Jo Rivera <jo@example.com>",
+                "snippet": "We are thinking of trying the new place on the corner on Saturday around 7. Want to join us?",
+                "date": "2026-12-17T15:12:09Z",
+                "labelIds": ["UNREAD", "CATEGORY_PERSONAL", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Jo Rivera",
+                    "emailAddress": "jo@example.com"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111705"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f706",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111706",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f706",
+                "threadId": "19a2b0c1d2e3f706",
+                "subject": "Invoice INV-2041 for December",
+                "sender": "billing@northwind.example",
+                "snippet": "Please find attached the invoice for December. It is due on January 15.",
+                "date": "2026-12-17T09:30:00Z",
+                "labelIds": ["UNREAD", "CATEGORY_UPDATES", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Northwind Billing",
+                    "emailAddress": "billing@northwind.example"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111706"
+              }
+            ]
+          },
+          {
+            "id": "19a2b0c1d2e3f707",
+            "messageCount": 1,
+            "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111707",
+            "messages": [
+              {
+                "id": "19a2b0c1d2e3f707",
+                "threadId": "19a2b0c1d2e3f707",
+                "subject": "A question about the API rate limits in the new plan and whether they apply per key or per account",
+                "sender": "dev@partner.example",
+                "snippet": "Before we upgrade, could you confirm whether the new limits apply per key or per account?",
+                "date": "2026-12-16T13:02:00Z",
+                "labelIds": ["UNREAD", "CATEGORY_PERSONAL", "INBOX"],
+                "addressDisplayNames": [
+                  {
+                    "displayName": "Ravi Menon",
+                    "emailAddress": "dev@partner.example"
+                  }
+                ],
+                "viewUrl": "https://mail.google.com/mail/?authuser=sam@example.com#all/thread-f:1797401111111111707"
+              }
+            ]
+          }
+        ],
+        "resultCountEstimate": 7
+      }
+    }
+  },
+  "ask": [
+    "{\"lines\": [\"Priya needs a venue yes by noon\", \"Tom wants guide notes by Wednesday\", \"A partner asks about API limits\"], \"first\": 1}",
+    "{\"lines\": [\"Venue sign-off is due at noon\", \"A partner waits on an API limits answer\", \"Dinner invite for Saturday\"], \"first\": 1}"
+  ],
+  "states": [
+    {
+      "name": "Morning inbox",
+      "taps": []
+    },
+    {
+      "name": "Asked again",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Inbox zero",
+      "connector": {
+        "search_threads": {
+          "data": {
+            "threads": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Claude didn't answer",
+      "ask": ["No summary today."],
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

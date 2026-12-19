@@ -1,0 +1,35 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Day 1", "taps": [] },
+    {
+      "name": "Bests logged",
+      "taps": [
+        ["more", { "index": 0 }],
+        ["more", { "index": 0 }],
+        ["more", { "index": 1 }],
+        ["more", { "index": 2 }],
+        ["more", { "index": 2 }],
+        ["more", { "index": 2 }],
+        ["more", { "index": 3 }]
+      ]
+    },
+    {
+      "name": "Corrected",
+      "taps": [
+        ["more", { "index": 0 }],
+        ["more", { "index": 2 }],
+        ["more", { "index": 2 }],
+        ["less", { "index": 2 }]
+      ]
+    },
+    {
+      "name": "Back to not set",
+      "taps": [
+        ["more", { "index": 4 }],
+        ["less", { "index": 4 }]
+      ]
+    }
+  ]
+}

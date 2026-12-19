@@ -1,0 +1,36 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "RIDDLE: What has hands but cannot clap?\nANSWER: A clock",
+    "RIDDLE: What has one eye but cannot see?\nANSWER: A needle",
+    "RIDDLE: What runs but never walks?\nANSWER: A river"
+  ],
+  "states": [
+    {
+      "name": "Today's riddle",
+      "taps": []
+    },
+    {
+      "name": "Answer shown",
+      "taps": ["show"]
+    },
+    {
+      "name": "Solved",
+      "taps": ["show", "got"]
+    },
+    {
+      "name": "Missed",
+      "taps": ["show", "missed"]
+    },
+    {
+      "name": "Undo",
+      "taps": ["show", "got", "undo"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

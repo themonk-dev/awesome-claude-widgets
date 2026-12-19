@@ -1,0 +1,25 @@
+{
+  "name": "FX Rate Sparkline",
+  "prompt": "One currency pair's rate, EUR to USD, with its change and a line over 7 or 30 days. A swap button flips the pair, and 7 days and 30 days tabs switch the line. ECB rates from the Frankfurter API. The pair is a constant at the top.",
+  "hosts": ["api.frankfurter.dev"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "Where one exchange rate stands, how much it moved and a line over the last 7 or 30 days.",
+    "tags": ["money", "finance"],
+    "sizes": {
+      "small": "The rate, its change, a small line and a swap button.",
+      "medium": "Adds the 7 and 30 day tabs and a bigger line.",
+      "large": "Adds the high, the low, the change over the other range and the rate's date.",
+      "extraLarge": "Adds what 10, 100 and 1,000 come to at this rate.",
+      "lockScreen": "The rate, the pair with its 30 day change, or one line."
+    },
+    "setup": [
+      { "name": "BASE", "default": "EUR", "about": "The currency you convert from." },
+      { "name": "QUOTE", "default": "USD", "about": "The currency you convert to." }
+    ],
+    "data": "Reads the European Central Bank's reference rates from the Frankfurter API, with no key, every 6 hours. Nothing is sent about you."
+  }
+}

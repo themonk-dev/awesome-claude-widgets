@@ -1,0 +1,108 @@
+{
+  "now": "2026-12-18T17:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Friday evening",
+      "taps": []
+    },
+    {
+      "name": "Two ticked",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Clear inbox"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Plan tomorrow"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Next from small",
+      "taps": ["next", "next", "next"]
+    },
+    {
+      "name": "All done",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Clear inbox"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Plan tomorrow"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Tidy desk"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Weekly review"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Log off"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Unticked and started over",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Clear inbox"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Clear inbox"
+          }
+        ],
+        "next",
+        "reset"
+      ]
+    },
+    {
+      "name": "Monday evening",
+      "now": "2026-12-21T17:30:00",
+      "taps": []
+    },
+    {
+      "name": "Just after midnight",
+      "now": "2026-12-19T00:30:00",
+      "taps": [
+        [
+          "toggle",
+          {
+            "name": "Clear inbox"
+          }
+        ],
+        [
+          "toggle",
+          {
+            "name": "Weekly review"
+          }
+        ]
+      ]
+    }
+  ]
+}

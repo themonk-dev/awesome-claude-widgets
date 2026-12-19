@@ -1,0 +1,25 @@
+{
+  "name": "Workout Streak Calendar",
+  "prompt": "A month of dots for the days I trained, with a Trained today button and Undo. Shows my current streak, and on bigger sizes the best streak, days this year and workouts per week.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Your workout streak, with this month as dots that fill in on the days you trained.",
+    "tags": ["fitness", "habits"],
+    "sizes": {
+      "small": "Your streak, days this month, Trained and Undo.",
+      "medium": "Adds the month as a grid of dots.",
+      "large": "Adds weekday letters, days this month, best streak and days this year.",
+      "extraLarge": "Adds workouts per week for the last 8 weeks.",
+      "lockScreen": "The streak, with days this month, or one line.",
+      "controlCenter": "Marks today as trained."
+    },
+    "setup": [
+      { "name": "DAYS_KEPT", "default": "400", "about": "How many days of marks are kept." }
+    ],
+    "data": "Nothing leaves your iPhone. The days you mark stay in the widget's own state."
+  }
+}

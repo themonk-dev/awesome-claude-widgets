@@ -1,0 +1,9 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New board", "taps": [] },
+    { "name": "A few moves in", "taps": ["left", "up", "left", "down", "right", "up"] },
+    { "name": "Fresh game", "taps": ["right", "newGame"] }
+  ]
+}

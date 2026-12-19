@@ -1,0 +1,260 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "find-projects": {
+      "projects": [
+        {
+          "id": "6Jf8VQXxpwv5SHOP",
+          "name": "Shopping",
+          "color": "green",
+          "isFavorite": true,
+          "isShared": false,
+          "parentId": null,
+          "inboxProject": false,
+          "viewStyle": "list"
+        }
+      ],
+      "nextCursor": null,
+      "totalCount": 1,
+      "hasMore": false,
+      "appliedFilters": {
+        "searchText": "Shopping",
+        "limit": 5
+      }
+    },
+    "find-tasks": {
+      "tasks": [
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij1",
+          "content": "Oat milk",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["dairy"],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij2",
+          "content": "Sourdough loaf",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["bakery"],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij3",
+          "content": "Six free range eggs",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["dairy"],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij4",
+          "content": "Cherry tomatoes",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["veg"],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij5",
+          "content": "Washing up liquid, the big bottle",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["home"],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij6",
+          "content": "Bananas",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["veg"],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij7",
+          "content": "Coffee beans",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": [],
+          "checked": false
+        },
+        {
+          "id": "7Ab2Cd3Ef4Gh5Ij8",
+          "content": "Basil",
+          "description": "",
+          "dueDate": null,
+          "priority": "p4",
+          "projectId": "6Jf8VQXxpwv5SHOP",
+          "sectionId": null,
+          "parentId": null,
+          "labels": ["veg"],
+          "checked": false
+        }
+      ],
+      "nextCursor": null,
+      "totalCount": 8,
+      "hasMore": false,
+      "appliedFilters": {
+        "projectId": "6Jf8VQXxpwv5SHOP",
+        "limit": 41
+      }
+    },
+    "complete-tasks": {}
+  },
+  "states": [
+    {
+      "name": "At the shop",
+      "taps": []
+    },
+    {
+      "name": "Three ticked",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij1"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij2"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij3"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All got",
+      "taps": [
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij1"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij2"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij3"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij4"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij5"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij6"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij7"
+          }
+        ],
+        [
+          "done",
+          {
+            "id": "7Ab2Cd3Ef4Gh5Ij8"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "Nothing to buy",
+      "taps": [],
+      "connector": {
+        "find-projects": {
+          "projects": [
+            {
+              "id": "6Jf8VQXxpwv5SHOP",
+              "name": "Shopping",
+              "color": "green",
+              "isFavorite": true,
+              "isShared": false,
+              "parentId": null,
+              "inboxProject": false,
+              "viewStyle": "list"
+            }
+          ],
+          "nextCursor": null,
+          "totalCount": 1,
+          "hasMore": false,
+          "appliedFilters": {
+            "searchText": "Shopping",
+            "limit": 5
+          }
+        },
+        "find-tasks": {
+          "tasks": [],
+          "nextCursor": null,
+          "totalCount": 0,
+          "hasMore": false,
+          "appliedFilters": {
+            "projectId": "6Jf8VQXxpwv5SHOP",
+            "limit": 41
+          }
+        },
+        "complete-tasks": {}
+      }
+    }
+  ]
+}

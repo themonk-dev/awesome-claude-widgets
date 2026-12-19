@@ -1,0 +1,188 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_my_tasks": {
+      "data": {
+        "data": [
+          {
+            "gid": "1208000000000101",
+            "name": "Send the signed vendor form back to the office team",
+            "completed": false,
+            "due_on": "2026-12-15",
+            "permalink_url": "https://app.asana.com/0/1208000000000900/1208000000000101",
+            "projects": [
+              {
+                "gid": "1208000000000900",
+                "name": "Office"
+              }
+            ]
+          },
+          {
+            "gid": "1208000000000102",
+            "name": "Review the homepage copy",
+            "completed": false,
+            "due_on": "2026-12-17",
+            "permalink_url": "https://app.asana.com/0/1208000000000901/1208000000000102",
+            "projects": [
+              {
+                "gid": "1208000000000901",
+                "name": "Website refresh"
+              }
+            ]
+          },
+          {
+            "gid": "1208000000000103",
+            "name": "Prepare slides for the Monday planning meeting",
+            "completed": false,
+            "due_on": "2026-12-18",
+            "permalink_url": "https://app.asana.com/0/1208000000000902/1208000000000103",
+            "projects": [
+              {
+                "gid": "1208000000000902",
+                "name": "Planning"
+              }
+            ]
+          },
+          {
+            "gid": "1208000000000104",
+            "name": "Approve the new icon set",
+            "completed": false,
+            "due_on": "2026-12-18",
+            "permalink_url": "https://app.asana.com/0/1208000000000901/1208000000000104",
+            "projects": [
+              {
+                "gid": "1208000000000901",
+                "name": "Website refresh"
+              }
+            ]
+          },
+          {
+            "gid": "1208000000000105",
+            "name": "Reply to the survey results thread",
+            "completed": false,
+            "due_on": "2026-12-18",
+            "permalink_url": "https://app.asana.com/0/0/1208000000000105",
+            "projects": []
+          },
+          {
+            "gid": "1208000000000106",
+            "name": "Draft the January newsletter",
+            "completed": false,
+            "due_on": "2026-12-22",
+            "permalink_url": "https://app.asana.com/0/1208000000000903/1208000000000106",
+            "projects": [
+              {
+                "gid": "1208000000000903",
+                "name": "Marketing"
+              }
+            ]
+          },
+          {
+            "gid": "1208000000000107",
+            "name": "Clean up old test accounts",
+            "completed": false,
+            "due_on": null,
+            "permalink_url": "https://app.asana.com/0/1208000000000904/1208000000000107",
+            "projects": [
+              {
+                "gid": "1208000000000904",
+                "name": "Platform"
+              }
+            ]
+          }
+        ],
+        "next_page": null
+      }
+    },
+    "update_tasks": {
+      "data": {
+        "data": [
+          {
+            "gid": "1208000000000101",
+            "completed": true
+          }
+        ]
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Due",
+      "taps": []
+    },
+    {
+      "name": "Two complete",
+      "taps": [
+        [
+          "complete",
+          {
+            "id": "1208000000000101"
+          }
+        ],
+        [
+          "complete",
+          {
+            "id": "1208000000000102"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "All clear",
+      "taps": [
+        [
+          "complete",
+          {
+            "id": "1208000000000101"
+          }
+        ],
+        [
+          "complete",
+          {
+            "id": "1208000000000102"
+          }
+        ],
+        [
+          "complete",
+          {
+            "id": "1208000000000103"
+          }
+        ],
+        [
+          "complete",
+          {
+            "id": "1208000000000104"
+          }
+        ],
+        [
+          "complete",
+          {
+            "id": "1208000000000105"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Next day",
+      "now": "2026-12-19T08:30:00",
+      "taps": []
+    },
+    {
+      "name": "Nothing due",
+      "connector": {
+        "get_my_tasks": {
+          "data": {
+            "data": []
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

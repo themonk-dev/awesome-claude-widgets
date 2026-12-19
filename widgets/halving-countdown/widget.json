@@ -1,0 +1,27 @@
+{
+  "name": "Halving Countdown",
+  "prompt": "Blocks and estimated days to the next Bitcoin halving from mempool.space, beside a ring of how far this epoch has gone. A tap switches blocks and days, and a tap on the count opens mempool.space.",
+  "hosts": ["mempool.space"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Blocks and estimated days to the next Bitcoin halving, with a ring of the epoch done.",
+    "tags": ["bitcoin", "countdown"],
+    "sizes": {
+      "small": "The count and a button that switches blocks and days.",
+      "medium": "The count with Blocks and Days tabs, and the epoch ring.",
+      "large": "Adds block height, the halving block, rewards, block time and the estimated date.",
+      "extraLarge": "Adds past halvings and the next one, each a link to its block.",
+      "lockScreen": "An epoch gauge, blocks and days, or one line."
+    },
+    "setup": [
+      { "name": "SITE", "default": "mempool.space", "about": "Where a tap on the count goes." }
+    ],
+    "data": "Reads the block height and recent block time from mempool.space every 30 minutes, with no key. Days and date are an estimate."
+  }
+}

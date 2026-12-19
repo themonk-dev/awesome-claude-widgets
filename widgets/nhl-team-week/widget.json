@@ -1,0 +1,32 @@
+{
+  "name": "NHL Team Week",
+  "prompt": "One NHL team's games this week from the NHL's public schedule, with W, OT or L and the score for the games played, a live mark for a game on now, and day and time for the rest. A tap on a game opens it on nhl.com.",
+  "hosts": ["api-web.nhle.com", "www.nhl.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 180 }
+  ],
+  "about": {
+    "summary": "Your NHL team's games this week: results and scores so far, and when the next ones start.",
+    "tags": ["sports", "hockey"],
+    "sizes": {
+      "small": "One game a page with its result or start time.",
+      "medium": "The week's games as rows that open on nhl.com, with a refresh button.",
+      "large": "The next opponent first, then the week's games.",
+      "extraLarge": "Adds a Monday to Sunday strip with the week's record.",
+      "lockScreen": "The next day or last result, the opponent with day and time, or one line."
+    },
+    "setup": [
+      {
+        "name": "TEAM",
+        "default": "TOR",
+        "about": "Your team's three-letter code, like BOS, NYR or EDM."
+      },
+      { "name": "TEAM_NAME", "default": "Maple Leafs", "about": "The team name to show." }
+    ],
+    "data": "Reads the team's public schedule from the NHL's API every 30 minutes. The API is unofficial and may change. Nothing of yours is sent. Game links open nhl.com."
+  }
+}

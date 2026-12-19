@@ -1,0 +1,33 @@
+{
+  "name": "Bin Day Board",
+  "prompt": "Which bins go out on the next bin day, as round toggles. Tap a bin to mark it out; the board starts fresh the day after bin day. The bin day and each bin's schedule are constants at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Which bins go out on the next bin day. Tap each one once it is out.",
+    "tags": ["home"],
+    "sizes": {
+      "small": "How many bins are out, with a toggle per bin.",
+      "medium": "When bin day is and a tile per bin.",
+      "large": "A ring of bins out, a row per bin with how often it goes, and the bins the week after.",
+      "extraLarge": "Adds the next five bin days with their bins.",
+      "lockScreen": "A gauge of bins out, the bins still to go, or one line."
+    },
+    "setup": [
+      {
+        "name": "BIN_DAY",
+        "default": "5, Friday",
+        "about": "Your bin day, 0 for Sunday to 6 for Saturday."
+      },
+      {
+        "name": "BINS",
+        "default": "Food waste and Recycling each week, Rubbish and Garden on alternate weeks",
+        "about": "Each bin's name, icon, how many weeks apart it goes and one date it was collected."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Which bins are out stays in the widget's own state."
+  }
+}

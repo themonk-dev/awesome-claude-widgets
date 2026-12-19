@@ -1,0 +1,331 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.jolpi.ca/ergast/f1/current/driverstandings/?format=json": {
+      "MRData": {
+        "series": "f1",
+        "StandingsTable": {
+          "season": "2026",
+          "round": "24",
+          "StandingsLists": [
+            {
+              "season": "2026",
+              "round": "24",
+              "DriverStandings": [
+                {
+                  "position": "1",
+                  "positionText": "1",
+                  "points": "398",
+                  "wins": "8",
+                  "Driver": {
+                    "driverId": "vance",
+                    "code": "VAN",
+                    "givenName": "Sam",
+                    "familyName": "Vance"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "northwind",
+                      "name": "Northwind"
+                    }
+                  ]
+                },
+                {
+                  "position": "2",
+                  "positionText": "2",
+                  "points": "372",
+                  "wins": "6",
+                  "Driver": {
+                    "driverId": "okafor",
+                    "code": "OKA",
+                    "givenName": "Sam",
+                    "familyName": "Okafor"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "apex",
+                      "name": "Apex"
+                    }
+                  ]
+                },
+                {
+                  "position": "3",
+                  "positionText": "3",
+                  "points": "341",
+                  "wins": "4",
+                  "Driver": {
+                    "driverId": "lindqvist",
+                    "code": "LIN",
+                    "givenName": "Sam",
+                    "familyName": "Lindqvist"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "northwind",
+                      "name": "Northwind"
+                    }
+                  ]
+                },
+                {
+                  "position": "4",
+                  "positionText": "4",
+                  "points": "318",
+                  "wins": "3",
+                  "Driver": {
+                    "driverId": "moreau",
+                    "code": "MOR",
+                    "givenName": "Sam",
+                    "familyName": "Moreau"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "apex",
+                      "name": "Apex"
+                    }
+                  ]
+                },
+                {
+                  "position": "5",
+                  "positionText": "5",
+                  "points": "296",
+                  "wins": "3",
+                  "Driver": {
+                    "driverId": "tanaka",
+                    "code": "TAN",
+                    "givenName": "Sam",
+                    "familyName": "Tanaka"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "solano",
+                      "name": "Solano F1 Team"
+                    }
+                  ]
+                },
+                {
+                  "position": "6",
+                  "positionText": "6",
+                  "points": "241",
+                  "wins": "1",
+                  "Driver": {
+                    "driverId": "reyes",
+                    "code": "REY",
+                    "givenName": "Sam",
+                    "familyName": "Reyes"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "corsa",
+                      "name": "Corsa"
+                    }
+                  ]
+                },
+                {
+                  "position": "7",
+                  "positionText": "7",
+                  "points": "188",
+                  "wins": "0",
+                  "Driver": {
+                    "driverId": "hale",
+                    "code": "HAL",
+                    "givenName": "Sam",
+                    "familyName": "Hale"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "corsa",
+                      "name": "Corsa"
+                    }
+                  ]
+                },
+                {
+                  "position": "8",
+                  "positionText": "8",
+                  "points": "121",
+                  "wins": "0",
+                  "Driver": {
+                    "driverId": "brenner",
+                    "code": "BRE",
+                    "givenName": "Sam",
+                    "familyName": "Brenner"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "solano",
+                      "name": "Solano F1 Team"
+                    }
+                  ]
+                },
+                {
+                  "position": "9",
+                  "positionText": "9",
+                  "points": "88",
+                  "wins": "0",
+                  "Driver": {
+                    "driverId": "adeyemi",
+                    "code": "ADE",
+                    "givenName": "Sam",
+                    "familyName": "Adeyemi"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "kestrel",
+                      "name": "Kestrel"
+                    }
+                  ]
+                },
+                {
+                  "position": "10",
+                  "positionText": "10",
+                  "points": "74",
+                  "wins": "0",
+                  "Driver": {
+                    "driverId": "solberg",
+                    "code": "SOL",
+                    "givenName": "Sam",
+                    "familyName": "Solberg"
+                  },
+                  "Constructors": [
+                    {
+                      "constructorId": "kestrel",
+                      "name": "Kestrel"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "https://api.jolpi.ca/ergast/f1/current/constructorstandings/?format=json": {
+      "MRData": {
+        "series": "f1",
+        "StandingsTable": {
+          "season": "2026",
+          "round": "24",
+          "StandingsLists": [
+            {
+              "season": "2026",
+              "round": "24",
+              "ConstructorStandings": [
+                {
+                  "position": "1",
+                  "positionText": "1",
+                  "points": "739",
+                  "wins": "12",
+                  "Constructor": {
+                    "constructorId": "northwind",
+                    "name": "Northwind"
+                  }
+                },
+                {
+                  "position": "2",
+                  "positionText": "2",
+                  "points": "690",
+                  "wins": "9",
+                  "Constructor": {
+                    "constructorId": "apex",
+                    "name": "Apex"
+                  }
+                },
+                {
+                  "position": "3",
+                  "positionText": "3",
+                  "points": "429",
+                  "wins": "1",
+                  "Constructor": {
+                    "constructorId": "corsa",
+                    "name": "Corsa"
+                  }
+                },
+                {
+                  "position": "4",
+                  "positionText": "4",
+                  "points": "417",
+                  "wins": "3",
+                  "Constructor": {
+                    "constructorId": "solano",
+                    "name": "Solano F1 Team"
+                  }
+                },
+                {
+                  "position": "5",
+                  "positionText": "5",
+                  "points": "162",
+                  "wins": "0",
+                  "Constructor": {
+                    "constructorId": "kestrel",
+                    "name": "Kestrel"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "Drivers",
+      "taps": []
+    },
+    {
+      "name": "Teams",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "teams"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Back to drivers",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "teams"
+          }
+        ],
+        [
+          "show",
+          {
+            "value": "drivers"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Before the first race",
+      "replies": {
+        "https://api.jolpi.ca/ergast/f1/current/driverstandings/?format=json": {
+          "MRData": {
+            "StandingsTable": {
+              "season": "2027",
+              "StandingsLists": []
+            }
+          }
+        },
+        "https://api.jolpi.ca/ergast/f1/current/constructorstandings/?format=json": {
+          "MRData": {
+            "StandingsTable": {
+              "season": "2027",
+              "StandingsLists": []
+            }
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "ask": [
+    "{\"album\":\"Lady Soul\",\"artist\":\"Aretha Franklin\",\"year\":1968,\"why\":\"A huge voice, a tight band and no weak song.\"}",
+    "{\"album\":\"Innervisions\",\"artist\":\"Stevie Wonder\",\"year\":1973,\"why\":\"Warm grooves around songs that still feel urgent.\"}",
+    "{\"album\":\"A Love Supreme\",\"artist\":\"John Coltrane\",\"year\":1965,\"why\":\"Four parts, one prayer, and a sax that keeps climbing.\"}"
+  ],
+  "states": [
+    {
+      "name": "Today's pick",
+      "taps": []
+    },
+    {
+      "name": "Another",
+      "taps": ["another"]
+    },
+    {
+      "name": "Pick jazz",
+      "taps": [
+        [
+          "another",
+          {
+            "genre": "jazz"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Out of asks",
+      "taps": [
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another",
+        "another"
+      ]
+    },
+    {
+      "name": "Claude's answer unreadable",
+      "ask": ["Sorry, I can't help with that."],
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

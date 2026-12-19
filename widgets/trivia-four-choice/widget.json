@@ -1,0 +1,33 @@
+{
+  "name": "Trivia Four Choice",
+  "prompt": "One trivia question with 4 answer buttons and a running score. Tap an answer to see if it is right and the real answer, then Next for a new one. Questions from the Open Trivia Database, with a few built in for when it can't be reached.",
+  "hosts": ["opentdb.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "poll",
+      "origin": "inferred",
+      "minutes": 360
+    }
+  ],
+  "about": {
+    "summary": "One trivia question, four answers and your running score. Tap to answer, then Next.",
+    "tags": ["game", "quiz"],
+    "sizes": {
+      "small": "The question, then the four answers on a second face, with Skip.",
+      "medium": "The question and score beside four answer keys.",
+      "large": "The score, the question, lettered answer tiles, and the level and category.",
+      "extraLarge": "Adds your earlier questions and how each went."
+    },
+    "setup": [
+      {
+        "name": "CATEGORY",
+        "default": "0",
+        "about": "0 for any topic, or an Open Trivia DB category number such as 9, 17, 22 or 23."
+      }
+    ],
+    "data": "Fetches 20 public questions from opentdb.com, with no key, about every 6 hours or when the widget runs out. Your score stays on your iPhone. Open Trivia DB questions are shared under CC BY-SA 4.0, and the large sizes credit them."
+  }
+}

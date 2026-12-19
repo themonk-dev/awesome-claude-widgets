@@ -1,0 +1,24 @@
+{
+  "name": "Show HN Spotlight",
+  "prompt": "The newest Show HN projects on Hacker News that passed 50 points, one in the spotlight with its points, comments and age. A tap opens its Hacker News thread, and Next moves to the next one. Data from the HN search API.",
+  "hosts": ["hn.algolia.com", "news.ycombinator.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "A new, well voted Show HN project from Hacker News in the spotlight, with its points and comments.",
+    "tags": ["tech", "news"],
+    "sizes": {
+      "small": "The title, its points and a Next button.",
+      "medium": "Adds the comment count, its age and Refresh.",
+      "large": "Adds more projects under the spotlight.",
+      "extraLarge": "Adds a column per project, as tall as its points."
+    },
+    "setup": [
+      { "name": "MIN", "default": "50", "about": "The points a project needs to show." },
+      { "name": "COUNT", "default": "12", "about": "How many projects to load." }
+    ],
+    "data": "Reads the Hacker News search API on hn.algolia.com with no key, every hour. A tap opens the thread on news.ycombinator.com. Nothing is sent about you."
+  }
+}

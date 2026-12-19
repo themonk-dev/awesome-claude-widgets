@@ -1,0 +1,26 @@
+{
+  "name": "Steps Log",
+  "prompt": "Each evening add the steps my watch shows with +1,000 and +500 buttons and Undo. Shows today's steps against a daily goal and the last 7 days as columns. The goal is a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Today's steps against a daily goal, added by hand, with the last 7 days.",
+    "tags": ["health", "fitness"],
+    "sizes": {
+      "small": "Steps today, how many to go, Undo and +1,000.",
+      "medium": "Adds the last 7 days, a bar to the goal and +500.",
+      "large": "Steps today beside a ring to the goal, then the last 7 days.",
+      "extraLarge": "Adds the last 4 weeks as bars against the goal.",
+      "lockScreen": "A gauge, the count over a bar, or one line.",
+      "controlCenter": "Adds 1,000 steps."
+    },
+    "setup": [
+      { "name": "GOAL", "default": "8000", "about": "Steps a day." },
+      { "name": "STEPS", "default": "500 and 1000", "about": "What the two plus buttons add." }
+    ],
+    "data": "Nothing leaves your iPhone. Your steps stay in the widget's own state, and only the last 6 weeks are kept."
+  }
+}

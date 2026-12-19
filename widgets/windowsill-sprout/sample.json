@@ -1,0 +1,10 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "A seed", "taps": [] },
+    { "name": "Watered today", "taps": ["water"] },
+    { "name": "Watered twice, counts once", "taps": ["water", "water"] },
+    { "name": "Undone", "taps": ["water", "undo"] }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Repo Pulse",
+  "prompt": "Stars, open issues and the last commit of two GitHub repos (sample nodejs/node and denoland/deno). A tap opens the repo; tabs switch between the two.",
+  "hosts": ["api.github.com", "github.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Stars, open issues and the last commit of two public GitHub repos, with tabs to switch.",
+    "tags": ["github", "developer"],
+    "sizes": {
+      "small": "One repo's stars, issues and last commit, with a button to switch.",
+      "medium": "The stars big, issues and last commit, tabs and Refresh.",
+      "large": "Adds tiles for open issues and the last commit, and its message.",
+      "extraLarge": "Adds the repo's description and the stars of both side by side.",
+      "lockScreen": "Stars, stars and issues, or one line."
+    },
+    "setup": [
+      {
+        "name": "REPOS",
+        "default": "nodejs/node, denoland/deno",
+        "about": "Two public repos, as owner and name."
+      }
+    ],
+    "data": "Reads each repo and its last commit from api.github.com with no key. Links open github.com."
+  }
+}

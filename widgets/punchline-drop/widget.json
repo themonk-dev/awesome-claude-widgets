@@ -1,0 +1,32 @@
+{
+  "name": "Punchline Drop",
+  "prompt": "A joke's setup from the Official Joke API. Reveal shows the punchline, then Another brings a new joke. A constant at the top picks any joke or programming jokes only.",
+  "hosts": ["official-joke-api.appspot.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "A joke's setup, with the punchline a tap away.",
+    "tags": ["fun", "jokes"],
+    "sizes": {
+      "small": "The setup, then the punchline, with Reveal or Another.",
+      "medium": "Setup and punchline beside a face that winks once it's out.",
+      "large": "The setup in big type and the punchline on a card.",
+      "extraLarge": "Adds the jokes you revealed before."
+    },
+    "setup": [
+      {
+        "name": "KIND",
+        "default": "general",
+        "about": "general for any joke, or programming for programming jokes only."
+      },
+      {
+        "name": "NEW_AFTER_HOURS",
+        "default": "6",
+        "about": "Hours after a reveal before a new joke loads on its own."
+      }
+    ],
+    "data": "Reads a random joke from the Official Joke API, with no key. Nothing about you is sent."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Day 1", "taps": [] },
+    { "name": "60 pages read", "taps": ["add", "add", "add", "add", "add", "add"] },
+    { "name": "After Undo", "taps": ["add", "add", "add", "add", "add", "add", "undo"] },
+    { "name": "Started over", "taps": ["add", "reset"] }
+  ]
+}

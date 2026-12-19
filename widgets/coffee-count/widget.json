@@ -1,0 +1,23 @@
+{
+  "name": "Coffee Count",
+  "prompt": "Cups of coffee today with Plus and Undo buttons, against a daily limit of 4, and the last 7 days as columns with the limit as a dashed line. Lock Screen and Control Center add a cup.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Cups of coffee today against your daily limit, with the week as columns.",
+    "tags": ["health", "food"],
+    "sizes": {
+      "small": "Cups today and how that sits against your limit, with Undo and Plus.",
+      "medium": "Adds this week as columns with the limit as a dashed line.",
+      "large": "The last 7 days with a total, and the times of your first and last cup.",
+      "extraLarge": "Adds the last 4 weeks as dots and your daily average.",
+      "lockScreen": "A gauge against the limit, the count and verdict, or one line.",
+      "controlCenter": "Adds a cup."
+    },
+    "setup": [{ "name": "LIMIT", "default": "4", "about": "Cups a day. 0 for no limit." }],
+    "data": "Nothing leaves your iPhone. Taps stay in the widget's own state, and about 5 weeks are kept."
+  }
+}

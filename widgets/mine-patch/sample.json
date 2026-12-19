@@ -1,0 +1,45 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New game", "taps": [] },
+    {
+      "name": "First taps",
+      "taps": [
+        ["tap", { "index": 0, "size": "large" }],
+        ["tap", { "index": 0, "size": "medium" }],
+        ["tap", { "index": 0, "size": "extraLarge" }],
+        ["tap", { "index": 4, "size": "small" }]
+      ]
+    },
+    {
+      "name": "Flag mode",
+      "taps": [
+        ["tap", { "index": 0, "size": "large" }],
+        ["flag", { "size": "large" }],
+        ["tap", { "index": 48, "size": "large" }],
+        ["flag", { "size": "medium" }]
+      ]
+    },
+    {
+      "name": "Tapping on",
+      "taps": [
+        ["tap", { "index": 0, "size": "small" }],
+        ["tap", { "index": 8, "size": "small" }],
+        ["tap", { "index": 2, "size": "small" }],
+        ["tap", { "index": 6, "size": "small" }],
+        ["tap", { "index": 17, "size": "medium" }],
+        ["tap", { "index": 0, "size": "medium" }],
+        ["tap", { "index": 5, "size": "medium" }],
+        ["tap", { "index": 12, "size": "medium" }]
+      ]
+    },
+    {
+      "name": "Restarted",
+      "taps": [
+        ["tap", { "index": 0 }],
+        ["newGame", { "size": "large" }]
+      ]
+    }
+  ]
+}

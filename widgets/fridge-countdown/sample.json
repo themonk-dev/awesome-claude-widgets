@@ -1,0 +1,30 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "Empty fridge", "taps": [] },
+    {
+      "name": "Stocked",
+      "taps": [
+        ["add", { "index": 0 }],
+        ["add", { "index": 1 }],
+        ["add", { "index": 2 }],
+        ["add", { "index": 4 }]
+      ]
+    },
+    {
+      "name": "Rice used",
+      "taps": [
+        ["add", { "index": 0 }],
+        ["add", { "index": 1 }],
+        ["add", { "index": 2 }],
+        ["add", { "index": 4 }],
+        ["used", { "id": 3 }]
+      ]
+    },
+    {
+      "name": "Used, then undo",
+      "taps": [["add", { "index": 1 }], ["used", { "id": 1 }], "undo"]
+    }
+  ]
+}

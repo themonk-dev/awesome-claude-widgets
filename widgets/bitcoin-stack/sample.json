@@ -1,0 +1,50 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.coinbase.com/v2/prices/BTC-USD/spot": {
+      "data": {
+        "amount": "47210.55",
+        "base": "BTC",
+        "currency": "USD"
+      }
+    },
+    "https://api.coinbase.com/v2/prices/BTC-USD/spot?date=*": {
+      "data": {
+        "amount": "46180.20",
+        "base": "BTC",
+        "currency": "USD"
+      }
+    }
+  },
+  "states": [
+    {
+      "name": "In BTC",
+      "taps": []
+    },
+    {
+      "name": "In sats",
+      "taps": ["cycle"]
+    },
+    {
+      "name": "In dollars",
+      "taps": [
+        [
+          "setUnit",
+          {
+            "value": "money"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Hidden",
+      "taps": ["hide"]
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

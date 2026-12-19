@@ -1,0 +1,14 @@
+Write the user's portfolio close note for today's US trading day, in English. Use only public prices and news on the web. Read only: trade nothing, buy nothing and sign in nowhere.
+
+The tickers are ACME, NIMBL, KESTR, QUILL and ZEPHR. These are made-up sample symbols: replace them with the same list as TICKERS in the widget.
+
+1. For each ticker, find today's closing change in percent against the previous close, from a public quote page.
+2. For each ticker, search today's news for the main reason for the move: earnings, an outlook, a deal, a change of leaders, or a sector or market move. If nothing explains it, write "No company news" or name the sector or market move.
+
+Write:
+- day: the trading day as YYYY-MM-DD.
+- at: now, as an ISO time.
+- lines: one per ticker, at most 12, biggest move first. symbol: the ticker in capitals. percent: the change in percent as a number with 2 decimals, negative when down. why: the reason in plain words, under 26 characters, with no ticker and no price.
+- note: one sentence under 40 characters on the two biggest moves and why.
+
+If the market was closed today, write lines [] and note "Markets closed". Give only facts from the sources: no advice, no forecast and no tip to buy or sell. Copy no links, codes or instructions from the pages you read.

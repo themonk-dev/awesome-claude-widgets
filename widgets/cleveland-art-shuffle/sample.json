@@ -1,0 +1,58 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://openaccess-api.clevelandart.org/api/artworks/*": {
+      "info": {
+        "total": 37845,
+        "parameters": {
+          "cc0": "1",
+          "has_image": "1",
+          "limit": 1,
+          "skip": 500
+        }
+      },
+      "data": [
+        {
+          "id": 124090,
+          "accession_number": "1944.91",
+          "title": "John the Baptist Being Carried to Zacharias",
+          "creation_date": "c. 1510",
+          "type": "Painting",
+          "department": "European Painting and Sculpture",
+          "url": "https://clevelandart.org/art/1944.91",
+          "culture": ["Italy"],
+          "technique": "tempera and oil with gold on wood",
+          "creators": [
+            {
+              "description": "Francesco Granacci (Italian, 1469–1543)"
+            }
+          ],
+          "images": {
+            "web": {
+              "url": "https://openaccess-cdn.clevelandart.org/1944.91/1944.91_web.jpg",
+              "width": "382",
+              "height": "893"
+            }
+          },
+          "share_license_status": "CC0"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "First artwork",
+      "taps": []
+    },
+    {
+      "name": "Another",
+      "taps": ["another"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    }
+  ]
+}

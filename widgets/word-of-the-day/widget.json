@@ -1,0 +1,29 @@
+{
+  "name": "Word of the Day",
+  "prompt": "A word Claude picks each day for my level, advanced English. Tap Reveal to see the meaning, an example sentence and words close in meaning; Next word asks for a new one. One Claude answer per new word.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "A new word each day for your level, with its meaning hidden until you tap Reveal.",
+    "tags": ["learning", "language", "ai"],
+    "sizes": {
+      "small": "The word and its type, or its meaning, with Next and Reveal.",
+      "medium": "The word large, or the word and meaning, with Next and Reveal.",
+      "large": "A flash card: the word in a sentence first, then the meaning, example and close words.",
+      "extraLarge": "Adds earlier words, or the close words on the first day.",
+      "lockScreen": "The word, the word and meaning, or the word and type."
+    },
+    "setup": [
+      {
+        "name": "LEVEL",
+        "default": "advanced English",
+        "about": "Who the words are for, such as beginner Spanish."
+      },
+      { "name": "NEXT_MAX", "default": "10", "about": "Next word taps a day that ask Claude." }
+    ],
+    "data": "Asks Claude for one word a day, plus one per Next word tap, sending only your level and recent words. Words stay on your iPhone. A short built-in list fills in when Claude can't answer."
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "now": "2026-12-18T14:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points%3E50&hitsPerPage=12": {
+      "hits": [
+        {
+          "created_at": "2026-12-18T12:00:00.000Z",
+          "title": "Show HN: Pocketbase-style backend in a single Go file",
+          "url": "https://example.org/show/1",
+          "author": "sample_user1",
+          "points": 184,
+          "story_text": null,
+          "num_comments": 62,
+          "created_at_i": 1797595200,
+          "_tags": ["story", "author_sample_user1", "story_46290000", "show_hn"],
+          "objectID": "46290000"
+        },
+        {
+          "created_at": "2026-12-18T10:30:00.000Z",
+          "title": "Show HN: I made a tiny synth that runs in the browser",
+          "url": "https://example.org/show/2",
+          "author": "sample_user2",
+          "points": 96,
+          "story_text": null,
+          "num_comments": 21,
+          "created_at_i": 1797589800,
+          "_tags": ["story", "author_sample_user2", "story_46289863", "show_hn"],
+          "objectID": "46289863"
+        },
+        {
+          "created_at": "2026-12-18T09:00:00.000Z",
+          "title": "Show HN: A plain text budget tool for the terminal",
+          "url": "https://example.org/show/3",
+          "author": "sample_user3",
+          "points": 312,
+          "story_text": null,
+          "num_comments": 140,
+          "created_at_i": 1797584400,
+          "_tags": ["story", "author_sample_user3", "story_46289726", "show_hn"],
+          "objectID": "46289726"
+        },
+        {
+          "created_at": "2026-12-18T07:30:00.000Z",
+          "title": "Show HN: Open-source flight tracker for a Raspberry Pi",
+          "url": null,
+          "author": "sample_user4",
+          "points": 71,
+          "story_text": "Code and parts list in the thread.",
+          "num_comments": 18,
+          "created_at_i": 1797579000,
+          "_tags": ["story", "author_sample_user4", "story_46289589", "show_hn"],
+          "objectID": "46289589"
+        },
+        {
+          "created_at": "2026-12-18T06:00:00.000Z",
+          "title": "Show HN: Learn SQL by fixing broken queries",
+          "url": "https://example.org/show/5",
+          "author": "sample_user5",
+          "points": 143,
+          "story_text": null,
+          "num_comments": 55,
+          "created_at_i": 1797573600,
+          "_tags": ["story", "author_sample_user5", "story_46289452", "show_hn"],
+          "objectID": "46289452"
+        },
+        {
+          "created_at": "2026-12-18T04:30:00.000Z",
+          "title": "Show HN: A CSS-only calendar you can print",
+          "url": "https://example.org/show/6",
+          "author": "sample_user6",
+          "points": 58,
+          "story_text": null,
+          "num_comments": 9,
+          "created_at_i": 1797568200,
+          "_tags": ["story", "author_sample_user6", "story_46289315", "show_hn"],
+          "objectID": "46289315"
+        },
+        {
+          "created_at": "2026-12-18T03:00:00.000Z",
+          "title": "Show HN: Local-first notes app with sync over Git",
+          "url": "https://example.org/show/7",
+          "author": "sample_user7",
+          "points": 227,
+          "story_text": null,
+          "num_comments": 98,
+          "created_at_i": 1797562800,
+          "_tags": ["story", "author_sample_user7", "story_46289178", "show_hn"],
+          "objectID": "46289178"
+        },
+        {
+          "created_at": "2026-12-18T01:30:00.000Z",
+          "title": "Show HN: A map of every public bench in my city",
+          "url": "https://example.org/show/8",
+          "author": "sample_user8",
+          "points": 88,
+          "story_text": null,
+          "num_comments": 30,
+          "created_at_i": 1797557400,
+          "_tags": ["story", "author_sample_user8", "story_46289041", "show_hn"],
+          "objectID": "46289041"
+        },
+        {
+          "created_at": "2026-12-18T00:00:00.000Z",
+          "title": "Show HN: Turn any RSS feed into an email digest",
+          "url": "https://example.org/show/9",
+          "author": "sample_user9",
+          "points": 64,
+          "story_text": null,
+          "num_comments": 12,
+          "created_at_i": 1797552000,
+          "_tags": ["story", "author_sample_user9", "story_46288904", "show_hn"],
+          "objectID": "46288904"
+        },
+        {
+          "created_at": "2026-12-17T22:30:00.000Z",
+          "title": "Show HN: A 2 KB library for keyboard shortcuts",
+          "url": "https://example.org/show/10",
+          "author": "sample_user10",
+          "points": 119,
+          "story_text": null,
+          "num_comments": 40,
+          "created_at_i": 1797546600,
+          "_tags": ["story", "author_sample_user10", "story_46288767", "show_hn"],
+          "objectID": "46288767"
+        },
+        {
+          "created_at": "2026-12-17T21:00:00.000Z",
+          "title": "Show HN: Visual diff for JSON files",
+          "url": "https://example.org/show/11",
+          "author": "sample_user11",
+          "points": 77,
+          "story_text": null,
+          "num_comments": 15,
+          "created_at_i": 1797541200,
+          "_tags": ["story", "author_sample_user11", "story_46288630", "show_hn"],
+          "objectID": "46288630"
+        },
+        {
+          "created_at": "2026-12-17T19:30:00.000Z",
+          "title": "Show HN: A weekend project to tune guitars by ear",
+          "url": "https://example.org/show/12",
+          "author": "sample_user12",
+          "points": 52,
+          "story_text": null,
+          "num_comments": 7,
+          "created_at_i": 1797535800,
+          "_tags": ["story", "author_sample_user12", "story_46288493", "show_hn"],
+          "objectID": "46288493"
+        }
+      ],
+      "nbHits": 1240,
+      "page": 0,
+      "nbPages": 84,
+      "hitsPerPage": 12,
+      "exhaustiveNbHits": false,
+      "query": "",
+      "params": "tags=show_hn&numericFilters=points%3E50&hitsPerPage=12",
+      "processingTimeMS": 3
+    }
+  },
+  "states": [
+    {
+      "name": "First project",
+      "taps": []
+    },
+    {
+      "name": "Two on",
+      "taps": ["next", "next"]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["next", "refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "None today",
+      "taps": [],
+      "replies": {
+        "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&numericFilters=points%3E50&hitsPerPage=12": {
+          "hits": []
+        }
+      }
+    }
+  ]
+}

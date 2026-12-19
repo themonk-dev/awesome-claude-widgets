@@ -1,0 +1,265 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "slack_search_public_and_private": {
+      "data": {
+        "ok": true,
+        "query": "after:2026-12-16",
+        "messages": {
+          "total": 14,
+          "matches": [
+            {
+              "iid": "m01",
+              "ts": "1797586200.000100",
+              "type": "message",
+              "user": "U0EX00001",
+              "username": "maya.lin",
+              "text": "Final onboarding copy is in the doc, two lines changed in step 2. Review at 3pm stays",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797586200000100",
+              "channel": {
+                "id": "C0EX00001",
+                "name": "design",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m02",
+              "ts": "1797585600.000200",
+              "type": "message",
+              "user": "U0EX00003",
+              "username": "priya.s",
+              "text": "Release 4.2 is tagged. Notes need the line about the export fix before we post them",
+              "permalink": "https://example.slack.com/archives/C0EX00003/p1797585600000200",
+              "channel": {
+                "id": "C0EX00003",
+                "name": "release",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m03",
+              "ts": "1797584400.000300",
+              "type": "message",
+              "user": "U0EX00002",
+              "username": "jon.park",
+              "text": "Agreed, we keep the blue for the primary button and drop the gradient",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797584400000300",
+              "channel": {
+                "id": "C0EX00001",
+                "name": "design",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m04",
+              "ts": "1797583800.000400",
+              "type": "message",
+              "user": "U0EX00004",
+              "username": "sam.taylor",
+              "text": "Two tickets about slow exports this morning, both on the old plan. Looking now",
+              "permalink": "https://example.slack.com/archives/C0EX00004/p1797583800000400",
+              "channel": {
+                "id": "C0EX00004",
+                "name": "support",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m05",
+              "ts": "1797582000.000500",
+              "type": "message",
+              "user": "U0EX00005",
+              "username": "lee.chen",
+              "text": "Can someone check the icon sizes on the settings screen? They look off on small phones",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797582000000500",
+              "channel": {
+                "id": "C0EX00001",
+                "name": "design",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m06",
+              "ts": "1797580800.000600",
+              "type": "message",
+              "user": "U0EX00003",
+              "username": "priya.s",
+              "text": "Staging is green, prod deploy window is 11:00 to 11:30",
+              "permalink": "https://example.slack.com/archives/C0EX00003/p1797580800000600",
+              "channel": {
+                "id": "C0EX00003",
+                "name": "release",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m07",
+              "ts": "1797579000.000700",
+              "type": "message",
+              "user": "U0EX00006",
+              "username": "ana.ruiz",
+              "text": "Morning! Do you have the slides from Tuesday?",
+              "permalink": "https://example.slack.com/archives/D0EX00006/p1797579000000700",
+              "channel": {
+                "id": "D0EX00006",
+                "name": "U0EX00006",
+                "is_im": true,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m08",
+              "ts": "1797566400.000800",
+              "type": "message",
+              "user": "U0EX00002",
+              "username": "jon.park",
+              "text": "New empty states are up for review, three options in the file",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797566400000800",
+              "channel": {
+                "id": "C0EX00001",
+                "name": "design",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m09",
+              "ts": "1797559200.000900",
+              "type": "message",
+              "user": "U0EX00004",
+              "username": "sam.taylor",
+              "text": "The customer confirmed the fix for the login loop works <https://status.example.com|status page>",
+              "permalink": "https://example.slack.com/archives/C0EX00004/p1797559200000900",
+              "channel": {
+                "id": "C0EX00004",
+                "name": "support",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m10",
+              "ts": "1797552000.001000",
+              "type": "message",
+              "user": "U0EX00007",
+              "username": "kim.ross",
+              "text": "Code freeze starts tonight at 18:00 for 4.2",
+              "permalink": "https://example.slack.com/archives/C0EX00003/p1797552000001000",
+              "channel": {
+                "id": "C0EX00003",
+                "name": "release",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m11",
+              "ts": "1797544800.001100",
+              "type": "message",
+              "user": "U0EX00001",
+              "username": "maya.lin",
+              "text": "Pushed the updated colour tokens, please pull before you build",
+              "permalink": "https://example.slack.com/archives/C0EX00001/p1797544800001100",
+              "channel": {
+                "id": "C0EX00001",
+                "name": "design",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m12",
+              "ts": "1797537600.001200",
+              "type": "message",
+              "user": "U0EX00008",
+              "username": "tom.ng",
+              "text": "Lunch and learn on Friday is about accessibility checks",
+              "permalink": "https://example.slack.com/archives/C0EX00009/p1797537600001200",
+              "channel": {
+                "id": "C0EX00009",
+                "name": "general",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m13",
+              "ts": "1797530400.001300",
+              "type": "message",
+              "user": "U0EX00004",
+              "username": "sam.taylor",
+              "text": "Queue is down to 6 open tickets",
+              "permalink": "https://example.slack.com/archives/C0EX00004/p1797530400001300",
+              "channel": {
+                "id": "C0EX00004",
+                "name": "support",
+                "is_im": false,
+                "is_mpim": false
+              }
+            },
+            {
+              "iid": "m14",
+              "ts": "1797523200.001400",
+              "type": "message",
+              "user": "U0EX00007",
+              "username": "kim.ross",
+              "text": "Draft release notes are in the release doc for comments",
+              "permalink": "https://example.slack.com/archives/C0EX00003/p1797523200001400",
+              "channel": {
+                "id": "C0EX00003",
+                "name": "release",
+                "is_im": false,
+                "is_mpim": false
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "ask": [
+    "{\"lines\": [{\"id\": \"C0EX00001\", \"line\": \"Onboarding copy is final; the 3pm review stays and the button keeps its blue\"}, {\"id\": \"C0EX00003\", \"line\": \"Release 4.2 is tagged; notes still need the export fix line before posting\"}, {\"id\": \"C0EX00004\", \"line\": \"Two new tickets on slow exports; the login loop fix is confirmed\"}]}"
+  ],
+  "states": [
+    {
+      "name": "This morning",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "All quiet",
+      "connector": {
+        "slack_search_public_and_private": {
+          "data": {
+            "ok": true,
+            "messages": {
+              "total": 0,
+              "matches": []
+            }
+          }
+        }
+      },
+      "taps": []
+    },
+    {
+      "name": "Claude didn't answer",
+      "ask": ["Sorry, no summary today."],
+      "taps": []
+    },
+    {
+      "name": "Offline",
+      "offline": true,
+      "taps": []
+    }
+  ]
+}

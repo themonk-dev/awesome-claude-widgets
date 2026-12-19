@@ -1,0 +1,31 @@
+{
+  "name": "Standup Notes",
+  "prompt": "Yesterday's merged pull requests from GitHub and moved issues from Linear as short standup lines, written each weekday morning by a scheduled task. A tap on a line opens the pull request or issue.",
+  "hosts": ["github.com", "linear.app"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "routine",
+      "origin": "asked",
+      "words": "each weekday morning",
+      "cron": "45 8 * * 1-5",
+      "when": "every weekday at about 9, in your time zone",
+      "reads": ["GitHub", "Linear"],
+      "most": { "items": 12 }
+    }
+  ],
+  "about": {
+    "summary": "What you did on the last workday: pull requests merged and issues moved, ready to read out at standup.",
+    "tags": ["developer", "work"],
+    "sizes": {
+      "small": "The first line, with how many merged and moved.",
+      "medium": "Two lines a page under the counts.",
+      "large": "Two count tiles, then four lines a page.",
+      "extraLarge": "Adds where the work was, by repo or team."
+    },
+    "setup": [],
+    "data": "A scheduled task reads GitHub and Linear each weekday morning and writes the lines to the widget. The widget only draws them, and links open GitHub or Linear."
+  }
+}

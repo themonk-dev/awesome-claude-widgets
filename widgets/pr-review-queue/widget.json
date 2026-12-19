@@ -1,0 +1,34 @@
+{
+  "name": "PR Review Queue",
+  "prompt": "Open pull requests waiting for my review, with repo, title, author and age. A tap on a PR opens it in GitHub; Oldest and Newest sort the queue. Public repos, from GitHub's search API.",
+  "hosts": ["api.github.com", "github.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "Open pull requests waiting for your review, with how long each has waited, oldest first.",
+    "tags": ["github", "developer"],
+    "sizes": {
+      "small": "The count, then one PR at a time with its age.",
+      "medium": "Two PRs at a time with repo, author and age, and Refresh.",
+      "large": "The count and the oldest age, Oldest and Newest tabs, and more rows.",
+      "extraLarge": "Adds the repos with the most PRs waiting.",
+      "lockScreen": "The count, the oldest age, or one line."
+    },
+    "setup": [
+      { "name": "USER", "default": "octocat", "about": "Your GitHub login." },
+      {
+        "name": "TEAM",
+        "default": "empty",
+        "about": "A team as org and team slug, to list its review requests instead of yours."
+      },
+      {
+        "name": "LATE_DAYS",
+        "default": "2",
+        "about": "Days of waiting after which a PR's age stands out."
+      }
+    ],
+    "data": "Searches public pull requests on api.github.com with no key. Private repos don't show. Links open github.com."
+  }
+}

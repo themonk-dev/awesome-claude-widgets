@@ -1,0 +1,30 @@
+{
+  "now": "2026-12-18T17:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New chart", "taps": [] },
+    { "name": "Three stars", "taps": ["add", "add", "add"] },
+    {
+      "name": "Reward earned",
+      "taps": ["add", "add", "add", "add", "add", "add", "add", "add", "add", "add"]
+    },
+    {
+      "name": "Reset, then undone",
+      "taps": [
+        "add",
+        "add",
+        "add",
+        "add",
+        "add",
+        "add",
+        "add",
+        "add",
+        "add",
+        "add",
+        "reset",
+        "undo"
+      ]
+    },
+    { "name": "Star taken back", "taps": ["add", "add", "undo"] }
+  ]
+}

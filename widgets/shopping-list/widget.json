@@ -1,0 +1,29 @@
+{
+  "name": "Shopping List",
+  "prompt": "The open items of my Todoist shopping project, each with Done to tick it off at the shop. A tap on an item opens it; a tap on the list's name opens the project. Connector: Todoist.",
+  "hosts": ["app.todoist.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Todoist", "tools": ["find-projects", "find-tasks", "complete-tasks"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 30 }],
+  "about": {
+    "summary": "What's still to get from your Todoist shopping project, with Done on each item to tick it off at the shop.",
+    "tags": ["shopping", "to-do"],
+    "sizes": {
+      "small": "The first item and its label, with Done.",
+      "medium": "Two items a page under the count, each with Done.",
+      "large": "The count and what you ticked today, then four items a page.",
+      "extraLarge": "Adds the three biggest groups by label, six items a page.",
+      "lockScreen": "The count, the first item, or one line."
+    },
+    "setup": [
+      {
+        "name": "PROJECT",
+        "default": "Shopping",
+        "about": "Your Todoist shopping project's name."
+      },
+      { "name": "KEEP", "default": "40", "about": "How many items one load reads." }
+    ],
+    "data": "Reads and completes items through the Todoist connector every 30 minutes. Links open Todoist."
+  }
+}

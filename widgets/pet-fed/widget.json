@@ -1,0 +1,30 @@
+{
+  "name": "Pet Fed?",
+  "prompt": "Morning and evening buttons for each pet so nobody feeds twice, showing the time each meal was given. Pets are a constant at the top, sample Biscuit and Miso. Everything clears at midnight.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "A morning and an evening button per pet, with the time each meal was given, so nobody feeds twice.",
+    "tags": ["pets", "home"],
+    "sizes": {
+      "small": "The meal due now, each pet's time or Due, and a button for the next pet.",
+      "medium": "Two pets side by side, each with a ring and both meal buttons.",
+      "large": "How many still need feeding, then a block per pet.",
+      "extraLarge": "Adds this week's meals as two capsules a day.",
+      "lockScreen": "A gauge of meals given, each pet's state, or one line.",
+      "controlCenter": "Marks the next pet due as fed."
+    },
+    "setup": [
+      { "name": "PETS", "default": "Biscuit, Miso", "about": "Your pets, 1 to 3 names." },
+      {
+        "name": "EVENING",
+        "default": "14",
+        "about": "The hour, on a 24 hour clock, when the evening meal becomes due."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Meals given stay in the widget's own state, with two weeks kept for the week view."
+  }
+}

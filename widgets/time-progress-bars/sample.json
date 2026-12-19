@@ -1,0 +1,55 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    {
+      "name": "Day",
+      "taps": []
+    },
+    {
+      "name": "Week",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "week"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Month",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "month"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Year",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "year"
+          }
+        ]
+      ]
+    },
+    {
+      "name": "New Year's Eve",
+      "now": "2026-12-31T23:30:00",
+      "taps": [
+        [
+          "show",
+          {
+            "value": "year"
+          }
+        ]
+      ]
+    }
+  ]
+}

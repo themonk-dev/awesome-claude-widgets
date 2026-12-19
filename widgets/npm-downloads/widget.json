@@ -1,0 +1,28 @@
+{
+  "name": "npm Downloads",
+  "prompt": "Weekly downloads of an npm package with the change on the week before, as day columns or a 30 day line. Buttons switch between 2 packages, react and zod, and between week and month; large and up compare the 2 packages. Data from the npm downloads API.",
+  "hosts": ["api.npmjs.org", "www.npmjs.com"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 180 }],
+  "about": {
+    "summary": "Downloads of an npm package this week or month, with its change and two packages side by side.",
+    "tags": ["code", "stats"],
+    "sizes": {
+      "small": "The week's downloads, the change, and a button for the other package.",
+      "medium": "Adds day columns or a 30 day line, and package and span buttons.",
+      "large": "Adds both packages as bars. A tap opens the package on npm.",
+      "extraLarge": "Adds the daily average, the best day and the other total.",
+      "lockScreen": "The week's downloads, with the change, or one line."
+    },
+    "setup": [
+      {
+        "name": "PACKAGES",
+        "default": "react, zod",
+        "about": "Two npm package names. Scoped names work too."
+      }
+    ],
+    "data": "Reads public daily download counts from api.npmjs.org every 3 hours, one call per package. npm counts a day once it is over."
+  }
+}

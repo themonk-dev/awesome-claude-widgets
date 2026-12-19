@@ -1,0 +1,28 @@
+{
+  "name": "Todoist Today",
+  "prompt": "My Todoist tasks due today, and the late ones, each with Done that completes it in Todoist. A green ring shows how much of today is done. A tap on a task opens it in Todoist.",
+  "hosts": ["app.todoist.com"],
+  "location": false,
+  "settings": [],
+  "connector": {
+    "name": "Todoist",
+    "tools": ["find-tasks-by-date", "find-completed-tasks", "complete-tasks"]
+  },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 30 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "Your Todoist tasks for today and late ones, with Done on each and a ring of today's progress.",
+    "tags": ["productivity", "to-do"],
+    "sizes": {
+      "small": "Tasks left, the first task with when it's due, and Done.",
+      "medium": "A ring with the count left beside two tasks with Done.",
+      "large": "Tasks left over a ring, then tasks with priority, when and a check.",
+      "extraLarge": "Adds tiles for late tasks, tasks due today and tasks done.",
+      "lockScreen": "A gauge of done against all, the first task, or one line."
+    },
+    "setup": [{ "name": "KEEP", "default": "30", "about": "How many tasks one load reads." }],
+    "data": "Reads today's tasks and the ones done today through the Todoist connector every 30 minutes. Done completes the task in Todoist."
+  }
+}

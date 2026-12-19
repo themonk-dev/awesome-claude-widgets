@@ -1,0 +1,29 @@
+{
+  "name": "Weekly Volume Chart",
+  "prompt": "Sets logged this week for Push, Pull, Legs and Core as bars, each with a line at its weekly goal, and the week's total. A Push, Pull, Legs or Core button logs a set and Undo takes the last one back. The week starts on Monday. Goals are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Sets logged this week per muscle group, each against its weekly goal, logged with a tap.",
+    "tags": ["fitness", "health"],
+    "sizes": {
+      "small": "The week's total, four small bars and a button that logs a set for the group furthest behind.",
+      "medium": "The total with Undo, and a tall button for each group with its bar.",
+      "large": "The total against the week's goal, sets by day, and the four bars with their buttons.",
+      "extraLarge": "Taller bars, sets by day and last week's total.",
+      "lockScreen": "A ring of sets against the week's goal, the total with the group that lags, or one line."
+    },
+    "setup": [
+      { "name": "GROUPS", "default": "Push, Pull, Legs, Core", "about": "The muscle groups." },
+      {
+        "name": "GOALS",
+        "default": "12, 12, 12, 9",
+        "about": "Sets a week for each group, in the same order."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Sets stay in the widget's own state for three weeks."
+  }
+}

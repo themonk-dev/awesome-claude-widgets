@@ -1,0 +1,37 @@
+{
+  "name": "Tide Times",
+  "prompt": "Next high and low tide and today's tide curve at a US NOAA station, San Francisco by default, with Today and Tomorrow tabs. A tap opens the NOAA station page. Public data from the NOAA tides API, no key.",
+  "hosts": ["api.tidesandcurrents.noaa.gov", "tidesandcurrents.noaa.gov"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 360 },
+    { "kind": "clock", "origin": "inferred", "every": 60 }
+  ],
+  "about": {
+    "summary": "When the tide turns next at one US station, and how high, with the day's tide curve.",
+    "tags": ["weather", "outdoors"],
+    "sizes": {
+      "small": "The next tide, big, with its height and a small curve.",
+      "medium": "Today and Tomorrow tabs, the next tide, the one after it and the curve.",
+      "large": "The next high and low side by side, the curve and all of the day's tides.",
+      "extraLarge": "A taller curve and the water level now, rising or falling.",
+      "lockScreen": "The next tide's time, the next high and low, or one line."
+    },
+    "setup": [
+      {
+        "name": "STATION",
+        "default": "9414290, San Francisco",
+        "about": "The NOAA station id. Find ids on the NOAA tides site."
+      },
+      { "name": "PLACE", "default": "San Francisco", "about": "A short name shown on the widget." },
+      {
+        "name": "ZONE",
+        "default": "America/Los_Angeles",
+        "about": "The station's time zone, so tide times read in local time there."
+      }
+    ],
+    "data": "Reads NOAA's tide predictions with no key, every 6 hours, and redraws each hour. A tap opens the station's page. Nothing is sent about you."
+  }
+}

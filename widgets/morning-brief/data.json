@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-18T06:32:00Z",
+  "summary": "Launch sign-off due, 2 replies",
+  "weather": { "highC": 8, "sky": "Light drizzle", "kind": "drizzle" },
+  "counts": { "meetings": 2, "replies": 2, "mentions": 1 },
+  "lines": [
+    {
+      "kind": "meeting",
+      "text": "Team standup 10:00",
+      "link": "https://calendar.google.com/calendar/r/day/2026/12/18"
+    },
+    {
+      "kind": "slack",
+      "text": "#launch: sign off the notes",
+      "link": "https://example.slack.com/archives/C0SAMPLE01/p1797573120000100"
+    },
+    {
+      "kind": "mail",
+      "text": "Riverside Hall venue quote",
+      "link": "https://mail.google.com/mail/u/0/#inbox/18f2a1c3d4e5f601"
+    },
+    {
+      "kind": "mail",
+      "text": "Sam asks about invoice 1042",
+      "link": "https://mail.google.com/mail/u/0/#inbox/18f2a1c3d4e5f602"
+    },
+    {
+      "kind": "meeting",
+      "text": "Design review 14:00, room 3B",
+      "link": "https://calendar.google.com/calendar/r/day/2026/12/18"
+    }
+  ]
+}

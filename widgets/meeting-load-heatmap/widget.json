@@ -1,0 +1,36 @@
+{
+  "name": "Meeting Load Heatmap",
+  "prompt": "A dot grid of my meeting hours per weekday from Google Calendar, for the past 4 weeks, this week and next week, with the hours this week against the 4-week average. Buttons switch between this week and next week, and a tap on a day opens it in Calendar.",
+  "hosts": ["calendar.google.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "Google Calendar", "tools": ["list_events"] },
+  "updates": [
+    { "kind": "poll", "origin": "inferred", "minutes": 60 },
+    { "kind": "clock", "origin": "inferred", "every": 1440 }
+  ],
+  "about": {
+    "summary": "How full each weekday is with meetings, as a dot grid of six weeks from your calendar.",
+    "tags": ["calendar", "work"],
+    "sizes": {
+      "small": "Hours in meetings this week or next, five day bars and an arrow to switch weeks.",
+      "medium": "A small grid of six weeks, the week's hours and five day keys that open each day.",
+      "large": "The hours against the 4-week average, then the grid with each week's total. A tap on a dot opens that day.",
+      "extraLarge": "Adds the average for each weekday over the last 4 weeks.",
+      "lockScreen": "Hours this week, this and next week, or one line."
+    },
+    "setup": [
+      {
+        "name": "MIN_PEOPLE",
+        "default": "2",
+        "about": "An event counts only with at least this many people, you included."
+      },
+      {
+        "name": "FULL_DAY",
+        "default": "6",
+        "about": "Meeting hours that make a day's dot full strength."
+      }
+    ],
+    "data": "Reads your events through the Google Calendar connector. Only the minutes in meetings per day are kept, with no titles or people. Day links open Google Calendar."
+  }
+}

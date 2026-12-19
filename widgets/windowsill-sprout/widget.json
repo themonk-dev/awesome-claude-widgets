@@ -1,0 +1,32 @@
+{
+  "name": "Windowsill Sprout",
+  "prompt": "A plant in a pot that grows a little each day you water it, with a Water button once a day. It goes from seed to sprout, seedling, sapling, leafy, budding and in bloom.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "A plant in a pot that grows a little each day you water it, from seed to bloom.",
+    "tags": ["game", "habit"],
+    "sizes": {
+      "small": "The plant, its stage, the day count and a water button.",
+      "medium": "A bigger plant beside its stage, how it is doing and Water.",
+      "large": "Adds the growth stages with the days to the next one.",
+      "extraLarge": "Adds the last 14 days as dots."
+    },
+    "setup": [
+      {
+        "name": "STAGES",
+        "default": "Seed, Sprout, Seedling, Sapling, Leafy, Budding, In bloom at day 21",
+        "about": "The stage names and the day each starts."
+      },
+      {
+        "name": "THIRSTY_AFTER",
+        "default": "3",
+        "about": "Days with no water before the leaves go pale."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. The days watered stay in the widget's own state."
+  }
+}

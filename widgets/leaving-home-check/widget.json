@@ -1,0 +1,29 @@
+{
+  "name": "Leaving Home Check",
+  "prompt": "Keys, wallet, stove off and lights off: tick each before I go out, and the ticks clear each morning at 4. Start over clears them. The items are a constant at the top.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "A short list to tick before you go out: keys, wallet, stove and lights. Ticks clear each morning.",
+    "tags": ["home", "checklist"],
+    "sizes": {
+      "small": "How many are left and four keys to tick.",
+      "medium": "Adds a ring and a round key per item with its name.",
+      "large": "The count beside a ring, then the list with the time you ticked each.",
+      "extraLarge": "Adds the last 7 days as columns.",
+      "lockScreen": "A gauge of items ticked, the count over a bar, or one line."
+    },
+    "setup": [
+      {
+        "name": "ITEMS",
+        "default": "Keys, Wallet, Stove off, Lights off",
+        "about": "2 to 6 items, each with a name, a short name and an icon."
+      },
+      { "name": "RESET_HOUR", "default": "4", "about": "Hour the ticks clear for a new day." }
+    ],
+    "data": "Nothing leaves your iPhone. Ticks stay in the widget's own state, and about 5 weeks of counts are kept."
+  }
+}

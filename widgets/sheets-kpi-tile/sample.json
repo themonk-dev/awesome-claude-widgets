@@ -1,0 +1,77 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "connector": {
+    "get_values": {
+      "range": "KPI!A1:D13",
+      "majorDimension": "ROWS",
+      "values": [
+        ["Month", "Sign-ups", "Revenue", "Churn"],
+        ["Jan", 312, "£18,400", "3.1%"],
+        ["Feb", 298, "£18,950", "3.4%"],
+        ["Mar", 341, "£20,120", "2.9%"],
+        ["Apr", 365, "£21,300", "2.8%"],
+        ["May", 352, "£21,050", "3.0%"],
+        ["Jun", 388, "£22,640", "2.7%"],
+        ["Jul", 401, "£23,900", "2.6%"],
+        ["Aug", 379, "£23,410", "2.9%"],
+        ["Sep", 420, "£24,780", "2.5%"],
+        ["Oct", 446, "£26,020", "2.4%"],
+        ["Nov", 431, "£25,600", "2.6%"],
+        ["Dec", 468, "£27,350", "2.3%"]
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Sign-ups",
+      "taps": []
+    },
+    {
+      "name": "Revenue",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": 1
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Churn",
+      "taps": [
+        [
+          "pick",
+          {
+            "value": 2
+          }
+        ]
+      ]
+    },
+    {
+      "name": "Next on small",
+      "taps": ["next"]
+    },
+    {
+      "name": "Refreshed",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "Empty range",
+      "taps": [],
+      "connector": {
+        "get_values": {
+          "range": "KPI!A1:D13",
+          "majorDimension": "ROWS",
+          "values": []
+        }
+      }
+    }
+  ]
+}

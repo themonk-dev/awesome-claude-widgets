@@ -1,0 +1,28 @@
+{
+  "name": "Recovery Check-in",
+  "prompt": "Sleep, soreness and energy taps, each 1 to 3, turn into a plain call for the day: Train hard, Go easy or Rest day. It clears each morning and shows last week's calls as marks. No scores and no health claims.",
+  "hosts": [],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "Rate sleep, soreness and energy, and get a plain call for the day: Train hard, Go easy or Rest day.",
+    "tags": ["fitness", "health"],
+    "sizes": {
+      "small": "One question at a time with three choices, then the call.",
+      "medium": "A ring for how much is rated and three marks per question.",
+      "large": "The call, word choices per question and the last 7 days' calls.",
+      "extraLarge": "Adds how the call is worked out.",
+      "lockScreen": "The call, the call with its line, or one line."
+    },
+    "setup": [
+      {
+        "name": "MORNING",
+        "default": "4",
+        "about": "The hour, on a 24 hour clock, the check-in clears each morning."
+      }
+    ],
+    "data": "Nothing leaves your iPhone. Ratings and the last five weeks of calls stay in the widget's own state."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Element of the Day",
+  "prompt": "One chemical element a day on its own tile with its symbol, atomic number, name and one fact. A Next element button steps to the following one, and a tap on the tile opens the element's Wikipedia page.",
+  "hosts": ["en.wikipedia.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 1440 }],
+  "about": {
+    "summary": "One chemical element a day on its own tile, as in the periodic table, with one fact about it.",
+    "tags": ["science", "learning"],
+    "sizes": {
+      "small": "The tile, the name and a Next button.",
+      "medium": "A big tile beside one fact.",
+      "large": "The element, its fact, and a small periodic table with it lit.",
+      "extraLarge": "A bigger tile and the table full width.",
+      "lockScreen": "The number and symbol, the name, or one line."
+    },
+    "setup": [
+      {
+        "name": "STEP",
+        "default": "37",
+        "about": "How far each day jumps through the table. Keep it free of factors shared with 118 so all elements come up."
+      }
+    ],
+    "data": "Built in. The 118 elements and their facts are in the widget, and nothing is sent anywhere. A tap opens the element's page on Wikipedia."
+  }
+}

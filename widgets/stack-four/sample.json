@@ -1,0 +1,49 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "states": [
+    { "name": "New game", "taps": [] },
+    {
+      "name": "In play",
+      "taps": [
+        ["drop", { "column": 3 }],
+        ["drop", { "column": 2 }],
+        ["step", { "direction": 1 }],
+        "step"
+      ]
+    },
+    {
+      "name": "You win",
+      "taps": [
+        ["drop", { "column": 3 }],
+        ["drop", { "column": 4 }],
+        ["drop", { "column": 2 }],
+        ["drop", { "column": 5 }],
+        ["drop", { "column": 1 }]
+      ]
+    },
+    {
+      "name": "Bot wins",
+      "taps": [
+        ["drop", { "column": 1 }],
+        ["drop", { "column": 2 }],
+        ["drop", { "column": 3 }],
+        ["drop", { "column": 4 }],
+        ["drop", { "column": 5 }],
+        ["drop", { "column": 6 }],
+        ["drop", { "column": 0 }]
+      ]
+    },
+    {
+      "name": "Second game, bot opens",
+      "taps": [
+        ["drop", { "column": 3 }],
+        ["drop", { "column": 4 }],
+        ["drop", { "column": 2 }],
+        ["drop", { "column": 5 }],
+        ["drop", { "column": 1 }],
+        "newGame"
+      ]
+    }
+  ]
+}

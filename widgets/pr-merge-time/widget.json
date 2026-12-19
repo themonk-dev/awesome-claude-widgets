@@ -1,0 +1,29 @@
+{
+  "name": "PR Merge Time",
+  "prompt": "The median hours from open to merge over a GitHub repo's last 20 merged pull requests, with how the times spread. Tabs switch between a few repos and between the last 20 or 50 PRs, and the latest merged PRs open on a tap. Connector: GitHub.",
+  "hosts": ["github.com"],
+  "location": false,
+  "settings": [],
+  "connector": { "name": "GitHub", "tools": ["search_pull_requests"] },
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 60 }],
+  "about": {
+    "summary": "How long pull requests wait before they merge in a repo, as the median over the last 20 or 50.",
+    "tags": ["code", "github"],
+    "sizes": {
+      "small": "The median, the repo and how many PRs count.",
+      "medium": "Adds how the times spread, and tabs for the repo and the number of PRs.",
+      "large": "Adds the latest merged PRs with each one's time to merge.",
+      "extraLarge": "Shows more of the latest merged PRs.",
+      "lockScreen": "The median, the median with the repo, or one line."
+    },
+    "setup": [
+      {
+        "name": "REPOS",
+        "default": "nodejs/node, denoland/deno",
+        "about": "The repos to switch between, as owner and name."
+      },
+      { "name": "SIZES", "default": "20, 50", "about": "How many of the latest merged PRs count." }
+    ],
+    "data": "Reads merged pull requests through the GitHub connector, one search a load, every hour or when you switch. It only reads. A PR opens on github.com."
+  }
+}

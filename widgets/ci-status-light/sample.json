@@ -1,0 +1,196 @@
+{
+  "now": "2026-12-18T09:40:00",
+  "timeZone": "Europe/London",
+  "replies": {
+    "https://api.github.com/repos/nodejs/node/actions/runs?branch=main&per_page=10&exclude_pull_requests=true": {
+      "total_count": 5321,
+      "workflow_runs": [
+        {
+          "id": 12000000900,
+          "name": "Test Linux",
+          "head_branch": "main",
+          "head_sha": "a1b2c3d000000000000000000000000000000000",
+          "display_title": "doc: fix a typo in the fs guide",
+          "run_number": 48210,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000900",
+          "created_at": "2026-12-18T08:31:05Z",
+          "updated_at": "2026-12-18T08:52:40Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T08:31:05Z"
+        },
+        {
+          "id": 12000000893,
+          "name": "Linters",
+          "head_branch": "main",
+          "head_sha": "a1b2c3d000000000000000000000000000000000",
+          "display_title": "doc: fix a typo in the fs guide",
+          "run_number": 48207,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000893",
+          "created_at": "2026-12-18T08:31:04Z",
+          "updated_at": "2026-12-18T08:36:12Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T08:31:04Z"
+        },
+        {
+          "id": 12000000886,
+          "name": "Test macOS",
+          "head_branch": "main",
+          "head_sha": "b2c3d4e000000000000000000000000000000000",
+          "display_title": "stream: tidy the buffer code",
+          "run_number": 48204,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "failure",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000886",
+          "created_at": "2026-12-18T06:02:11Z",
+          "updated_at": "2026-12-18T06:40:55Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T06:02:11Z"
+        },
+        {
+          "id": 12000000879,
+          "name": "Test Linux",
+          "head_branch": "main",
+          "head_sha": "b2c3d4e000000000000000000000000000000000",
+          "display_title": "stream: tidy the buffer code",
+          "run_number": 48201,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000879",
+          "created_at": "2026-12-18T06:02:10Z",
+          "updated_at": "2026-12-18T06:24:31Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T06:02:10Z"
+        },
+        {
+          "id": 12000000872,
+          "name": "Coverage Linux",
+          "head_branch": "main",
+          "head_sha": "c3d4e5f000000000000000000000000000000000",
+          "display_title": "test: add a case for empty input",
+          "run_number": 48198,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000872",
+          "created_at": "2026-12-18T03:15:00Z",
+          "updated_at": "2026-12-18T03:20:02Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T03:15:00Z"
+        },
+        {
+          "id": 12000000865,
+          "name": "Test Linux",
+          "head_branch": "main",
+          "head_sha": "c3d4e5f000000000000000000000000000000000",
+          "display_title": "test: add a case for empty input",
+          "run_number": 48195,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000865",
+          "created_at": "2026-12-18T03:14:58Z",
+          "updated_at": "2026-12-18T03:37:44Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T03:14:58Z"
+        },
+        {
+          "id": 12000000858,
+          "name": "Linters",
+          "head_branch": "main",
+          "head_sha": "c3d4e5f000000000000000000000000000000000",
+          "display_title": "test: add a case for empty input",
+          "run_number": 48192,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000858",
+          "created_at": "2026-12-18T03:14:57Z",
+          "updated_at": "2026-12-18T03:19:30Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-18T03:14:57Z"
+        },
+        {
+          "id": 12000000851,
+          "name": "Test Linux",
+          "head_branch": "main",
+          "head_sha": "d4e5f6a000000000000000000000000000000000",
+          "display_title": "build: bump a tool version",
+          "run_number": 48189,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000851",
+          "created_at": "2026-12-17T23:40:12Z",
+          "updated_at": "2026-12-18T00:03:01Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-17T23:40:12Z"
+        },
+        {
+          "id": 12000000844,
+          "name": "Build from tarball",
+          "head_branch": "main",
+          "head_sha": "d4e5f6a000000000000000000000000000000000",
+          "display_title": "build: bump a tool version",
+          "run_number": 48186,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000844",
+          "created_at": "2026-12-17T23:40:10Z",
+          "updated_at": "2026-12-18T00:11:45Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-17T23:40:10Z"
+        },
+        {
+          "id": 12000000837,
+          "name": "Linters",
+          "head_branch": "main",
+          "head_sha": "d4e5f6a000000000000000000000000000000000",
+          "display_title": "build: bump a tool version",
+          "run_number": 48183,
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success",
+          "html_url": "https://github.com/nodejs/node/actions/runs/12000000837",
+          "created_at": "2026-12-17T23:40:09Z",
+          "updated_at": "2026-12-17T23:45:20Z",
+          "run_attempt": 1,
+          "run_started_at": "2026-12-17T23:40:09Z"
+        }
+      ]
+    }
+  },
+  "states": [
+    {
+      "name": "Latest run",
+      "taps": []
+    },
+    {
+      "name": "After refresh",
+      "taps": ["refresh"]
+    },
+    {
+      "name": "Offline",
+      "taps": [],
+      "offline": true
+    },
+    {
+      "name": "No runs yet",
+      "taps": [],
+      "replies": {
+        "https://api.github.com/repos/nodejs/node/actions/runs?branch=main&per_page=10&exclude_pull_requests=true": {
+          "total_count": 0,
+          "workflow_runs": []
+        }
+      }
+    }
+  ]
+}

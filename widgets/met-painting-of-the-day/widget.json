@@ -1,0 +1,27 @@
+{
+  "name": "Met Painting Today",
+  "prompt": "One open-access painting from The Metropolitan Museum of Art each day, with its picture, title, artist and date. A tap opens the painting's page, and a shuffle button shows another. Public data from The Met's collection API, no key; the widget goes through a list of object IDs.",
+  "hosts": ["collectionapi.metmuseum.org", "images.metmuseum.org", "www.metmuseum.org"],
+  "location": false,
+  "settings": [],
+  "connector": null,
+  "updates": [{ "kind": "poll", "origin": "inferred", "minutes": 360 }],
+  "about": {
+    "summary": "One open-access painting from The Met each day, with a wall label and a tap to its page.",
+    "tags": ["art", "museum"],
+    "sizes": {
+      "small": "The painting as a banner, its title and artist.",
+      "medium": "The painting as a square beside its title and artist, with a shuffle button.",
+      "large": "The painting as a banner over the title, artist and date.",
+      "extraLarge": "A taller picture, plus the medium, the artist's life and the gallery."
+    },
+    "setup": [
+      {
+        "name": "PAINTINGS",
+        "default": "10 paintings",
+        "about": "The Met object IDs to go through, one a day. Each must be public domain with a picture."
+      }
+    ],
+    "data": "Reads one object a day from The Met's open collection API with no key, and its picture from The Met's image host. Links open the painting's page at The Met."
+  }
+}
