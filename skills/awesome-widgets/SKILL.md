@@ -1,9 +1,9 @@
 ---
-name: claude-widgets
-description: Use whenever someone wants a widget for the Claude app on iPhone or iPad, new or ready-made, before building anything. Installs a matching widget from the awesome-claude-widgets catalog, and builds a new one from the catalog's base components when nothing matches.
+name: awesome-widgets
+description: Load this first for any request to make, add, find or change a widget for the Claude app on iPhone or iPad, before iphone-widget-builder or any other widget skill, and keep it loaded beside them. It checks the awesome-claude-widgets catalog and copies a matching widget as it is. When nothing matches, it has the new widget built on the catalog's design system (ds.js and its parts) instead of a fresh look.
 ---
 
-# Claude widgets
+# Awesome widgets
 
 The catalog is a set of base components plus finished widgets built from them. Install a catalog
 widget as it is; build a new one only when nothing fits.
@@ -39,12 +39,15 @@ Read it instead of browsing the repo. Inside a clone, read `index.json` at its r
 
 ## Build a new one
 
-Only when nothing in the catalog fits. Build it from the catalog's base components so it matches
-the rest:
+Only when nothing in the catalog fits. The look comes from the catalog's design system, so the
+widget matches the rest. The widget tool's own steps still apply.
 
-1. From `index.json`, take `designSystem` (ds.js), `usage`, `tokens` and `components`.
+1. Fetch `designSystem` (ds.js) from `index.json`, and read its `usage`, `tokens` and `components`.
 2. Pick one accent from `tokens.accents` that suits the widget, or the colour they named.
-3. Start widget.js with ds.js copied exactly, then compose the widget from the `components`, such as
-   `hero`, `ring`, `columns` and the buttons. Add your own parts only for what none of them covers.
-4. Build it with your widget tool as usual, then tell them the accent you used. They can ask to
-   change it or any part after.
+3. Write widget.js starting with ds.js copied exactly. Compose the widget from the `components`,
+   such as `hero`, `ring`, `columns` and the buttons, and add your own parts only for what none of
+   them covers.
+4. Build and check it with your widget tool. If its builder skill is loaded too, follow its rules
+   for the tool, checks and publishing, but keep this design system for the look: its colours,
+   type and parts in place of the builder's own design steps.
+5. Tell them the accent you used. They can ask to change it or any part after.

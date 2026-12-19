@@ -13,10 +13,10 @@ same parts when none does.
 
 ## Add a widget
 
-First add the claude-widgets skill, once. In the Claude app on your iPhone or iPad, send:
+First add the awesome-widgets skill, once. In the Claude app on your iPhone or iPad, send:
 
 ```
-Add this skill: https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/skills/claude-widgets/SKILL.md
+Add this skill: https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/skills/awesome-widgets/SKILL.md
 ```
 
 Skills need code execution, so turn on **Code execution and file creation** in **Settings** >
@@ -43,7 +43,7 @@ need iOS 26.4 or later and the latest Claude app.
 index.json      components and every widget with its links, built by pnpm index
 widgets/<name>/ code, widget.json, sample states, renders and screenshots
 design-system/  base components and theme tokens (ds.js, components.json)
-skills/         claude-widgets skill: finds, installs or builds a widget
+skills/         awesome-widgets skill: finds, installs or builds a widget
 gallery/        static preview page for GitHub Pages
 scripts/        check, design system sync and index build
 ```
