@@ -62,6 +62,88 @@
       "call": "icon(name, size, label?)",
       "use": "A filled icon in the accent colour."
     },
+    { "name": "gap", "call": "gap(size)", "use": "A fixed space of `size` points." },
+    {
+      "name": "space",
+      "call": "space(size?)",
+      "use": "Space that grows to take what is left, at least `size`."
+    },
+    {
+      "name": "rowsThatFit",
+      "call": "rowsThatFit(room, rowHeight, count?)",
+      "use": "How many rows of a height fit in a room, at most `count`."
+    },
+    {
+      "name": "header",
+      "call": "header(title, { icon?, trailing? })",
+      "use": "A small title row in the accent, with text or a node at the end."
+    },
+    {
+      "name": "badge",
+      "call": "badge(icon, label, { size?, done? })",
+      "use": "A round icon mark at the start of a row."
+    },
+    {
+      "name": "letter",
+      "call": "letter(value, { size?, done?, label? })",
+      "use": "A round mark with one or two letters, for initials or codes."
+    },
+    {
+      "name": "row",
+      "call": "row(title, { lead?, detail?, value?, height? })",
+      "use": "A list row: lead mark, title, detail line and a value at the end."
+    },
+    { "name": "chip", "call": "chip(value, props?)", "use": "A short tag in a tinted capsule." },
+    {
+      "name": "bar",
+      "call": "bar(share, { height? })",
+      "use": "A horizontal bar filled from 0 to 1."
+    },
+    {
+      "name": "barRow",
+      "call": "barRow(name, value, share)",
+      "use": "A name and value over a bar."
+    },
+    {
+      "name": "rings",
+      "call": "rings(diameter, shares, center?)",
+      "use": "Rings inside each other, one per share."
+    },
+    {
+      "name": "curve",
+      "call": "curve(values, { height? })",
+      "use": "A smooth line chart with a soft fill under it."
+    },
+    {
+      "name": "timer",
+      "call": "timer(end, { start?, size? })",
+      "use": "A live clock the iPhone moves itself; with start, a count between two times."
+    },
+    {
+      "name": "panel",
+      "call": "panel(props, ...children)",
+      "use": "A quiet rounded panel for grouped content."
+    },
+    {
+      "name": "empty",
+      "call": "empty(icon, title, note?)",
+      "use": "What to show when there is nothing to show."
+    },
+    {
+      "name": "quietButton",
+      "call": "quietButton(action, { icon?, title?, label?, args? })",
+      "use": "A second action: an outlined capsule."
+    },
+    {
+      "name": "linkButton",
+      "call": "linkButton(url, title, { icon? })",
+      "use": "The outlined capsule as a link to a web address."
+    },
+    {
+      "name": "tabs",
+      "call": "tabs(options, selected, action)",
+      "use": "One capsule per [value, title]; a tap calls action with { value }."
+    },
     {
       "name": "accent",
       "call": "accent",

@@ -30,6 +30,7 @@ const fontSize = { caption: 13, body: 15, title: 17, number: 28, hero: 34 };
 const stretch = { maxWidth: "infinity", maxHeight: "infinity" };
 const fullWidth = { maxWidth: "infinity", frameAlign: "leading" };
 const toShare = value => Math.min(1, Math.max(0, Number(value) || 0));
+const plain = { monospacedDigit: true, fixedSize: true };
 
 function designSystem(accentName) {
   const accent = accents[accentName];
@@ -83,7 +84,7 @@ function designSystem(accentName) {
         height: size,
         accentable: true,
       }),
-      center,
+      center ?? null,
     );
   };
 
@@ -151,6 +152,199 @@ function designSystem(accentName) {
   const icon = (name, size, label) =>
     Icon(name, { font: size, style: "fill", color: accent.text, label });
 
+  // Layout. A fixed gap, a gap that grows, and how many rows of a height fit in a room.
+  const gap = size => Spacer({ minLength: size, maxHeight: size });
+  const space = (size = 0) => Spacer({ minLength: size });
+  const rowsThatFit = (room, rowHeight, count = Infinity) =>
+    Math.max(0, Math.min(count, Math.floor(room / rowHeight)));
+
+  // A small title row: icon and title in the accent, with something at the trailing end.
+  const header = (title, { icon: name, trailing } = {}) =>
+    HStack(
+      { spacing: 6, ...fullWidth },
+      name ? Icon(name, { font: fontSize.caption, style: "fill", color: accent.text }) : null,
+      text(title, fontSize.caption, "semibold", { color: accent.text, textCase: "uppercase" }),
+      Spacer({ minLength: 4 }),
+      typeof trailing === "string" ? tertiary(trailing) : (trailing ?? null),
+    );
+
+  // A round mark at the start of a row: an icon or one or two letters on a tinted circle.
+  // `done` greys it out for rows that are finished or past.
+  const mark = (content, { size = 30, done = false } = {}) =>
+    ZStack(
+      { width: size, height: size },
+      Circle({ fill: done ? palette.label : accent.fill, opacity: done ? 0.08 : 0.18 }),
+      content,
+    );
+  const badge = (name, label, { size = 30, done = false } = {}) =>
+    mark(
+      Icon(name, {
+        font: Math.round(size * 0.5),
+        style: "fill",
+        color: done ? palette.tertiaryLabel : accent.text,
+        label,
+      }),
+      { size, done },
+    );
+  const letter = (value, { size = 30, done = false, label } = {}) =>
+    mark(
+      text(String(value).slice(0, 2), Math.round(size * 0.45), "bold", {
+        color: done ? palette.tertiaryLabel : accent.text,
+        label: label ?? String(value),
+      }),
+      { size, done },
+    );
+
+  // A list row: a lead mark, a title with an optional detail line, and a value at the end.
+  const row = (title, { lead, detail, value, height = 44 } = {}) =>
+    HStack(
+      { spacing: 10, height, ...fullWidth },
+      lead ?? null,
+      VStack(
+        { align: "leading", spacing: 1, ...fullWidth },
+        text(title, fontSize.body, "semibold"),
+        detail ? secondary(detail, fontSize.caption) : null,
+      ),
+      value === undefined || value === null ? null : text(value, fontSize.body, "semibold", plain),
+    );
+
+  // A short tag in a tinted capsule.
+  const chip = (value, props = {}) =>
+    text(value, fontSize.caption, "semibold", {
+      color: accent.text,
+      background: { color: accent.fill, opacity: 0.18 },
+      padding: { horizontal: 8, vertical: 3 },
+      clip: "capsule",
+      fixedSize: true,
+      ...props,
+    });
+
+  // A horizontal bar filled to `share` (0 to 1), with the rest as the track.
+  const bar = (share, { height = 8 } = {}) =>
+    ZStack(
+      { align: "leading", height, maxWidth: "infinity", clip: "capsule" },
+      Rectangle({ fill: track }),
+      Path({
+        d: [["M", 0, 0], ["L", toShare(share), 0], ["L", toShare(share), 1], ["L", 0, 1], ["Z"]],
+        fill: accent.fill,
+        accentable: true,
+        maxWidth: "infinity",
+        maxHeight: "infinity",
+      }),
+    );
+
+  // A labelled bar: name and value on one line, the bar under them.
+  const barRow = (name, value, share) =>
+    VStack(
+      { align: "leading", spacing: 4, ...fullWidth },
+      HStack(
+        { spacing: 8, ...fullWidth },
+        text(name, fontSize.body, "semibold"),
+        Spacer({ minLength: 4 }),
+        secondary(value, fontSize.body, plain),
+      ),
+      bar(share),
+    );
+
+  // Rings inside each other, one per share, from the outside in.
+  const rings = (diameter, shares, center) => {
+    const lineWidth = Math.round(diameter * 0.11);
+    return ZStack(
+      { width: diameter, height: diameter },
+      shares.map((share, index) => ring(diameter - index * 2 * (lineWidth + 2), share)),
+      center ?? null,
+    );
+  };
+
+  // A smooth line over values, with a soft fill under it.
+  const curve = (values, { height } = {}) =>
+    Chart({
+      type: "line",
+      data: values,
+      color: accent.fill,
+      smooth: true,
+      lineWidth: 3,
+      fill: { from: 0.3, to: 0 },
+      ...(height ? { height } : {}),
+      maxWidth: "infinity",
+    });
+
+  // A live clock that the iPhone moves on its own. With `start`, a count from start to end.
+  const timer = (end, { start, size = fontSize.hero } = {}) =>
+    Text(start === undefined ? { date: end, style: "timer" } : { timerInterval: [start, end] }, {
+      font: size,
+      weight: "bold",
+      color: accent.text,
+      accentable: true,
+      ...plain,
+    });
+
+  // A quiet panel for grouped content.
+  const panel = (props, ...children) =>
+    VStack(
+      {
+        align: "leading",
+        spacing: 4,
+        padding: 10,
+        background: { color: palette.label, opacity: 0.06 },
+        cornerRadius: 12,
+        ...fullWidth,
+        ...props,
+      },
+      children,
+    );
+
+  // What to show when there is nothing to show: an icon, a line and an optional note.
+  const empty = (name, title, note) =>
+    VStack(
+      { spacing: 6, ...stretch },
+      Icon(name, { font: fontSize.number, style: "fill", color: palette.tertiaryLabel }),
+      text(title, fontSize.body, "semibold", { textAlign: "center", lineLimit: 2 }),
+      note ? secondary(note, fontSize.caption, { textAlign: "center", lineLimit: 2 }) : null,
+    );
+
+  // A second action: an outlined capsule with a title and an optional icon.
+  const quietButton = (action, { icon: name, title, label, args } = {}) =>
+    Button(
+      { action, ...(args ? { args } : {}) },
+      HStack(
+        { spacing: 6, height: 32, padding: { horizontal: 12 }, border: outline, clip: "capsule" },
+        name ? Icon(name, { font: fontSize.caption, weight: "semibold", label }) : null,
+        title ? text(title, fontSize.caption, "semibold") : null,
+      ),
+    );
+
+  // The same capsule as a link that opens a web address.
+  const linkButton = (url, title, { icon: name } = {}) =>
+    Link(
+      url,
+      HStack(
+        { spacing: 6, height: 32, padding: { horizontal: 12 }, border: outline, clip: "capsule" },
+        name ? Icon(name, { font: fontSize.caption, weight: "semibold" }) : null,
+        text(title, fontSize.caption, "semibold"),
+      ),
+    );
+
+  // Tabs: one capsule per option; the selected one is filled. Each tap calls
+  // `action` with { value }.
+  const tabs = (options, selected, action) =>
+    HStack(
+      { spacing: 4, ...fullWidth },
+      options.map(([value, title]) =>
+        Button(
+          { action, args: { value } },
+          text(title, fontSize.caption, "semibold", {
+            color: value === selected ? palette.background : palette.secondaryLabel,
+            background:
+              value === selected ? palette.label : { color: palette.label, opacity: 0.06 },
+            height: 28,
+            padding: { horizontal: 10 },
+            clip: "capsule",
+          }),
+        ),
+      ),
+    );
+
   return {
     accent,
     track,
@@ -164,6 +358,24 @@ function designSystem(accentName) {
     primaryButton,
     iconButton,
     icon,
+    gap,
+    space,
+    rowsThatFit,
+    header,
+    badge,
+    letter,
+    row,
+    chip,
+    bar,
+    barRow,
+    rings,
+    curve,
+    timer,
+    panel,
+    empty,
+    quietButton,
+    linkButton,
+    tabs,
   };
 }
 // End of design system.
