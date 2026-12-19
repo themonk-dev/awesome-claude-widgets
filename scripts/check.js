@@ -1,7 +1,7 @@
 // Checks every widget: its files, its widget.json, its copy of the design system, and that it
 // renders every size and Lock Screen accessory in every sample state without errors.
 import { execFile } from "node:child_process";
-import { access, readFile } from "node:fs/promises";
+import { access, readFile, readdir } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
@@ -9,6 +9,7 @@ import {
   DESIGN_SYSTEM,
   GALLERY_INDEX,
   ROOT,
+  WIDGETS_DIR,
   buildGalleryIndex,
   formatIndex,
   listWidgets,
@@ -17,6 +18,18 @@ import {
 } from "./lib/widgets.js";
 
 const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json", "README.md", "renders"];
+
+// Renders are served from GitHub Pages, so an SVG must not carry anything that runs or loads.
+const UNSAFE_SVG = [
+  [/<script\b/i, "a script"],
+  [/<foreignObject\b/i, "foreignObject"],
+  [/<!(DOCTYPE|ENTITY)\b/i, "a DOCTYPE or entity"],
+  [/\son[a-z]+\s*=/i, "an event handler"],
+  [/\bhref\s*=\s*["']?(?!#)/i, "a link that isn't to the same file"],
+  [/url\(\s*["']?(?!#)/i, "a url() that isn't to the same file"],
+  [/@import\b/i, "a CSS import"],
+  [/javascript:/i, "a javascript: URL"],
+];
 
 const RENDER_CHECK = path.join(import.meta.dirname, "lib/render-check.js");
 const RENDER_TIMEOUT = 30_000;
@@ -63,18 +76,47 @@ async function checkRenders(slug) {
   }
 }
 
+// Symlinks could point a check, sync or the gallery at files outside the repo.
+async function findSymlinks(dir) {
+  const found = [];
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const file = path.join(dir, entry.name);
+    if (entry.isSymbolicLink()) found.push(path.relative(ROOT, file));
+    else if (entry.isDirectory()) found.push(...(await findSymlinks(file)));
+  }
+  return found;
+}
+
+async function checkSvgs(slug) {
+  const problems = [];
+  for (const file of await readdir(widgetPath(slug, "renders"))) {
+    if (!file.endsWith(".svg")) {
+      problems.push(`renders/${file} should be an SVG`);
+      continue;
+    }
+    const svg = await readFile(widgetPath(slug, `renders/${file}`), "utf8");
+    for (const [pattern, what] of UNSAFE_SVG) {
+      if (pattern.test(svg)) problems.push(`renders/${file} has ${what}`);
+    }
+  }
+  return problems;
+}
+
 async function checkWidget(slug, designSystem) {
   const missing = [];
   for (const file of REQUIRED_FILES) {
     await access(widgetPath(slug, file)).catch(() => missing.push(file));
   }
   if (missing.length > 0) return [`missing ${missing.join(", ")}`];
+  const links = await findSymlinks(widgetPath(slug, ""));
+  if (links.length > 0) return links.map(link => `${link} is a symlink`);
 
   const problems = checkManifest(await readJson(widgetPath(slug, "widget.json")));
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
   }
+  problems.push(...(await checkSvgs(slug)));
   problems.push(...(await checkRenders(slug)));
   return problems;
 }
@@ -102,12 +144,16 @@ async function mapPooled(items, task) {
 
 const designSystem = await readFile(DESIGN_SYSTEM, "utf8");
 const slugs = await listWidgets();
+const strays = (await readdir(WIDGETS_DIR, { withFileTypes: true })).filter(entry =>
+  entry.isSymbolicLink(),
+);
 const results = await mapPooled(slugs, slug =>
   checkWidget(slug, designSystem).catch(error => [error.message]),
 );
 const failures = results.flatMap((problems, index) =>
   problems.map(problem => `${slugs[index]}: ${problem}`),
 );
+failures.push(...strays.map(entry => `widgets/${entry.name} is a symlink`));
 failures.push(...(await checkGalleryIndex()));
 
 if (failures.length > 0) {
