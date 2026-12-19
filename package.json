@@ -15,7 +15,8 @@
     "check": "node scripts/check.js",
     "sync": "node scripts/sync-design-system.js",
     "index": "node scripts/build-index.js",
-    "verify": "pnpm format:check && pnpm lint && pnpm check"
+    "verify": "pnpm format:check && pnpm lint && pnpm check",
+    "prepare": "git config core.hooksPath .githooks"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
