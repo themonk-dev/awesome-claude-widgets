@@ -41,6 +41,8 @@ jobs:
         with:
           persist-credentials: false
       - name: Install zizmor and actionlint
+        env:
+          GOTOOLCHAIN: go1.27.5
         run: |
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --require-hashes --only-binary :all: -r .github/workflow-tools.txt
