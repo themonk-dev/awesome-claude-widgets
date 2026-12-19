@@ -37,6 +37,8 @@ pnpm verify   # format check, lint and widget check
 
 - `pnpm sync` copies `design-system/ds.js` into every widget after you change it.
 - `pnpm gallery` rebuilds `gallery/widgets.json` after you add a widget or its renders.
+- A widget that reads a connector or your location can only use hosts listed in
+  `scripts/reviewed-hosts.json`. A maintainer adds a host there after checking it.
 - Commits follow [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`,
   `docs:`, `chore:`, `ci:`.
 

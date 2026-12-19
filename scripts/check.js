@@ -34,12 +34,47 @@ const UNSAFE_SVG = [
 const RENDER_CHECK = path.join(import.meta.dirname, "lib/render-check.js");
 const RENDER_TIMEOUT = 30_000;
 
+// A plain host name such as api.example.com: no scheme, port, path, wildcard or IP address.
+const HOST_NAME = /^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/;
+const PROMPT_MAX = 400;
+
+// Hosts a maintainer has checked. A widget that reads a connector or your location could send
+// that data to any host it lists, so it may only list these.
+const REVIEWED_HOSTS = new Set(
+  await readJson(path.join(import.meta.dirname, "reviewed-hosts.json")),
+);
+
+function checkHosts(manifest) {
+  if (!Array.isArray(manifest.hosts)) return ["hosts should be a list"];
+  const problems = [];
+  const readsPrivateData = Boolean(manifest.connector) || manifest.location === true;
+  for (const host of manifest.hosts) {
+    if (typeof host !== "string" || !HOST_NAME.test(host)) {
+      problems.push(
+        `host ${JSON.stringify(host)} should be a plain host name like api.example.com`,
+      );
+    } else if (readsPrivateData && !REVIEWED_HOSTS.has(host)) {
+      problems.push(
+        `host ${host} needs review, since this widget reads a connector or your location; ` +
+          "add it to scripts/reviewed-hosts.json once checked",
+      );
+    }
+  }
+  return problems;
+}
+
 function checkManifest(manifest) {
   const problems = [];
   const words = manifest.name?.split(" ").length ?? 0;
   if (words < 2 || words > 4) problems.push("name should be 2 to 4 words");
-  if (typeof manifest.prompt !== "string") problems.push("prompt should be a string");
-  if (!Array.isArray(manifest.hosts)) problems.push("hosts should be a list");
+  if (typeof manifest.prompt !== "string") {
+    problems.push("prompt should be a string");
+  } else {
+    if (manifest.prompt.length > PROMPT_MAX)
+      problems.push(`prompt is over ${PROMPT_MAX} characters`);
+    if (/[a-z]+:\/\/|www\./i.test(manifest.prompt)) problems.push("prompt should not hold links");
+  }
+  problems.push(...checkHosts(manifest));
   if (typeof manifest.location !== "boolean") problems.push("location should be true or false");
   if (!Array.isArray(manifest.settings) || manifest.settings.length > 0) {
     problems.push("settings should be an empty list");
