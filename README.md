@@ -1,29 +1,30 @@
 # Awesome Claude Widgets
 
-Ready-made Home Screen and Lock Screen widgets for the Claude app on iPhone and iPad.
-
-Every widget shares one design system, in the style of Apple's own widgets. See the
+Ready-made Home Screen and Lock Screen widgets for the Claude app on iPhone and iPad. They share
+one design system in the style of Apple's own widgets. See the
 [gallery](https://themonk-dev.github.io/awesome-claude-widgets/gallery/) for what they look like.
 
-## Widgets
+## Add a widget
 
-| Widget                                  | What it shows                               |
-| --------------------------------------- | ------------------------------------------- |
-| [Water Glasses](widgets/water-glasses/) | Glasses of water today against a daily goal |
+Copy a widget's prompt and paste it into the Claude app on your iPhone or iPad. Claude reads the
+widget's code and makes it for you. You need iOS 26.4 or later and the latest Claude app.
 
-## Use a widget
+<!-- widgets:start -->
 
-Each folder in [`widgets/`](widgets/) holds a widget's code (`widget.js`), its settings
-(`widget.json`) and a README with what it shows and what you can change. To add one to your
-iPhone, share the folder with Claude in the Claude app and ask it to make the widget.
+| Widget                                  | What it shows                                                                     | Paste in Claude                                                                                                                                   |
+| --------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Water Glasses](widgets/water-glasses/) | Glasses of water today against a daily goal, with a ring that fills as you drink. | `Make me the Water Glasses widget from https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.js` |
+
+<!-- widgets:end -->
 
 ## Layout
 
 ```
+index.json      every widget with its links, built from each widget.json
+widgets/<name>/ code, widget.json (settings and what it shows), sample states, renders
 design-system/  shared look: colours, type and parts (ds.js)
-widgets/<name>/ one folder per widget: code, settings, sample states, renders
 gallery/        static preview page for GitHub Pages
-scripts/        check, design system sync and gallery index
+scripts/        check, design system sync and index build
 ```
 
 ## Contributing
@@ -35,8 +36,11 @@ pnpm install
 pnpm verify   # format check, lint and widget check
 ```
 
+- Describe a widget in the `about` block of its `widget.json`: a one-line summary, tags, what each
+  size shows, the constants people can change and where its data goes.
+- `pnpm index` rebuilds `index.json` and the table above. `pnpm check` fails if either is out of
+  date.
 - `pnpm sync` copies `design-system/ds.js` into every widget after you change it.
-- `pnpm gallery` rebuilds `gallery/widgets.json` after you add a widget or its renders.
 - A widget that reads a connector or your location can only use hosts listed in
   `scripts/reviewed-hosts.json`. A maintainer adds a host there after checking it.
 - Commits follow [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`,

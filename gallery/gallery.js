@@ -9,19 +9,20 @@ function renderImage(slug, render) {
   return image;
 }
 
-function widgetCard({ slug, name, description, renders }) {
+function widgetCard({ slug, name, summary, renders }) {
   const card = document.createElement("article");
   const title = document.createElement("h2");
-  const summary = document.createElement("p");
+  const text = document.createElement("p");
   const images = document.createElement("div");
   title.textContent = name;
-  summary.textContent = description;
+  text.textContent = summary;
   images.className = "renders";
   images.append(...renders.map(render => renderImage(slug, render)));
-  card.append(title, summary, images);
+  card.append(title, text, images);
   return card;
 }
 
-const response = await fetch("widgets.json");
-const widgets = await response.json();
+// index.json at the repo root lists every widget; scripts/build-index.js writes it.
+const response = await fetch("../index.json");
+const { widgets } = await response.json();
 document.getElementById("widgets").append(...widgets.map(widgetCard));

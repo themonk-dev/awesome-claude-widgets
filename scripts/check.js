@@ -5,19 +5,18 @@ import { access, readFile, readdir } from "node:fs/promises";
 import { availableParallelism } from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
+import { INDEX, README, buildIndex, buildReadme, previewOf } from "./lib/catalog.js";
 import {
   DESIGN_SYSTEM,
-  GALLERY_INDEX,
   ROOT,
   WIDGETS_DIR,
-  buildGalleryIndex,
-  formatIndex,
+  listRenders,
   listWidgets,
   readJson,
   widgetPath,
 } from "./lib/widgets.js";
 
-const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json", "README.md", "renders"];
+const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json", "renders"];
 
 // Renders are served from GitHub Pages, so an SVG must not carry anything that runs or loads.
 const UNSAFE_SVG = [
@@ -37,6 +36,18 @@ const RENDER_TIMEOUT = 30_000;
 // A plain host name such as api.example.com: no scheme, port, path, wildcard or IP address.
 const HOST_NAME = /^(?=.{1,253}$)([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}$/;
 const PROMPT_MAX = 400;
+const SUMMARY_MAX = 160;
+const TAG = /^[a-z]+(-[a-z]+)*$/;
+const CONSTANT = /^[A-Z][A-Z0-9_]*$/;
+const SIZES = new Set([
+  "small",
+  "medium",
+  "large",
+  "extraLarge",
+  "extraWide",
+  "lockScreen",
+  "controlCenter",
+]);
 
 // Hosts a maintainer has checked. A widget that reads a connector or your location could send
 // that data to any host it lists, so it may only list these.
@@ -80,6 +91,42 @@ function checkManifest(manifest) {
     problems.push("settings should be an empty list");
   }
   if (!Array.isArray(manifest.updates)) problems.push("updates should be a list");
+  return problems;
+}
+
+const isText = value => typeof value === "string" && value.trim().length > 0;
+
+// The about block: what the widget shows at each size, the constants you can change and where
+// its data goes. It feeds index.json and the README, so it is checked like code.
+function checkAbout(about, source) {
+  if (typeof about !== "object" || about === null) return ["about should be an object"];
+  const problems = [];
+  if (!isText(about.summary) || about.summary.length > SUMMARY_MAX) {
+    problems.push(`about.summary should be 1 to ${SUMMARY_MAX} characters`);
+  }
+  const { tags } = about;
+  if (!Array.isArray(tags) || tags.length < 1 || tags.length > 4 || !tags.every(t => TAG.test(t))) {
+    problems.push("about.tags should be 1 to 4 lowercase words, like health or to-do");
+  }
+  const sizes = Object.entries(about.sizes ?? {});
+  if (!sizes.some(([size]) => size === "small")) problems.push("about.sizes should have small");
+  for (const [size, text] of sizes) {
+    if (!SIZES.has(size)) problems.push(`about.sizes.${size} isn't a size`);
+    else if (!isText(text)) problems.push(`about.sizes.${size} should say what it shows`);
+  }
+  if (!Array.isArray(about.setup)) {
+    problems.push("about.setup should be a list, empty if nothing can be changed");
+  } else {
+    for (const item of about.setup) {
+      if (!CONSTANT.test(item?.name ?? "") || !isText(item.default) || !isText(item.about)) {
+        problems.push("each about.setup item needs a CONSTANT_NAME, a default and an about");
+      } else if (!new RegExp(`^const ${item.name} = `, "m").test(source)) {
+        problems.push(`about.setup names ${item.name}, which widget.js doesn't define`);
+      }
+    }
+  }
+  if (!isText(about.data)) problems.push("about.data should say where the widget's data goes");
+  if (JSON.stringify(about).includes("\u2014")) problems.push("about should not use em dashes");
   return problems;
 }
 
@@ -146,8 +193,10 @@ async function checkWidget(slug, designSystem) {
   const links = await findSymlinks(widgetPath(slug, ""));
   if (links.length > 0) return links.map(link => `${link} is a symlink`);
 
-  const problems = checkManifest(await readJson(widgetPath(slug, "widget.json")));
+  const manifest = await readJson(widgetPath(slug, "widget.json"));
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
+  const problems = [...checkManifest(manifest), ...checkAbout(manifest.about, source)];
+  if (!previewOf(await listRenders(slug))) problems.push("renders should have medium or small");
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
   }
@@ -156,11 +205,13 @@ async function checkWidget(slug, designSystem) {
   return problems;
 }
 
-async function checkGalleryIndex() {
-  const current = await readFile(GALLERY_INDEX, "utf8").catch(() => "");
-  return current === formatIndex(await buildGalleryIndex())
-    ? []
-    : ["gallery/widgets.json is out of date; run pnpm gallery"];
+// index.json and the README table are built from the widgets, so they must match them.
+async function checkIndex() {
+  const index = await buildIndex();
+  const stale = [];
+  if ((await readFile(INDEX, "utf8").catch(() => "")) !== index) stale.push("index.json");
+  if ((await readFile(README, "utf8")) !== (await buildReadme(index))) stale.push("README.md");
+  return stale.map(file => `${file} is out of date; run pnpm index`);
 }
 
 // Runs `task` on every item, a few at a time, and returns the results in order.
@@ -189,7 +240,8 @@ const failures = results.flatMap((problems, index) =>
   problems.map(problem => `${slugs[index]}: ${problem}`),
 );
 failures.push(...strays.map(entry => `widgets/${entry.name} is a symlink`));
-failures.push(...(await checkGalleryIndex()));
+// The index reads every widget.json, so it is only built once they all pass.
+if (failures.length === 0) failures.push(...(await checkIndex()));
 
 if (failures.length > 0) {
   console.error(failures.join("\n"));

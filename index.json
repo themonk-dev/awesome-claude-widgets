@@ -1,0 +1,29 @@
+{
+  "about": "Widgets for the Claude app on iPhone and iPad. Each one links its code and settings.",
+  "widgets": [
+    {
+      "slug": "water-glasses",
+      "name": "Water Glasses",
+      "summary": "Glasses of water today against a daily goal, with a ring that fills as you drink.",
+      "tags": ["health"],
+      "sizes": ["small", "medium", "large", "extraLarge", "lockScreen", "controlCenter"],
+      "connector": null,
+      "location": false,
+      "hosts": [],
+      "code": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.js",
+      "manifest": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.json",
+      "preview": "https://github.com/themonk-dev/awesome-claude-widgets/blob/main/widgets/water-glasses/renders/medium.svg",
+      "renders": [
+        "small",
+        "medium",
+        "large",
+        "extraLarge",
+        "small-dark",
+        "large-dark",
+        "circular",
+        "rectangular",
+        "inline"
+      ]
+    }
+  ]
+}

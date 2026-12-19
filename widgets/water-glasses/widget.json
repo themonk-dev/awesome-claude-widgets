@@ -5,5 +5,28 @@
   "location": false,
   "settings": [],
   "connector": null,
-  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }]
+  "updates": [{ "kind": "clock", "origin": "inferred", "every": 60 }],
+  "about": {
+    "summary": "Glasses of water today against a daily goal, with a ring that fills as you drink.",
+    "tags": ["health"],
+    "sizes": {
+      "small": "The count in a ring, with Undo and Plus.",
+      "medium": "The count, how you're doing against the time of day, and the ring.",
+      "large": "Adds the last 7 days as columns.",
+      "extraLarge": "Adds today's plan, one capsule per glass from 8 AM to 10 PM, and the daily amount.",
+      "lockScreen": "A gauge, the count over a bar, or one line.",
+      "controlCenter": "Adds a glass."
+    },
+    "setup": [
+      { "name": "GOAL", "default": "8", "about": "Glasses a day." },
+      {
+        "name": "GLASS",
+        "default": "250 ml, 8 oz",
+        "about": "Size of one glass. The widget uses the unit your iPhone uses."
+      },
+      { "name": "FIRST_HOUR", "default": "8", "about": "Hour the first glass is due." },
+      { "name": "LAST_HOUR", "default": "22", "about": "Hour the last glass is due." }
+    ],
+    "data": "Nothing leaves your iPhone. Taps stay in the widget's own state, and only the last 7 days are kept."
+  }
 }
