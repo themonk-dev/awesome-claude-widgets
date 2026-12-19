@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "water-glasses",
+    "name": "Water Glasses",
+    "description": "Glasses of water today against a goal of 8, with Plus and Undo buttons and the last 7 days as columns. Lock Screen and Control Center add a glass.",
+    "renders": [
+      "small",
+      "medium",
+      "large",
+      "extraLarge",
+      "small-dark",
+      "large-dark",
+      "circular",
+      "rectangular",
+      "inline"
+    ]
+  }
+]
