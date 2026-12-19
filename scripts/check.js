@@ -29,7 +29,7 @@ import {
 
 const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json"];
 
-// Screenshots are PNG or JPEG only, checked by their first bytes, and kept small for the gallery.
+// Screenshots are PNG or JPEG only, checked by their first bytes, and kept small.
 const SCREENSHOT_MAX = 1024 * 1024;
 const IMAGE_START = [
   Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
@@ -231,7 +231,7 @@ async function checkRenders(slug) {
   }
 }
 
-// Symlinks could point a check, sync or the gallery at files outside the repo.
+// Symlinks could point a check or sync at files outside the repo.
 async function findSymlinks(dir) {
   const found = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {

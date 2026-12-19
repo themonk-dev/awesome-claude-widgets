@@ -23,10 +23,6 @@ export default [
     languageOptions: { globals: globals.node },
   },
   {
-    files: ["gallery/**/*.js"],
-    languageOptions: { globals: globals.browser },
-  },
-  {
     files: ["design-system/**/*.js", "widgets/**/*.js"],
     languageOptions: {
       sourceType: "script",

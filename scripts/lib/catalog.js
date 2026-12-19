@@ -85,8 +85,9 @@ export async function buildIndex() {
 }
 
 // With the skill added, asking by name is enough: the skill holds the install rules.
+// Names link to the widget's page on the site, which has its previews; the code link sits beside it.
 const tableRow = ({ slug, name, summary }) =>
-  `| [${name}](widgets/${slug}/) | ${summary} | \`Add the ${name} widget\` |`;
+  `| [${name}](https://widgets.themonk.dev/w/${slug}) ([code](widgets/${slug}/)) | ${summary} | \`Add the ${name} widget\` |`;
 
 // README.md with the table between the widgets markers rebuilt from index.json.
 export async function buildReadme(indexText) {
