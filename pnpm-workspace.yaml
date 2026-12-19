@@ -1,0 +1,5 @@
+# Supply chain guards. See SECURITY.md.
+minimumReleaseAge: 20160 # 14 days, in minutes
+strictDepBuilds: true
+blockExoticSubdeps: true
+trustPolicy: no-downgrade

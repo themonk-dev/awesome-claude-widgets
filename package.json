@@ -1,0 +1,26 @@
+{
+  "name": "awesome-claude-widgets",
+  "private": true,
+  "description": "Ready-made widgets for the Claude app on iPhone and iPad",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.27.0+sha512.49a274cf0cd4b3674b4f03c089f686cd7437083d35f4393146f9262c1b3bb7cede18743b849b4d28c48b693952597e8f59da02115c53142b691e38e852088d05",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "check": "node scripts/check.js",
+    "sync": "node scripts/sync-design-system.js",
+    "gallery": "node scripts/build-gallery.js",
+    "verify": "pnpm format:check && pnpm lint && pnpm check"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "prettier": "3.10.2"
+  }
+}
