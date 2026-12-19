@@ -264,6 +264,7 @@ async function checkWidget(slug, designSystem) {
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
   const problems = [...checkManifest(manifest), ...checkAbout(manifest.about, source)];
   problems.push(...checkSample(await readJson(widgetPath(slug, "sample.json")), manifest));
+  problems.push(...(await checkFeed(slug, manifest)));
   problems.push(...(await checkScreenshots(slug)));
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
@@ -321,6 +322,34 @@ function checkSample(sample, manifest) {
     const host = URL.canParse(url) ? new URL(url).hostname : null;
     if (!manifest.hosts?.includes(host)) {
       problems.push(`sample.json reply ${url} isn't on a host in widget.json`);
+    }
+  }
+  return problems;
+}
+
+// A feed widget ships the scheduled task that writes its data (task.txt) and its starting data
+// (data.json). Both or neither, and only for a widget whose updates include a routine.
+const TASK_MAX = 4000;
+
+async function checkFeed(slug, manifest) {
+  const task = await readFile(widgetPath(slug, "task.txt"), "utf8").catch(() => null);
+  const data = await readFile(widgetPath(slug, "data.json"), "utf8").catch(() => null);
+  const routine = manifest.updates?.some(update => update?.kind === "routine");
+  if (task === null && data === null) {
+    return routine ? ["a routine widget needs task.txt and data.json"] : [];
+  }
+  const problems = [];
+  if (!routine) problems.push("task.txt and data.json are only for a widget with a routine update");
+  if (task === null || data === null)
+    problems.push("a feed widget needs both task.txt and data.json");
+  if (task !== null && (!isText(task) || task.length > TASK_MAX || task.includes("\u2014"))) {
+    problems.push(`task.txt should be plain text under ${TASK_MAX} characters, with no em dashes`);
+  }
+  if (data !== null) {
+    try {
+      JSON.parse(data);
+    } catch {
+      problems.push("data.json isn't valid JSON");
     }
   }
   return problems;

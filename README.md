@@ -62,6 +62,8 @@ pnpm verify   # format check, lint and widget check
 - `sample.json` holds the states the check draws: `now`, `timeZone` and `states` (each a name and
   its taps), plus made-up `replies` for fetch, `connector` replies, `ask` answers, a `location` and
   feed `data` when the widget uses them. The check never reaches the network.
+- A widget filled by a scheduled task also has `task.txt` (the task's instructions) and
+  `data.json` (its starting data).
 - `node scripts/check.js <name>` checks one widget.
 - Real iPhone screenshots go in `screenshots/`, named for the size: `medium.png`, `small-dark.jpg`,
   `circular.png` and so on (PNG or JPEG, up to 1 MB). The index and gallery show them.

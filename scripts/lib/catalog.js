@@ -1,6 +1,6 @@
 // Builds index.json and the widget table in README.md from every widget's widget.json, so the
 // list lives in one place. scripts/build-index.js writes them and scripts/check.js compares.
-import { readFile } from "node:fs/promises";
+import { access, readFile } from "node:fs/promises";
 import path from "node:path";
 import prettier from "prettier";
 import packageJson from "../../package.json" with { type: "json" };
@@ -24,6 +24,12 @@ const PREVIEW_ORDER = ["medium", "small"];
 const previewOf = screenshots =>
   PREVIEW_ORDER.map(name => screenshots.find(file => file.split(".")[0] === name)).find(Boolean);
 
+const exists = file =>
+  access(file).then(
+    () => true,
+    () => false,
+  );
+
 async function widgetEntry(slug) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const screenshots = await listScreenshots(slug);
@@ -40,6 +46,9 @@ async function widgetEntry(slug) {
     hosts: manifest.hosts,
     code: `${RAW}/${folder}/widget.js`,
     manifest: `${RAW}/${folder}/widget.json`,
+    // A feed widget: a scheduled task (task.txt) writes its data, starting from data.json.
+    task: (await exists(widgetPath(slug, "task.txt"))) ? `${RAW}/${folder}/task.txt` : null,
+    data: (await exists(widgetPath(slug, "data.json"))) ? `${RAW}/${folder}/data.json` : null,
     preview: preview ? `${WEB}/${folder}/screenshots/${preview}` : null,
     screenshots,
   };

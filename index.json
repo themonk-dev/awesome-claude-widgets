@@ -167,6 +167,8 @@
       "hosts": [],
       "code": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.js",
       "manifest": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.json",
+      "task": null,
+      "data": null,
       "preview": null,
       "screenshots": []
     }
