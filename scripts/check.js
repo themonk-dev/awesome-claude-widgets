@@ -12,7 +12,6 @@ import {
   README,
   buildIndex,
   buildReadme,
-  previewOf,
   skillVersions,
 } from "./lib/catalog.js";
 import {
@@ -20,25 +19,13 @@ import {
   ROOT,
   WIDGETS_DIR,
   SCREENSHOT,
-  listRenders,
+  SHOT_NAMES,
   listWidgets,
   readJson,
   widgetPath,
 } from "./lib/widgets.js";
 
-const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json", "renders"];
-
-// Renders are served from GitHub Pages, so an SVG must not carry anything that runs or loads.
-const UNSAFE_SVG = [
-  [/<script\b/i, "a script"],
-  [/<foreignObject\b/i, "foreignObject"],
-  [/<!(DOCTYPE|ENTITY)\b/i, "a DOCTYPE or entity"],
-  [/\son[a-z]+\s*=/i, "an event handler"],
-  [/\bhref\s*=\s*["']?(?!#)/i, "a link that isn't to the same file"],
-  [/url\(\s*["']?(?!#)/i, "a url() that isn't to the same file"],
-  [/@import\b/i, "a CSS import"],
-  [/javascript:/i, "a javascript: URL"],
-];
+const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json"];
 
 // Screenshots are PNG or JPEG only, checked by their first bytes, and kept small for the gallery.
 const SCREENSHOT_MAX = 1024 * 1024;
@@ -209,22 +196,7 @@ async function findSymlinks(dir) {
   return found;
 }
 
-async function checkSvgs(slug) {
-  const problems = [];
-  for (const file of await readdir(widgetPath(slug, "renders"))) {
-    if (!file.endsWith(".svg")) {
-      problems.push(`renders/${file} should be an SVG`);
-      continue;
-    }
-    const svg = await readFile(widgetPath(slug, `renders/${file}`), "utf8");
-    for (const [pattern, what] of UNSAFE_SVG) {
-      if (pattern.test(svg)) problems.push(`renders/${file} has ${what}`);
-    }
-  }
-  return problems;
-}
-
-async function checkScreenshots(slug, renders) {
+async function checkScreenshots(slug) {
   const folder = await lstat(widgetPath(slug, "screenshots")).catch(() => null);
   if (!folder) return [];
   if (!folder.isDirectory()) return ["screenshots should be a folder"];
@@ -234,8 +206,8 @@ async function checkScreenshots(slug, renders) {
     if (file === ".gitkeep") continue;
     const where = `screenshots/${file}`;
     const name = file.match(SCREENSHOT)?.[1];
-    if (!name || !renders.includes(name)) {
-      problems.push(`${where} should be named like a render: <render>.png, .jpg or .jpeg`);
+    if (!SHOT_NAMES.has(name)) {
+      problems.push(`${where} should be named for a size, like medium.png or small-dark.jpg`);
       continue;
     }
     if (seen.has(name)) problems.push(`${where} is a second screenshot of ${name}`);
@@ -267,13 +239,10 @@ async function checkWidget(slug, designSystem) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
   const source = await readFile(widgetPath(slug, "widget.js"), "utf8");
   const problems = [...checkManifest(manifest), ...checkAbout(manifest.about, source)];
-  const renders = await listRenders(slug);
-  if (!previewOf(renders)) problems.push("renders should have medium or small");
-  problems.push(...(await checkScreenshots(slug, renders)));
+  problems.push(...(await checkScreenshots(slug)));
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
   }
-  problems.push(...(await checkSvgs(slug)));
   problems.push(...(await checkRenders(slug)));
   return problems;
 }

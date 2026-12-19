@@ -1,17 +1,16 @@
 const ACCESSORIES = new Set(["circular", "rectangular", "inline"]);
 
-// A real screenshot of a size wins over its render.
-function renderImage(slug, render, screenshots) {
-  const shot = screenshots.find(file => file.split(".")[0] === render);
+function screenshotImage(slug, file) {
+  const size = file.split(".")[0];
   const image = document.createElement("img");
-  image.src = `../widgets/${slug}/${shot ? `screenshots/${shot}` : `renders/${render}.svg`}`;
-  image.alt = render;
+  image.src = `../widgets/${slug}/screenshots/${file}`;
+  image.alt = size;
   image.loading = "lazy";
-  if (ACCESSORIES.has(render)) image.className = "accessory";
+  if (ACCESSORIES.has(size)) image.className = "accessory";
   return image;
 }
 
-function widgetCard({ slug, name, summary, renders, screenshots }) {
+function widgetCard({ slug, name, summary, screenshots }) {
   const card = document.createElement("article");
   const title = document.createElement("h2");
   const text = document.createElement("p");
@@ -19,7 +18,7 @@ function widgetCard({ slug, name, summary, renders, screenshots }) {
   title.textContent = name;
   text.textContent = summary;
   images.className = "renders";
-  images.append(...renders.map(render => renderImage(slug, render, screenshots)));
+  images.append(...screenshots.map(file => screenshotImage(slug, file)));
   card.append(title, text, images);
   return card;
 }

@@ -4,14 +4,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import prettier from "prettier";
 import packageJson from "../../package.json" with { type: "json" };
-import {
-  ROOT,
-  listRenders,
-  listScreenshots,
-  listWidgets,
-  readJson,
-  widgetPath,
-} from "./widgets.js";
+import { ROOT, listScreenshots, listWidgets, readJson, widgetPath } from "./widgets.js";
 
 export const INDEX = path.join(ROOT, "index.json");
 export const README = path.join(ROOT, "README.md");
@@ -25,24 +18,16 @@ const WEB = `https://github.com/${REPO}/blob/main`;
 const TABLE_START = "<!-- widgets:start -->";
 const TABLE_END = "<!-- widgets:end -->";
 
-// The image to show first: medium fits a chat best, small is the fallback. A real screenshot
-// wins over a render of the same size.
+// The screenshot to show first: medium fits a chat best, small is the fallback.
 const PREVIEW_ORDER = ["medium", "small"];
 
-export const previewOf = renders => PREVIEW_ORDER.find(name => renders.includes(name));
-
-function previewPath(renders, screenshots) {
-  for (const name of PREVIEW_ORDER) {
-    const shot = screenshots.find(file => file.split(".")[0] === name);
-    if (shot) return `screenshots/${shot}`;
-    if (renders.includes(name)) return `renders/${name}.svg`;
-  }
-}
+const previewOf = screenshots =>
+  PREVIEW_ORDER.map(name => screenshots.find(file => file.split(".")[0] === name)).find(Boolean);
 
 async function widgetEntry(slug) {
   const manifest = await readJson(widgetPath(slug, "widget.json"));
-  const renders = await listRenders(slug);
   const screenshots = await listScreenshots(slug);
+  const preview = previewOf(screenshots);
   const folder = `widgets/${slug}`;
   return {
     slug,
@@ -55,8 +40,7 @@ async function widgetEntry(slug) {
     hosts: manifest.hosts,
     code: `${RAW}/${folder}/widget.js`,
     manifest: `${RAW}/${folder}/widget.json`,
-    preview: `${WEB}/${folder}/${previewPath(renders, screenshots)}`,
-    renders,
+    preview: preview ? `${WEB}/${folder}/screenshots/${preview}` : null,
     screenshots,
   };
 }

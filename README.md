@@ -41,7 +41,7 @@ need iOS 26.4 or later and the latest Claude app.
 
 ```
 index.json      components and every widget with its links, built by pnpm index
-widgets/<name>/ code, widget.json, sample states, renders and screenshots
+widgets/<name>/ code, widget.json, sample states and screenshots
 design-system/  base components and theme tokens (ds.js, components.json)
 skills/         awesome-widgets skill: finds, installs or builds a widget
 gallery/        static preview page for GitHub Pages
@@ -59,8 +59,8 @@ pnpm verify   # format check, lint and widget check
 
 - Describe a widget in the `about` block of its `widget.json`: a one-line summary, tags, what each
   size shows, the constants people can change and where its data goes.
-- Real iPhone screenshots go in `screenshots/<render>.png`, `.jpg` or `.jpeg` (up to 1 MB), named
-  like the render they replace, such as `medium.png`. The index and gallery show them in place of the render.
+- Real iPhone screenshots go in `screenshots/`, named for the size: `medium.png`, `small-dark.jpg`,
+  `circular.png` and so on (PNG or JPEG, up to 1 MB). The index and gallery show them.
 - When you change the skill, bump its version in both places in `SKILL.md`. `index.json` carries
   it, and the skill tells people with an older copy to add it again.
 - `pnpm index` rebuilds `index.json` and the table above. A pre-commit hook runs it for you when a
@@ -78,5 +78,4 @@ Widgets use made-up sample data only. Never commit real mail, calendar or person
 
 ## License
 
-[MIT](LICENSE). Icon names refer to [Phosphor Icons](https://phosphoricons.com) (MIT), which the
-renders include.
+[MIT](LICENSE). Icon names refer to [Phosphor Icons](https://phosphoricons.com) (MIT).

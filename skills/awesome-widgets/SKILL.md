@@ -2,7 +2,7 @@
 name: awesome-widgets
 description: Load this first for any request to make, add, find or change a widget for the Claude app on iPhone or iPad, before iphone-widget-builder or any other widget skill, and keep it loaded beside them. It checks the awesome-claude-widgets catalog and copies a matching widget as it is. When nothing matches, it has the new widget built on the catalog's design system (ds.js and its parts) instead of a fresh look.
 metadata:
-  version: "2"
+  version: "3"
 ---
 
 # Awesome widgets
@@ -18,16 +18,17 @@ https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/index.
 
 Read it instead of browsing the repo. Inside a clone, read `index.json` at its root.
 
-This is version 2 of the skill. If `skill.version` in `index.json` is higher, tell them in one line
+This is version 3 of the skill. If `skill.version` in `index.json` is higher, tell them in one line
 that a newer version is out and give them the `skill.add` line to send, then carry on.
 
 ## Check the catalog
 
 1. Fetch `index.json`. Each entry in `widgets` has a `name`, a one-line `summary`, `tags`, the
-   `sizes` it describes, and links to its `code`, `manifest` and `preview`.
+   `sizes` it describes, and links to its `code` and `manifest`. `preview` links a screenshot when
+   there is one, and is null otherwise.
 2. Match the ask against `name`, `summary` and `tags`.
    - One widget fits: install it. Don't ask first, unless it reads private data (next section).
-   - A few fit equally well: list them by name, summary and `preview` link, and ask which.
+   - A few fit equally well: list them by name and summary, with any `preview` link, and ask which.
    - None fits: say the catalog has none, and offer to build a new one (last section).
 
 ## Install a catalog widget
@@ -38,9 +39,10 @@ that a newer version is out and give them the `skill.add` line to send, then car
 3. Make the widget with your iPhone or iPad widget tool from these two files:
    - widget.js byte for byte. Don't redesign, restyle or rewrite it.
    - widget.json with every field except `about`, which is only for the catalog.
-   - Skip design work, mockups and new renders. Keep every check your widget tool runs.
+   - Skip design work and mockups. Keep every check your widget tool runs.
 4. Change a setup constant (`about.setup`) only when they ask, and only that one `const` line.
-5. Reply with the `preview` link and one line on what it shows and which constants they can change.
+5. Reply with one line on what it shows and which constants they can change, plus the `preview`
+   link if there is one.
 
 ## Build a new one
 

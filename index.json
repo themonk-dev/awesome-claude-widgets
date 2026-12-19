@@ -1,7 +1,7 @@
 {
   "about": "Base components for Claude app widgets on iPhone and iPad, and ready-made widgets built from them",
   "skill": {
-    "version": 2,
+    "version": 3,
     "add": "Add this skill: https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/skills/awesome-widgets/SKILL.md"
   },
   "designSystem": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/design-system/ds.js",
@@ -85,18 +85,7 @@
       "hosts": [],
       "code": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.js",
       "manifest": "https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/widgets/water-glasses/widget.json",
-      "preview": "https://github.com/themonk-dev/awesome-claude-widgets/blob/main/widgets/water-glasses/renders/medium.svg",
-      "renders": [
-        "small",
-        "medium",
-        "large",
-        "extraLarge",
-        "small-dark",
-        "large-dark",
-        "circular",
-        "rectangular",
-        "inline"
-      ],
+      "preview": null,
       "screenshots": []
     }
   ]

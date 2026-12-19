@@ -19,5 +19,4 @@ not in a public issue. You'll get a reply within a week.
 - **Widgets:** run on the iPhone with only the hosts listed in their `widget.json`. Sample data is
   made up. `pnpm check` runs each widget in its own Node process that can only read the repo. Hosts
   must be plain host names, and a widget that reads a connector or your location may only list
-  hosts in `scripts/reviewed-hosts.json`. Renders can't hold scripts, event handlers or outside
-  links, and screenshots must be real PNG or JPEG files under 1 MB.
+  hosts in `scripts/reviewed-hosts.json`. Screenshots must be real PNG or JPEG files under 1 MB.
