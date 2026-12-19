@@ -1,10 +1,14 @@
 // Checks every widget: its files, its widget.json, its copy of the design system, and that it
 // renders every size and Lock Screen accessory in every sample state without errors.
+import { execFile } from "node:child_process";
 import { access, readFile } from "node:fs/promises";
-import { isNode, loadWidget } from "./lib/runtime.js";
+import { availableParallelism } from "node:os";
+import path from "node:path";
+import { promisify } from "node:util";
 import {
   DESIGN_SYSTEM,
   GALLERY_INDEX,
+  ROOT,
   buildGalleryIndex,
   formatIndex,
   listWidgets,
@@ -14,19 +18,8 @@ import {
 
 const REQUIRED_FILES = ["widget.js", "widget.json", "sample.json", "README.md", "renders"];
 
-const FAMILIES = {
-  small: [162, 162],
-  medium: [342, 162],
-  large: [342, 358],
-  extraLarge: [342, 554],
-};
-
-const DEVICES = [
-  { locale: "en-US", units: { temperature: "fahrenheit", system: "us", hours: 12 } },
-  { locale: "en-GB", units: { temperature: "celsius", system: "metric", hours: 24 } },
-];
-
-const BROKEN_TEXT = /undefined|NaN|\[object Object\]/;
+const RENDER_CHECK = path.join(import.meta.dirname, "lib/render-check.js");
+const RENDER_TIMEOUT = 30_000;
 
 function checkManifest(manifest) {
   const problems = [];
@@ -42,61 +35,32 @@ function checkManifest(manifest) {
   return problems;
 }
 
-function checkTree(node, widget, where) {
-  if (!isNode(node)) return [`${where}: did not return a node`];
-  const problems = [];
-  const visit = current => {
-    if (current.text !== undefined && BROKEN_TEXT.test(current.text)) {
-      problems.push(`${where}: text "${current.text}"`);
+// Widget code is untrusted: run it in its own Node process that can read the repo and nothing
+// more. It can't write files, start processes or workers, or see environment variables.
+async function checkRenders(slug) {
+  const args = [
+    "--permission",
+    `--allow-fs-read=${ROOT}`,
+    "--disallow-code-generation-from-strings",
+    RENDER_CHECK,
+    slug,
+  ];
+  try {
+    const { stdout } = await promisify(execFile)(process.execPath, args, {
+      cwd: ROOT,
+      env: {},
+      timeout: RENDER_TIMEOUT,
+      maxBuffer: 1024 * 1024,
+    });
+    const problems = JSON.parse(stdout.trimEnd().split("\n").at(-1));
+    if (Array.isArray(problems) && problems.every(problem => typeof problem === "string")) {
+      return problems;
     }
-    for (const [key, value] of Object.entries(current.props)) {
-      if (typeof value === "number" && !Number.isFinite(value)) {
-        problems.push(`${where}: ${current.type} ${key} is ${value}`);
-      }
-    }
-    const action = current.props.action;
-    if (current.type === "Button" && !widget.actions?.[action]) {
-      problems.push(`${where}: button calls unknown action "${action}"`);
-    }
-    current.children.forEach(visit);
-  };
-  visit(node);
-  return problems;
-}
-
-async function tap(widget, ctx, action) {
-  if (!widget.actions?.[action]) throw new Error(`sample taps unknown action "${action}"`);
-  await widget.actions[action](ctx);
-}
-
-async function checkState(widget, sample, state, device) {
-  const now = Date.parse(sample.now);
-  const ctx = {
-    ...device,
-    state: structuredClone(widget.initialState ?? {}),
-    now,
-    timeZone: sample.timeZone,
-    process: "widget",
-    isPreview: false,
-  };
-  for (const action of state.taps) await tap(widget, ctx, action);
-
-  const problems = [];
-  const label = `${state.name}, ${device.locale}`;
-  for (const [family, [width, height]] of Object.entries(FAMILIES)) {
-    const node = widget.render({ ...ctx, family, width, height });
-    problems.push(...checkTree(node, widget, `${label}, ${family}`));
+    return ["render check gave no result"];
+  } catch (error) {
+    if (error.killed) return [`render check took over ${RENDER_TIMEOUT / 1000} seconds`];
+    return [`render check failed: ${error.stderr?.trim().split("\n").at(-1) ?? error.message}`];
   }
-  for (const [accessory, render] of Object.entries(widget.lockScreen ?? {})) {
-    problems.push(...checkTree(render(ctx), widget, `${label}, Lock Screen ${accessory}`));
-  }
-  if (widget.control && !widget.actions?.[widget.control(ctx).action]) {
-    problems.push(`${label}: control calls an unknown action`);
-  }
-  const entries = widget.timeline?.(ctx) ?? [];
-  if (entries.length > 60) problems.push(`${label}: timeline has over 60 entries`);
-  if (entries.some(entry => !(entry.at > now))) problems.push(`${label}: timeline entry not ahead`);
-  return problems;
 }
 
 async function checkWidget(slug, designSystem) {
@@ -111,17 +75,7 @@ async function checkWidget(slug, designSystem) {
   if (!source.startsWith(designSystem)) {
     problems.push("design system copy is out of date; run pnpm sync");
   }
-
-  const widget = loadWidget(source, widgetPath(slug, "widget.js"));
-  if (widget?.layout !== 2) problems.push("widget.layout should be 2");
-  if (typeof widget?.render !== "function") return [...problems, "widget.render is missing"];
-
-  const sample = await readJson(widgetPath(slug, "sample.json"));
-  for (const state of sample.states) {
-    for (const device of DEVICES) {
-      problems.push(...(await checkState(widget, sample, state, device)));
-    }
-  }
+  problems.push(...(await checkRenders(slug)));
   return problems;
 }
 
@@ -132,12 +86,28 @@ async function checkGalleryIndex() {
     : ["gallery/widgets.json is out of date; run pnpm gallery"];
 }
 
-const designSystem = await readFile(DESIGN_SYSTEM, "utf8");
-const failures = [];
-for (const slug of await listWidgets()) {
-  const problems = await checkWidget(slug, designSystem).catch(error => [error.message]);
-  failures.push(...problems.map(problem => `${slug}: ${problem}`));
+// Runs `task` on every item, a few at a time, and returns the results in order.
+async function mapPooled(items, task) {
+  const results = [];
+  let next = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      const index = next++;
+      results[index] = await task(items[index]);
+    }
+  };
+  await Promise.all(Array.from({ length: availableParallelism() }, worker));
+  return results;
 }
+
+const designSystem = await readFile(DESIGN_SYSTEM, "utf8");
+const slugs = await listWidgets();
+const results = await mapPooled(slugs, slug =>
+  checkWidget(slug, designSystem).catch(error => [error.message]),
+);
+const failures = results.flatMap((problems, index) =>
+  problems.map(problem => `${slugs[index]}: ${problem}`),
+);
 failures.push(...(await checkGalleryIndex()));
 
 if (failures.length > 0) {
