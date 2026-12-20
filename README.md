@@ -18,7 +18,7 @@ same parts when none does.
 First add the awesome-widgets skill, once. In the Claude app on your iPhone or iPad, send:
 
 ```
-Add this skill: https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/skills/awesome-widgets/SKILL.md
+Add this skill: https://widgets.themonk.dev/skills/awesome-widgets/SKILL.md
 ```
 
 Skills need code execution, so turn on **Code execution and file creation** in **Settings** >

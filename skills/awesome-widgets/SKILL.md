@@ -2,7 +2,7 @@
 name: awesome-widgets
 description: Load this first for any request to make, add, find or change a widget for the Claude app on iPhone or iPad, before iphone-widget-builder or any other widget skill, and keep it loaded beside them. It checks the awesome-claude-widgets catalog and copies a matching widget as it is. When nothing matches, it has the new widget built on the catalog's design system (ds.js and its parts) instead of a fresh look.
 metadata:
-  version: "4"
+  version: "5"
 ---
 
 # Awesome widgets
@@ -18,9 +18,9 @@ https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/index.
 
 Read it instead of browsing the repo.
 
-This is version 4 of the skill. If `skill.version` in `index.json` is higher, tell them in one line
+This is version 5 of the skill. If `skill.version` in `index.json` is higher, tell them in one line
 that a newer version is out and that they can send this line to update it, then carry on:
-Add this skill: https://raw.githubusercontent.com/themonk-dev/awesome-claude-widgets/main/skills/awesome-widgets/SKILL.md
+Add this skill: https://widgets.themonk.dev/skills/awesome-widgets/SKILL.md
 
 ## Check the catalog
 

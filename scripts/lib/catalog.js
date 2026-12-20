@@ -14,6 +14,8 @@ export const SKILL = path.join(ROOT, "skills/awesome-widgets/SKILL.md");
 const REPO = "themonk-dev/awesome-claude-widgets";
 const RAW = `https://raw.githubusercontent.com/${REPO}/main`;
 const WEB = `https://github.com/${REPO}/blob/main`;
+// The site serves the skill too, so the line people send names our own domain.
+const SITE = "https://widgets.themonk.dev";
 
 const TABLE_START = "<!-- widgets:start -->";
 const TABLE_END = "<!-- widgets:end -->";
@@ -75,7 +77,7 @@ export async function buildIndex() {
     about: packageJson.description,
     skill: {
       version: Number((await skillVersions()).metadata),
-      add: `Add this skill: ${RAW}/skills/awesome-widgets/SKILL.md`,
+      add: `Add this skill: ${SITE}/skills/awesome-widgets/SKILL.md`,
     },
     designSystem: `${RAW}/design-system/ds.js`,
     ...(await readJson(COMPONENTS)),
